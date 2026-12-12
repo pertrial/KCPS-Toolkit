@@ -2428,7 +2428,7 @@
 		Memo: "",
 		Path: "Sortie_LandBasedAirCorps_Send_Left_Cancel.png",
 		Gray: false,
-		DifferenceThreshold: 30.0
+		DifferenceThreshold: 18.0
 	},
 	{
 		Name: "Sortie_LandBasedAirCorps_Send_Left_Corps1",
@@ -2468,7 +2468,7 @@
 		Memo: "",
 		Path: "Sortie_LandBasedAirCorps_Send_Right_Cancel.png",
 		Gray: false,
-		DifferenceThreshold: 30.0
+		DifferenceThreshold: 18.0
 	},
 	{
 		Name: "Sortie_LandBasedAirCorps_Send_Right_Corps1",

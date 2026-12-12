@@ -11,7 +11,7 @@
     "file": "data/patterns.json",
     "format": "kcps-relaxed-json-utf8-bom",
     "bytes": 90092,
-    "sha256": "76bd09ca5e0214ab21797569e7b970f7639d16a152db67ae81a35a420cf19b65",
+    "sha256": "95c712e5d1f26d99792e0717e271c2faa044aa1eed073a65836325b8d7c1ac59",
     "total_rules": 506,
     "modified_rules_count": 229,
     "added_rules_count": 0,
@@ -1101,7 +1101,7 @@
         "name": "Sortie_LandBasedAirCorps_Send_Left_Cancel",
         "path": "Sortie_LandBasedAirCorps_Send_Left_Cancel.png",
         "gray": false,
-        "difference_threshold": 30.0
+        "difference_threshold": 18.0
       },
       {
         "name": "Sortie_LandBasedAirCorps_Send_Right",
@@ -1113,7 +1113,7 @@
         "name": "Sortie_LandBasedAirCorps_Send_Right_Cancel",
         "path": "Sortie_LandBasedAirCorps_Send_Right_Cancel.png",
         "gray": false,
-        "difference_threshold": 30.0
+        "difference_threshold": 18.0
       },
       {
         "name": "Sortie_LeftBottomCompass",
@@ -1468,7 +1468,7 @@
   "images": {
     "directory": "data/images",
     "total_count": 170,
-    "total_bytes": 2422916,
+    "total_bytes": 2420991,
     "files": [
       {
         "file": "Docking.png",
@@ -2172,8 +2172,8 @@
       },
       {
         "file": "Sortie_LandBasedAirCorps_Send_Left_Cancel.png",
-        "bytes": 7565,
-        "sha256": "74fdc7bb130b8da5c632b733ad81dd99ec7ba416e85075597d2aa19a017da4cc"
+        "bytes": 6611,
+        "sha256": "8d6059fd6584ba805652943af1ea1da4b4e2c6daa4badbe8bc5cb250933941b2"
       },
       {
         "file": "Sortie_LandBasedAirCorps_Send_Right.png",
@@ -2182,8 +2182,8 @@
       },
       {
         "file": "Sortie_LandBasedAirCorps_Send_Right_Cancel.png",
-        "bytes": 7581,
-        "sha256": "1198f48aaebcf35d4c7105082224072e598b4fcde8862907f4e7f89c107ab288"
+        "bytes": 6610,
+        "sha256": "28a6dcf3781fc0beb2bdcddf8923f5786c43fe36678de41a27a3472f7f03dd8a"
       },
       {
         "file": "Sortie_LeftBottomCompass.png",
