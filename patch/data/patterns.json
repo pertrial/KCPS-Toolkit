@@ -1053,7 +1053,7 @@
 		Memo: "",
 		Path: "Home_Sortie.png",
 		Gray: false,
-		DifferenceThreshold: 200.0
+		DifferenceThreshold: 450.0
 	},
 	{
 		Name: "Home_SortieButton_Normal",
@@ -1390,7 +1390,7 @@
 		Memo: "",
 		Path: "Organize_ShipSelector_Page_1.png",
 		Gray: false,
-		DifferenceThreshold: 2.5
+		DifferenceThreshold: 5.0
 	},
 	{
 		Name: "Organize_ShipSelector_Sorting_Damage",
@@ -1897,7 +1897,7 @@
 		Memo: "",
 		Path: "Refit_EquipmentSelector_Page_1.png",
 		Gray: false,
-		DifferenceThreshold: 2.0
+		DifferenceThreshold: 3.5
 	},
 	{
 		Name: "Refit_EquipmentSelector_Status_InUse",
@@ -1979,7 +1979,7 @@
 		Name: "Refit_StrikingForce_Available",
 		Memo: "显示在第三舰队图标上方，不管是否选中第三舰队，这个图标都是亮的。游字左边和左下会被联合舰队图标遮挡。并未使用。",
 		Path: "Refit_StrikingForce_Available.png",
-		DifferenceThreshold: 6.5
+		DifferenceThreshold: 15.0
 	},
 	{
 		Name: "Refit_StrikingForce_Lower",
@@ -2945,7 +2945,7 @@
 		Name: "Sortie_SeaEvent_ConfirmPlan",
 		Memo: "",
 		Path: "Sortie_SeaEvent_ConfirmPlan.png",
-		DifferenceThreshold: 195.0
+		DifferenceThreshold: 150.0
 	},
 	{
 		Name: "Sortie_SeaEvent_E1Reminder",
@@ -3110,13 +3110,13 @@
 		Name: "Sortie_SeaEvent_PlanA",
 		Memo: "",
 		Path: "Sortie_SeaEvent_PlanA.png",
-		DifferenceThreshold: 15.0
+		DifferenceThreshold: 20.0
 	},
 	{
 		Name: "Sortie_SeaEvent_PlanB",
 		Memo: "",
 		Path: "Sortie_SeaEvent_PlanB.png",
-		DifferenceThreshold: 15.0
+		DifferenceThreshold: 20.0
 	},
 	{
 		Name: "Sortie_SeaEvent_PlanC",
@@ -3128,19 +3128,19 @@
 		Name: "Sortie_SeaEvent_PlanD",
 		Memo: "",
 		Path: "Sortie_SeaEvent_PlanD.png",
-		DifferenceThreshold: 12.0
+		DifferenceThreshold: 20.0
 	},
 	{
 		Name: "Sortie_SeaEvent_SelectPlan",
 		Memo: "",
 		Path: "Sortie_SeaEvent_SelectPlan.png",
-		DifferenceThreshold: 101.0
+		DifferenceThreshold: 50.0
 	},
 	{
 		Name: "Sortie_SeaEvent_SelectPlan_ANotAvailable",
 		Memo: "甲作战不可选时",
 		Path: "Sortie_SeaEvent_SelectPlan_ANotAvailable.png",
-		DifferenceThreshold: 6.9
+		DifferenceThreshold: 25.0
 	},
 	{
 		Name: "Sortie_SelectFleet",

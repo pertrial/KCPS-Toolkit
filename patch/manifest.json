@@ -1,6 +1,6 @@
 {
   "patch_name": "KCPS-Bilingual-Vision-Patch",
-  "version": "v1.1.0-planB-v10",
+  "version": "v1.2.0-planB-v11",
   "generated_at": "2026-12-12",
   "baseline": {
     "description": "Vanilla KanCollePlayerSimulatorKai data/patterns.json and data/images (pre-Plan B baseline, 2026-12-10)",
@@ -10,10 +10,10 @@
   "patterns": {
     "file": "data/patterns.json",
     "format": "kcps-relaxed-json-utf8-bom",
-    "bytes": 89850,
-    "sha256": "a7d6e8c6e4f3ab2c8e741063a9c7814fe2efb0a6b43cd5211b8f7b26f3eb1a88",
+    "bytes": 89851,
+    "sha256": "505b2ab5d0a0fe51af851b3493bcd58355b1e0d227650c4c9ef72b223b32bfc4",
     "total_rules": 506,
-    "modified_rules_count": 225,
+    "modified_rules_count": 229,
     "added_rules_count": 0,
     "removed_rules_count": 0,
     "modified_rules": [
@@ -594,6 +594,12 @@
         "difference_threshold": 35.0
       },
       {
+        "name": "GetReward",
+        "path": "GetReward.png",
+        "gray": false,
+        "difference_threshold": 30.0
+      },
+      {
         "name": "Home_CombinedFleetDisband",
         "path": "Home_CombinedFleetDisband.png",
         "gray": false,
@@ -633,7 +639,7 @@
         "name": "Home_Sortie",
         "path": "Home_Sortie.png",
         "gray": false,
-        "difference_threshold": 200.0
+        "difference_threshold": 450.0
       },
       {
         "name": "NetworkError",
@@ -795,7 +801,7 @@
         "name": "Organize_ShipSelector_Page_1",
         "path": "Organize_ShipSelector_Page_1.png",
         "gray": false,
-        "difference_threshold": 2.5
+        "difference_threshold": 5.0
       },
       {
         "name": "Organize_ShipSelector_Sorting_Damage",
@@ -855,7 +861,7 @@
         "name": "Refit_EquipmentSelector_Page_1",
         "path": "Refit_EquipmentSelector_Page_1.png",
         "gray": false,
-        "difference_threshold": 2.0
+        "difference_threshold": 3.5
       },
       {
         "name": "Refit_EquipmentSelector_Status_InUse",
@@ -903,7 +909,7 @@
         "name": "Refit_StrikingForce_Available",
         "path": "Refit_StrikingForce_Available.png",
         "gray": false,
-        "difference_threshold": 6.5
+        "difference_threshold": 15.0
       },
       {
         "name": "Sortie_Advance",
@@ -928,6 +934,12 @@
         "path": "Sortie_Detail.png",
         "gray": false,
         "difference_threshold": 140.0
+      },
+      {
+        "name": "Sortie_EndPoint_1",
+        "path": "Sortie_EndPoint_1.png",
+        "gray": false,
+        "difference_threshold": 15.0
       },
       {
         "name": "Sortie_EscortRetreat",
@@ -1269,7 +1281,7 @@
         "name": "Sortie_SeaEvent_ConfirmPlan",
         "path": "Sortie_SeaEvent_ConfirmPlan.png",
         "gray": false,
-        "difference_threshold": 195.0
+        "difference_threshold": 150.0
       },
       {
         "name": "Sortie_SeaEvent_E1Reminder",
@@ -1296,16 +1308,28 @@
         "difference_threshold": 18.0
       },
       {
+        "name": "Sortie_SeaEvent_PlanA",
+        "path": "Sortie_SeaEvent_PlanA.png",
+        "gray": false,
+        "difference_threshold": 20.0
+      },
+      {
+        "name": "Sortie_SeaEvent_PlanB",
+        "path": "Sortie_SeaEvent_PlanB.png",
+        "gray": false,
+        "difference_threshold": 20.0
+      },
+      {
+        "name": "Sortie_SeaEvent_PlanD",
+        "path": "Sortie_SeaEvent_PlanD.png",
+        "gray": false,
+        "difference_threshold": 20.0
+      },
+      {
         "name": "Sortie_SeaEvent_SelectPlan",
         "path": "Sortie_SeaEvent_SelectPlan.png",
         "gray": false,
-        "difference_threshold": 101.0
-      },
-      {
-        "name": "Sortie_SeaEvent_SelectPlan_ANotAvailable",
-        "path": "Sortie_SeaEvent_SelectPlan_ANotAvailable.png",
-        "gray": false,
-        "difference_threshold": 6.9
+        "difference_threshold": 50.0
       },
       {
         "name": "Sortie_SelectFleet_StartButton_LandBasedAirCorpsEnabled_Disabled",
@@ -1442,8 +1466,9 @@
     }
   },
   "images": {
-    "total_count": 163,
-    "total_bytes": 2346787,
+    "directory": "data/images",
+    "total_count": 170,
+    "total_bytes": 2424377,
     "files": [
       {
         "file": "Docking.png",
@@ -1602,8 +1627,8 @@
       },
       {
         "file": "Factory_Construction_Dock2_Idle.png",
-        "bytes": 8472,
-        "sha256": "7953074ab6e1328599868ce4d150b5b697ee74f460840d78f3b10dedb17f0e4e"
+        "bytes": 8436,
+        "sha256": "6d31d4afdb27a4a0f9fd49427557eccb8727551143487b28e0864b0015eb036a"
       },
       {
         "file": "Factory_Construction_Dock2_UnderConstruction.png",
@@ -1747,8 +1772,8 @@
       },
       {
         "file": "Factory_Development.png",
-        "bytes": 12209,
-        "sha256": "07470213f8cb967f56585476d586a7c7d6f2bb20a3c1d8bf936c98941da5db28"
+        "bytes": 12221,
+        "sha256": "d74cfbef72ba2be95ea3c908de687ea24e88447f5643a8aae8488e56a429abd1"
       },
       {
         "file": "Factory_Development_Digit0.png",
@@ -1811,6 +1836,11 @@
         "sha256": "4ff9d57ee01e95168d8aa8f6c3fb05f85de0f8e3c203ce20b8dbacac50bb5f72"
       },
       {
+        "file": "Factory_ScrapShip_ShipSelector.png",
+        "bytes": 7305,
+        "sha256": "6446823bb3c27ec1505c43e590cef115f1b394376fdbc2d0e1129d5d03872606"
+      },
+      {
         "file": "Factory_ScrapShip_ShipSelector_Page_1.png",
         "bytes": 5485,
         "sha256": "80ebb002a1f7389584df1b4a84c5faf5fb447962988f159f035cd9313822ed5c"
@@ -1869,6 +1899,11 @@
         "file": "Home_ExpeditionReturned_Rank.png",
         "bytes": 31909,
         "sha256": "78c4b59649ef5fd49db5413b37d3e56e51d71f1760d0e2f7c34b2a458e532652"
+      },
+      {
+        "file": "Home_OrganizeButton_Normal.png",
+        "bytes": 21487,
+        "sha256": "061ece6d03388649c431681d39e65fc24e4f5357d9845f883af6bd9913fdd0bd"
       },
       {
         "file": "Home_Sortie.png",
@@ -2017,8 +2052,8 @@
       },
       {
         "file": "Sortie_Detail.png",
-        "bytes": 25733,
-        "sha256": "dffa39a68de47a68a9b25d605569c0f6053b9a4eaf25fd81dedb687fa8fd9acc"
+        "bytes": 25634,
+        "sha256": "a9fcbe81dc0169dfa3801656c60dacd2d470a6baee811397215896b72fa0b404"
       },
       {
         "file": "Sortie_EscortRetreat.png",
@@ -2191,14 +2226,19 @@
         "sha256": "8b95f9452f65fc499a4cd44bd34833ed22088b46e067d63c07d58606c5e5dad3"
       },
       {
+        "file": "Sortie_SeaEvent_AreaDetail.png",
+        "bytes": 37639,
+        "sha256": "cf2050b05a4ddd178c57f8e9b188bcad7c0ea5b88267f0176670eb5ba34f0654"
+      },
+      {
         "file": "Sortie_SeaEvent_ChangePlanAvailable.png",
-        "bytes": 16414,
-        "sha256": "24371bc1c350cf7cab40b1a10e0bff5424f21f38279d784a9451aca14bffe2bf"
+        "bytes": 16398,
+        "sha256": "a78a1533096622b754ec5d8daeade526e2d3481a82751a919825f9b797e6f9bf"
       },
       {
         "file": "Sortie_SeaEvent_ConfirmPlan.png",
-        "bytes": 106211,
-        "sha256": "4df5bb48196ff80cce745bf1c761d97711ab8e8958c4a358c6c7ce3534a9ef5e"
+        "bytes": 106233,
+        "sha256": "6096cefd071eb85b52d7891c4329879c14760c6097c29c5e457c8729e1a26204"
       },
       {
         "file": "Sortie_SeaEvent_E1Reminder.png",
@@ -2207,28 +2247,48 @@
       },
       {
         "file": "Sortie_SeaEvent_Page2Avaliable.png",
-        "bytes": 10800,
-        "sha256": "d9c8fe5dbe9dee6acf1d8239d71d4e14d988510ffbdcdacfeb445b5edf6d88aa"
+        "bytes": 7713,
+        "sha256": "4f9f9ba912e599776e7a4e20eb682cfb1c352a77af2bf12d4f20d63753b0b61a"
       },
       {
         "file": "Sortie_SeaEvent_Page3Avaliable.png",
-        "bytes": 11012,
-        "sha256": "07272591324ed80df6982d541ac7f4a1d8e609ae43a1852e577f741436ca18c3"
+        "bytes": 8008,
+        "sha256": "06fa1b9f3fc21d19c2d2bf0e2267c3a0eaa9ed0d4b6df94dc843f54949a107c6"
       },
       {
         "file": "Sortie_SeaEvent_Page4Avaliable.png",
-        "bytes": 9959,
-        "sha256": "0ad4b47773f21f58019af122590d36d8378f681cc9d92109a9e500a825d4eb4d"
+        "bytes": 7259,
+        "sha256": "b8fdd1eb90b0f0aa578638edd500663f47190afd6019e189ed6d40873880cf77"
+      },
+      {
+        "file": "Sortie_SeaEvent_PlanA.png",
+        "bytes": 6955,
+        "sha256": "e6515f8b2636de7893ee4f274ef66119116e410c7b5c13d500dd23bec50edeff"
+      },
+      {
+        "file": "Sortie_SeaEvent_PlanB.png",
+        "bytes": 6869,
+        "sha256": "a1981ee2f6ca34bfd5293e772e52d613689ca8e65d18628775e2467fd6156ca3"
+      },
+      {
+        "file": "Sortie_SeaEvent_PlanC.png",
+        "bytes": 6905,
+        "sha256": "0d3c6f66cd365145bfd690e57a9c506079a28188eec00c1dbc6866b37c20bd03"
+      },
+      {
+        "file": "Sortie_SeaEvent_PlanD.png",
+        "bytes": 6854,
+        "sha256": "ceb055134611b882d983e98d5b7fe70b0908e9ea31a01a2e98b9f0ba50881924"
       },
       {
         "file": "Sortie_SeaEvent_SelectPlan.png",
-        "bytes": 149408,
-        "sha256": "b650875f8f053b2e569c88be00de4e8af3e8d4c1e4f912fd93ee2c1a572cee43"
+        "bytes": 149551,
+        "sha256": "968f5b04d36b3bc6e85b1a508717264916f11393fe5049265c65db668bd17944"
       },
       {
         "file": "Sortie_SeaEvent_SelectPlan_ANotAvailable.png",
-        "bytes": 18309,
-        "sha256": "5510462d0ebe7d3a37861bee089a986e1305d9c577fcd5a407ca2e2b47f11528"
+        "bytes": 10790,
+        "sha256": "d4b1bbb4932146e8bcf6bcbbaaa0d02e0d70fe927e87708f80059f06a7320a33"
       },
       {
         "file": "Sortie_SelectFleet_StartButton_LandBasedAirCorpsEnabled_Disabled.png",
@@ -2252,8 +2312,8 @@
       },
       {
         "file": "Supply_ResupplyFuelAndBulletButtonDisabled.png",
-        "bytes": 20036,
-        "sha256": "8aeea0aef169cac378633b48a7b1a9467e52fe05268c5382acc8c298f07a78c4"
+        "bytes": 19896,
+        "sha256": "03c1b86a8ac41a1793cdcc9c2630704d407d3041d7d22a8c9a47527731c90859"
       },
       {
         "file": "Supply_StrikingForce_Available.png",

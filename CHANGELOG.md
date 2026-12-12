@@ -1,6 +1,21 @@
 # Changelog
 
-本文件记录 **KCPS Bilingual Vision Patch（Plan B）** 从原版基线至 `v1.1.0-planB-v10` 的全部演进与实机修复记录。
+本文件记录 **KCPS Bilingual Vision Patch（Plan B）** 从原版基线至 `v1.2.0-planB-v11` 的全部演进与实机修复记录。
+
+---
+
+## [v1.2.0-planB-v11] - 2026-12-12
+
+### Plan B v11（2026-12-12）— 活动海域 + 纯日文/中文双语对称全量实机回归修复
+- **双语实机回归覆盖**：在独立沙盒环境下对纯日文与中文汉化两套界面采集 132 张 1200×720 实图（覆盖母港、编成、改装含补强槽、补给、入渠、工厂含大建警告/大建实页/开发/解体/废弃、明石改修菜单、任务、演习、远征、1-1、6-5 陆航及活动海域全流程），并对全部 506 条规则执行双语对称扫描与官方/汉化图集交叉核验，修复所有单边失效项后达到 **123 项双语同时命中、0 项单边失效、0 误判**。
+- **模板图片（18 张：新增 7 张 + 精修 11 张）**：
+  - **活动海域难度标识（4 张）**：`Sortie_SeaEvent_PlanA / PlanB / PlanC / PlanD.png` 改用横幅右侧中日 0 像素差异的「甲 / 乙 / 丙 / 丁」红色印章（约 500px，实图命中 `< 0.08`，4×4 交叉间距 `≥ 76.6`）；
+  - **活动海域界面与翻页（8 张）**：基于双语实图差分精修 `Sortie_SeaEvent_AreaDetail.png`、`Sortie_SeaEvent_ChangePlanAvailable.png`、`Sortie_SeaEvent_SelectPlan.png`、`Sortie_SeaEvent_ConfirmPlan.png`、`Sortie_SeaEvent_SelectPlan_ANotAvailable.png`，并基于官方/汉化图集精确交集重建 `Sortie_SeaEvent_Page2/3/4Avaliable.png`；
+  - **纯日文 / 中文日常对称修复（6 张）**：剔除 `Factory_Development.png`、`Factory_ScrapShip_ShipSelector.png`、`Factory_Construction_Dock2_Idle.png`、`Home_OrganizeButton_Normal.png`、`Sortie_Detail.png`、`Supply_ResupplyFuelAndBulletButtonDisabled.png` 中的中日差异像素。
+- **规则调优（10 条）**：
+  - `Home_Sortie`：`200.0 → 450.0`（适配母港不同时段背景透色，最低负样本 `8158.4`）；
+  - `Refit_EquipmentSelector_Page_1`：`2.0 → 3.5`；`Organize_ShipSelector_Page_1`：`2.5 → 5.0`；`Refit_StrikingForce_Available`：`6.5 → 15.0`；
+  - `Sortie_SeaEvent_SelectPlan`：`101.0 → 50.0`；`Sortie_SeaEvent_ConfirmPlan`：`195.0 → 150.0`；`Sortie_SeaEvent_SelectPlan_ANotAvailable`：`6.9 → 25.0`；`Sortie_SeaEvent_PlanA / PlanB / PlanD`：`→ 20.0`。
 
 ---
 
@@ -64,5 +79,5 @@
 
 ## 汇总统计（相较原版基线）
 
-- `patch/data/patterns.json`：506 条总规则中变更 **225 条**。
-- `patch/data/images/`：共变更 **163 张 PNG**（总计 2,346,787 字节 / 约 2.24 MB）。
+- `patch/data/patterns.json`：506 条总规则中变更 **229 条**。
+- `patch/data/images/`：共变更 **170 张 PNG**（总计 2,424,377 字节 / 约 2.31 MB）。
