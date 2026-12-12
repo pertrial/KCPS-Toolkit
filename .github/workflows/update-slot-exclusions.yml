@@ -6,8 +6,8 @@ on:
     - cron: '0 15 * * *'
   workflow_dispatch:
     inputs:
-      server_ip:
-        description: 'Optional KanColle game server IP override (e.g. 203.104.209.71)'
+      server_host:
+        description: 'Optional KanColle server host override (e.g. w01y.kancolle-server.com)'
         required: false
         default: ''
 
@@ -28,30 +28,32 @@ jobs:
 
       - name: Fetch latest official kcs2/js/main.js
         env:
-          OVERRIDE_IP: ${{ github.event.inputs.server_ip }}
+          OVERRIDE_HOST: ${{ github.event.inputs.server_host }}
         run: |
           set -euo pipefail
           SERVERS=(
-            "203.104.209.71"
-            "203.104.209.87"
-            "125.6.184.215"
-            "203.104.209.183"
-            "203.104.209.150"
-            "203.104.209.134"
+            "w01y.kancolle-server.com"
+            "w02k.kancolle-server.com"
+            "w03s.kancolle-server.com"
+            "w04m.kancolle-server.com"
+            "w05o.kancolle-server.com"
+            "w20h.kancolle-server.com"
           )
-          if [ -n "${OVERRIDE_IP}" ]; then
-            SERVERS=("${OVERRIDE_IP}" "${SERVERS[@]}")
+          if [ -n "${OVERRIDE_HOST}" ]; then
+            SERVERS=("${OVERRIDE_HOST}" "${SERVERS[@]}")
           fi
 
           OK=0
-          for ip in "${SERVERS[@]}"; do
-            echo "Trying http://${ip}/kcs2/js/main.js ..."
+          for host in "${SERVERS[@]}"; do
+            URL="https://${host}/kcs2/js/main.js"
+            echo "Trying ${URL} ..."
             if curl -fsSL --connect-timeout 10 --max-time 60 \
-              -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36" \
-              "http://${ip}/kcs2/js/main.js" -o /tmp/main.js; then
+              -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36" \
+              -H "Referer: https://play.games.dmm.com/" \
+              "${URL}" -o /tmp/main.js; then
               SIZE=$(stat -c%s /tmp/main.js)
               if [ "${SIZE}" -gt 1000000 ]; then
-                echo "Downloaded main.js from ${ip} (${SIZE} bytes)"
+                echo "Downloaded main.js from ${host} (${SIZE} bytes)"
                 OK=1
                 break
               fi
