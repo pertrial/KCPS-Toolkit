@@ -1,0 +1,46 @@
+{
+  "watchScriptDirs": [
+    "{SCRIPT_DIR}"
+  ],
+  "watchConfigDirs": [
+    "{KCPS_DIR}"
+  ],
+  "autoDiscoverScriptDirs": true,
+  "autoReloadScripts": true,
+  "autoReloadConfigs": true,
+  "autoLoadNewConfigFiles": false,
+  "includeSubdirectories": true,
+  "debounceMs": 450,
+  "httpEnabled": true,
+  "httpHost": "127.0.0.1",
+  "httpPort": 65519,
+  "restoreEnabledState": true,
+  "preserveGroupOrder": true,
+  "newGroupInsertIndex": null,
+  "newGroupInsertBefore": null,
+  "newGroupInsertAfter": null,
+  "skipExecutingWaitSeconds": 300,
+  "ignoreDirNames": [
+    ".work",
+    ".git",
+    ".svn",
+    ".vscode",
+    ".idea",
+    "backups",
+    "backup",
+    "node_modules",
+    "__pycache__",
+    "logs",
+    "log",
+    "cache",
+    "temp",
+    "tmp"
+  ],
+  "ignoreFileNames": [
+    "热重载守护.py",
+    "热重载守护.conf.json",
+    "热重载配置.json",
+    "default.json",
+    "config.json"
+  ]
+}

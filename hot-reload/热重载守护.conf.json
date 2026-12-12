@@ -1,0 +1,17 @@
+[
+  {
+    "Name": "【热重载守护】",
+    "List": [
+      {
+        "Type": "KancollePlayerSimulatorKai.MemoWorkflow, KancollePlayerSimulatorKai, Version=1.6.0.2, Culture=neutral, PublicKeyToken=null",
+        "Guid": "c7a93e41-2d84-4f6a-9b1e-8f4d2c6a1001",
+        "Name": "热重载守护",
+        "EnableOnLoad": true,
+        "Memo": "═══════════════════════════════════\r\n  KCPS 热重载引擎 · Live Hot-Reload\r\n═══════════════════════════════════\r\n\r\n无需重启软件、无需手动删旧重导，\r\n修改本地脚本与配置文件后保存即生效。\r\n\r\n【实现原理】\r\n1. 原生进程内常驻\r\n   依托 KCPS 内置引擎无感运行，零外部依赖，\r\n   不改动软件本体，不影响配置自动保存。\r\n\r\n2. 实时监听 + 预检防崩\r\n   后台持续感知本地 .py 与 .conf.json 变更，\r\n   重载前自动做语法与格式体检，有错直接拦截。\r\n\r\n3. 安全无损热替换\r\n   出击或任务执行中自动排队等空闲，绝不打断；\r\n   替换完成后自动还原列表顺序与启用状态。\r\n\r\n4. 本机控制桥接（支持 AI / 脚本联动）\r\n   内置仅限本机访问的轻量接口，可直接查状态、\r\n   触发重载，并精准调整配置组所在位置。\r\n\r\n【快捷操作】\r\n· 状态与日志：双击「查看热重载状态.bat」\r\n  或访问 http://127.0.0.1:65519/status\r\n· 手动刷脚本：点击上方「立即触发」重载全部 .py\r\n· 改监听目录：编辑同目录「热重载配置.json」保存即生效",
+        "EnableScript": true,
+        "Script": "",
+        "TriggerOnEnabled": false
+      }
+    ]
+  }
+]

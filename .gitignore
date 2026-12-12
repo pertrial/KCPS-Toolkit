@@ -30,3 +30,5 @@ logs/
 *.sqlite
 *.sqlite3
 *.bak
+*.exe
+sync_urls.txt

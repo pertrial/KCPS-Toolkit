@@ -1,0 +1,5 @@
+# 可选：重命名为 sync_urls.txt 放在 KCPS装备规则同步.exe 同目录即可自定义镜像顺序
+# 注意：程序已默认内置下方两个 pertrial/KCPS-Toolkit 地址，普通用户无需额外配置本文件
+
+https://cdn.jsdelivr.net/gh/pertrial/KCPS-Toolkit@main/data/slot_exclusions.json
+https://raw.githubusercontent.com/pertrial/KCPS-Toolkit/main/data/slot_exclusions.json

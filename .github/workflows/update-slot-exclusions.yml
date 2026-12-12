@@ -1,0 +1,104 @@
+name: Update KanColle Slot Exclusions
+
+on:
+  schedule:
+    # Daily at 15:00 UTC (00:00 JST / 23:00 CST) to catch post-maintenance main.js updates
+    - cron: '0 15 * * *'
+  workflow_dispatch:
+    inputs:
+      server_ip:
+        description: 'Optional KanColle game server IP override (e.g. 203.104.209.71)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+jobs:
+  extract-slot-exclusions:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Fetch latest official kcs2/js/main.js
+        env:
+          OVERRIDE_IP: ${{ github.event.inputs.server_ip }}
+        run: |
+          set -euo pipefail
+          SERVERS=(
+            "203.104.209.71"
+            "203.104.209.87"
+            "125.6.184.215"
+            "203.104.209.183"
+            "203.104.209.150"
+            "203.104.209.134"
+          )
+          if [ -n "${OVERRIDE_IP}" ]; then
+            SERVERS=("${OVERRIDE_IP}" "${SERVERS[@]}")
+          fi
+
+          OK=0
+          for ip in "${SERVERS[@]}"; do
+            echo "Trying http://${ip}/kcs2/js/main.js ..."
+            if curl -fsSL --connect-timeout 10 --max-time 60 \
+              -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36" \
+              "http://${ip}/kcs2/js/main.js" -o /tmp/main.js; then
+              SIZE=$(stat -c%s /tmp/main.js)
+              if [ "${SIZE}" -gt 1000000 ]; then
+                echo "Downloaded main.js from ${ip} (${SIZE} bytes)"
+                OK=1
+                break
+              fi
+            fi
+          done
+
+          if [ "${OK}" -ne 1 ]; then
+            echo "::error::Failed to download kcs2/js/main.js from all candidate servers."
+            exit 1
+          fi
+
+      - name: Extract slot_exclusions.json (zero-login standalone scan)
+        run: |
+          mkdir -p data
+          node game-constants-sync/extract_mainjs_rules.mjs \
+            --main-js /tmp/main.js \
+            --scan-max 1500 \
+            --out /tmp/slot_exclusions.new.json
+
+          node -e '
+            const fs = require("fs");
+            const next = JSON.parse(fs.readFileSync("/tmp/slot_exclusions.new.json", "utf8"));
+            let changed = true;
+            if (fs.existsSync("data/slot_exclusions.json")) {
+              const prev = JSON.parse(fs.readFileSync("data/slot_exclusions.json", "utf8"));
+              const sameRules = JSON.stringify(prev.slotRules) === JSON.stringify(next.slotRules)
+                && JSON.stringify(prev.specialEquipRemaps) === JSON.stringify(next.specialEquipRemaps);
+              if (sameRules) {
+                changed = false;
+                console.log("No slot exclusion rule changes (rules count=" + next.slotRuleCount + ").");
+              }
+            }
+            if (changed) {
+              fs.copyFileSync("/tmp/slot_exclusions.new.json", "data/slot_exclusions.json");
+              fs.copyFileSync("/tmp/slot_exclusions.new.json", "game-constants-sync/updater-go/slot_exclusions.json");
+              console.log("Updated slot_exclusions.json (rules count=" + next.slotRuleCount + ").");
+            }
+          '
+
+      - name: Commit & push if changed
+        run: |
+          if git diff --quiet data/slot_exclusions.json game-constants-sync/updater-go/slot_exclusions.json; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/slot_exclusions.json game-constants-sync/updater-go/slot_exclusions.json
+          git commit -m "chore(data): update slot_exclusions.json ($(date -u +%Y-%m-%d))"
+          git push

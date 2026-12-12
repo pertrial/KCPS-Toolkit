@@ -1,6 +1,18 @@
 # Changelog
 
-本文件记录 **KCPS Bilingual Vision Patch（Plan B）** 从原版基线至 `v1.2.0-planB-v11` 的全部演进与实机修复记录。
+本文件记录 **KCPS-Toolkit**（原 `KCPS-Bilingual-Vision-Patch`）的全部演进与实机修复记录。
+
+---
+
+## [v2.0.0] - 2026-12-12
+
+### 仓库升级与三大模块整合（`KCPS-Bilingual-Vision-Patch` → `KCPS-Toolkit`）
+- **目录重整**：重构为三大平级独立模块：`vision-patch/`（双语图像识别补丁）、`hot-reload/`（热重载守护套件）、`game-constants-sync/`（装备与槽位规则自动同步）+ 根目录 `data/slot_exclusions.json` 与自动化工作流。
+- **新增模块：KCPS 热重载守护（`hot-reload/`）**：收录自建配置组与附加 Python 脚本监听热重载守护、本地 HTTP 控制接口、`Invoke-KcpsHotReload.ps1` 与一键生成/状态查询批处理脚本。
+- **新增模块：装备与槽位规则自动同步（`game-constants-sync/`）**：
+  - 提供抗混淆沙盒提取器 `extract_mainjs_rules.mjs`（支持无登录 `--scan-max` 独立扫描官服 `kcs2/js/main.js` 全部 `SlotUtil.excludeEquipList` 分槽位禁用规则）；
+  - 新增 GitHub Actions（`.github/workflows/update-slot-exclusions.yml`）每日自动同步官服最新槽位规则至 `data/slot_exclusions.json`（含北上改三 Slot4/5、各改二補/改二偵等全部 34 条规则）；
+  - 提供纯 Go 零依赖单文件更新器源码 `updater-go/`（默认内置本仓库 jsDelivr CDN + GitHub Raw 热更源与离线快照兜底，全量外键与完整性自检后原子写回 `GameConstants.sqlite3`）及 PowerShell 同步脚本。
 
 ---
 
