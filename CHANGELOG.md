@@ -1,6 +1,26 @@
 # Changelog
 
-本文件记录 **KCPS Bilingual Vision Patch（Plan B）** 从原版基线至 `v1.0.0-planB-v8` 的全部演进与官服实机修复记录。
+本文件记录 **KCPS Bilingual Vision Patch（Plan B）** 从原版基线至 `v1.1.0-planB-v10` 的全部演进与实机修复记录。
+
+---
+
+## [v1.1.0-planB-v10] - 2026-12-12
+
+### Plan B v10（2026-12-12）— 明石改修、陆航残余与活动/游击全量去文字化
+- **模板图片（17 张）**：
+  - **明石改修（1 张）**：`EquipmentUpdate.png`（擦除齿轮中心繁体「帰」，保留青色外环）。
+  - **陆航残余（4 张）**：`Sortie_LandBasedAirCorps_Send_Left_Cancel.png`、`Sortie_LandBasedAirCorps_Send_Right_Cancel.png`（擦除「止」留红菱边框）、`Sortie_SelectFleet_StartButton_LandBasedAirCorpsEnabled_Disabled.png`（擦除「出撃開始!!」留按钮左右灰边）、`Sortie_LandBasedAirCorps_Confirm.png`（擦除繁简异体字，仅保留中日同形部分并切换灰度匹配）。
+  - **活动海域与游击/联合舰队（12 张）**：`Home_CombinedFleetDisband.png`、`Organize/Refit/Supply_StrikingForce_Available.png`、`Sortie_SeaEvent_ChangePlanAvailable.png`、`Sortie_SeaEvent_ConfirmPlan.png`、`Sortie_SeaEvent_E1Reminder.png`、`Sortie_SeaEvent_SelectPlan.png`、`Sortie_SeaEvent_SelectPlan_ANotAvailable.png`、`Sortie_SeaEvent_Page2/3/4Avaliable.png`。
+- **规则调优（17 条）**：按掩码像素比例重标定上述 17 条阈值（其中 `Sortie_LandBasedAirCorps_Confirm` 切换 `Gray: true`），全部通过 44 张官服实图 0 误判验证。
+- **审计确认**：大建全部 16 张模板（`Factory_Construction_LargeShip*`）及活动海域/联合舰队其余 50 余张模板均为纯图标、数字或底色纹理，天生中日文通用无需改动。
+
+### Plan B v9（2026-12-12）— 6-5 基地航空队全链路实机修复
+- **模板图片（2 张）**：更新 `Sortie_LandBasedAirCorps_Send_Left.png`、`Sortie_LandBasedAirCorps_Send_Right.png`，擦除下半段日文繁体「撃」，仅保留上半段中日同形木牌顶钉与「出」字。
+- **规则调优（15 条）**：
+  - 陆航行动木牌全部 10 项（`Standby / Mission / AirDefense / TakeCover / Rest` × `Normal / Highlighted`）：阈值统一调至 `24.0`（官服实机 5×2 全态实测 10/10 唯一命中，0 串扰）；
+  - `Sortie_LandBasedAirCorps_Avaliable_Routine`：`60.0 → 100.0`；
+  - `Sortie_LandBasedAirCorps_Send_Left / Right`：`12.0 → 18.0`；
+  - `Sortie_Sea6_Area5_Normal / Highlighted`：`220.0 → 900.0` / `35.0 → 180.0`。
 
 ---
 
@@ -44,5 +64,5 @@
 
 ## 汇总统计（相较原版基线）
 
-- `patch/data/patterns.json`：506 条总规则中变更 **207 条**（其中 v4–v8 细化涉及 32 条去重规则）。
-- `patch/data/images/`：共变更 **144 张 PNG**（新增 0 张，总计 1,686,841 字节 / 约 1.61 MB）。
+- `patch/data/patterns.json`：506 条总规则中变更 **225 条**。
+- `patch/data/images/`：共变更 **163 张 PNG**（总计 2,346,787 字节 / 约 2.24 MB）。

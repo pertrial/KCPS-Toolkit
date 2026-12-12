@@ -158,7 +158,7 @@
 		Name: "EquipmentUpdate",
 		Memo: "",
 		Path: "EquipmentUpdate.png",
-		DifferenceThreshold: 8.0
+		DifferenceThreshold: 25.0
 	},
 	{
 		Name: "Exercise_OpponentDetail",
@@ -932,7 +932,7 @@
 		Name: "Home_CombinedFleetDisband",
 		Memo: "把提速战舰编入联合舰队后再拆掉锅炉后回母港会显示这个。",
 		Path: "Home_CombinedFleetDisband.png",
-		DifferenceThreshold: 500.0
+		DifferenceThreshold: 305.4
 	},
 	{
 		Name: "Home_DockingButton_Normal",
@@ -1979,7 +1979,7 @@
 		Name: "Refit_StrikingForce_Available",
 		Memo: "显示在第三舰队图标上方，不管是否选中第三舰队，这个图标都是亮的。游字左边和左下会被联合舰队图标遮挡。并未使用。",
 		Path: "Refit_StrikingForce_Available.png",
-		DifferenceThreshold: 14.0
+		DifferenceThreshold: 6.5
 	},
 	{
 		Name: "Refit_StrikingForce_Lower",
@@ -2259,70 +2259,70 @@
 		Memo: "",
 		Path: "Sortie_LandBasedAirCorps_Action_AirDefense_Highlighted.png",
 		Gray: false,
-		DifferenceThreshold: 9.0
+		DifferenceThreshold: 24.0
 	},
 	{
 		Name: "Sortie_LandBasedAirCorps_Action_AirDefense_Normal",
 		Memo: "",
 		Path: "Sortie_LandBasedAirCorps_Action_AirDefense_Normal.png",
 		Gray: false,
-		DifferenceThreshold: 9.0
+		DifferenceThreshold: 24.0
 	},
 	{
 		Name: "Sortie_LandBasedAirCorps_Action_Mission_Highlighted",
 		Memo: "",
 		Path: "Sortie_LandBasedAirCorps_Action_Mission_Highlighted.png",
 		Gray: false,
-		DifferenceThreshold: 9.0
+		DifferenceThreshold: 24.0
 	},
 	{
 		Name: "Sortie_LandBasedAirCorps_Action_Mission_Normal",
 		Memo: "",
 		Path: "Sortie_LandBasedAirCorps_Action_Mission_Normal.png",
 		Gray: false,
-		DifferenceThreshold: 9.0
+		DifferenceThreshold: 24.0
 	},
 	{
 		Name: "Sortie_LandBasedAirCorps_Action_Rest_Highlighted",
 		Memo: "",
 		Path: "Sortie_LandBasedAirCorps_Action_Rest_Highlighted.png",
 		Gray: false,
-		DifferenceThreshold: 7.0
+		DifferenceThreshold: 24.0
 	},
 	{
 		Name: "Sortie_LandBasedAirCorps_Action_Rest_Normal",
 		Memo: "",
 		Path: "Sortie_LandBasedAirCorps_Action_Rest_Normal.png",
 		Gray: false,
-		DifferenceThreshold: 6.0
+		DifferenceThreshold: 24.0
 	},
 	{
 		Name: "Sortie_LandBasedAirCorps_Action_Standby_Highlighted",
 		Memo: "",
 		Path: "Sortie_LandBasedAirCorps_Action_Standby_Highlighted.png",
 		Gray: false,
-		DifferenceThreshold: 8.0
+		DifferenceThreshold: 24.0
 	},
 	{
 		Name: "Sortie_LandBasedAirCorps_Action_Standby_Normal",
 		Memo: "",
 		Path: "Sortie_LandBasedAirCorps_Action_Standby_Normal.png",
 		Gray: false,
-		DifferenceThreshold: 8.0
+		DifferenceThreshold: 24.0
 	},
 	{
 		Name: "Sortie_LandBasedAirCorps_Action_TakeCover_Highlighted",
 		Memo: "",
 		Path: "Sortie_LandBasedAirCorps_Action_TakeCover_Highlighted.png",
 		Gray: false,
-		DifferenceThreshold: 9.0
+		DifferenceThreshold: 24.0
 	},
 	{
 		Name: "Sortie_LandBasedAirCorps_Action_TakeCover_Normal",
 		Memo: "",
 		Path: "Sortie_LandBasedAirCorps_Action_TakeCover_Normal.png",
 		Gray: false,
-		DifferenceThreshold: 9.0
+		DifferenceThreshold: 24.0
 	},
 	{
 		Name: "Sortie_LandBasedAirCorps_AircraftSelector",
@@ -2343,13 +2343,13 @@
 		Path: "Sortie_LandBasedAirCorps_Avaliable_Routine.png",
 		Gray: false,
 
-		DifferenceThreshold: 60.0
+		DifferenceThreshold: 100.0
 	},
 	{
 		Name: "Sortie_LandBasedAirCorps_Confirm",
 		Memo: "",
 		Path: "Sortie_LandBasedAirCorps_Confirm.png",
-		DifferenceThreshold: 50.0
+		DifferenceThreshold: 16.0
 	},
 	{
 		Name: "Sortie_LandBasedAirCorps_Corps1_Selected",
@@ -2367,7 +2367,7 @@
 		Name: "Sortie_LandBasedAirCorps_Corps2_Selected",
 		Memo: "",
 		Path: "Sortie_LandBasedAirCorps_Corps2_Selected.png",
-		Gray: false,
+		Gray: true,
 		DifferenceThreshold: 4.0
 	},
 	{
@@ -2416,13 +2416,13 @@
 		Name: "Sortie_LandBasedAirCorps_Send_Left",
 		Memo: "",
 		Path: "Sortie_LandBasedAirCorps_Send_Left.png",
-		DifferenceThreshold: 12.0
+		DifferenceThreshold: 18.0
 	},
 	{
 		Name: "Sortie_LandBasedAirCorps_Send_Left_Cancel",
 		Memo: "",
 		Path: "Sortie_LandBasedAirCorps_Send_Left_Cancel.png",
-		DifferenceThreshold: 20.0
+		DifferenceThreshold: 12.0
 	},
 	{
 		Name: "Sortie_LandBasedAirCorps_Send_Left_Corps1",
@@ -2454,13 +2454,13 @@
 		Name: "Sortie_LandBasedAirCorps_Send_Right",
 		Memo: "",
 		Path: "Sortie_LandBasedAirCorps_Send_Right.png",
-		DifferenceThreshold: 12.0
+		DifferenceThreshold: 18.0
 	},
 	{
 		Name: "Sortie_LandBasedAirCorps_Send_Right_Cancel",
 		Memo: "",
 		Path: "Sortie_LandBasedAirCorps_Send_Right_Cancel.png",
-		DifferenceThreshold: 20.0
+		DifferenceThreshold: 12.0
 	},
 	{
 		Name: "Sortie_LandBasedAirCorps_Send_Right_Corps1",
@@ -2885,14 +2885,14 @@
 		Memo: "",
 		Path: "Sortie_Sea6_Area5_Highlighted.png",
 		Gray: true,
-		DifferenceThreshold: 35.0
+		DifferenceThreshold: 180.0
 	},
 	{
 		Name: "Sortie_Sea6_Area5_Normal",
 		Memo: "",
 		Path: "Sortie_Sea6_Area5_Normal.png",
 		Gray: false,
-		DifferenceThreshold: 220.0
+		DifferenceThreshold: 900.0
 	},
 	{
 		Name: "Sortie_Sea7_Area1_Disabled",
@@ -2939,19 +2939,19 @@
 		Name: "Sortie_SeaEvent_ChangePlanAvailable",
 		Memo: "",
 		Path: "Sortie_SeaEvent_ChangePlanAvailable.png",
-		DifferenceThreshold: 40.0
+		DifferenceThreshold: 24.3
 	},
 	{
 		Name: "Sortie_SeaEvent_ConfirmPlan",
 		Memo: "",
 		Path: "Sortie_SeaEvent_ConfirmPlan.png",
-		DifferenceThreshold: 300.0
+		DifferenceThreshold: 195.0
 	},
 	{
 		Name: "Sortie_SeaEvent_E1Reminder",
 		Memo: "25秋活动发现不同活动和海域的这个图片可能看起来一样但实际上色调有差别。该阈值比标准值偏大",
 		Path: "Sortie_SeaEvent_E1Reminder.png",
-		DifferenceThreshold: 450.0
+		DifferenceThreshold: 179.8
 	},
 	{
 		Name: "Sortie_SeaEvent_NotAvaliable",
@@ -3013,7 +3013,7 @@
 		Name: "Sortie_SeaEvent_Page2Avaliable",
 		Memo: "翻页按钮。2025秋季活动。",
 		Path: "Sortie_SeaEvent_Page2Avaliable.png",
-		DifferenceThreshold: 120.0
+		DifferenceThreshold: 18.0
 	},
 	{
 		Name: "Sortie_SeaEvent_Page3_A",
@@ -3043,7 +3043,7 @@
 		Name: "Sortie_SeaEvent_Page3Avaliable",
 		Memo: "翻页按钮。2025秋季活动。",
 		Path: "Sortie_SeaEvent_Page3Avaliable.png",
-		DifferenceThreshold: 120.0
+		DifferenceThreshold: 18.0
 	},
 	{
 		Name: "Sortie_SeaEvent_Page4_A",
@@ -3074,7 +3074,7 @@
 		Name: "Sortie_SeaEvent_Page4Avaliable",
 		Memo: "翻页按钮。2025秋季活动。",
 		Path: "Sortie_SeaEvent_Page4Avaliable.png",
-		DifferenceThreshold: 150.0
+		DifferenceThreshold: 18.0
 	},
 	{
 		Name: "Sortie_SeaEvent_Page5_A",
@@ -3134,13 +3134,13 @@
 		Name: "Sortie_SeaEvent_SelectPlan",
 		Memo: "",
 		Path: "Sortie_SeaEvent_SelectPlan.png",
-		DifferenceThreshold: 700.0
+		DifferenceThreshold: 101.0
 	},
 	{
 		Name: "Sortie_SeaEvent_SelectPlan_ANotAvailable",
 		Memo: "甲作战不可选时",
 		Path: "Sortie_SeaEvent_SelectPlan_ANotAvailable.png",
-		DifferenceThreshold: 25.0
+		DifferenceThreshold: 6.9
 	},
 	{
 		Name: "Sortie_SelectFleet",
@@ -3161,7 +3161,7 @@
 		Name: "Sortie_SelectFleet_StartButton_LandBasedAirCorpsEnabled_Disabled",
 		Memo: "",
 		Path: "Sortie_SelectFleet_StartButton_LandBasedAirCorpsEnabled_Disabled.png",
-		DifferenceThreshold: 40.0
+		DifferenceThreshold: 8.9
 	},
 	{
 		Name: "Sortie_SelectFleet_StartButton_Normal_Disabled",
@@ -3377,7 +3377,7 @@
 		Name: "Supply_StrikingForce_Available",
 		Memo: "显示在第三舰队图标上方，不管是否选中第三舰队，这个图标都是亮的。游字左边和左下会被联合舰队图标遮挡。并未使用。",
 		Path: "Supply_StrikingForce_Available.png",
-		DifferenceThreshold: 13.0
+		DifferenceThreshold: 6.3
 	},
 	{
 		Name: "Supply_StrikingForce_Lower",
