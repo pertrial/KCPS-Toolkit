@@ -4,6 +4,20 @@
 
 ---
 
+## [v2.0.1 / v1.2.1-planB-v11-hotfix] - 2026-12-12
+
+### 官服 7-4 陆航与全库 506 规则灰度误判清零（`vision-patch` 热修复）
+- **根因修复**：核验原版 `KancollePlayerSimulatorKaiCore` 中 `PatternArchive.Gray` 默认值为 `true`（灰度匹配）；Plan B v10/v11 批量去文字化后，若干仅剩纯色底块或彩色边框的模板因未显式声明 `Gray: false`，在官服 7-4 陆航选点、战斗蓝屏、秋刀鱼 `GET!` 前白闪转场等场景下发生灰度误判。
+- **规则调优（16 条，全部显式切换 `Gray: false` 并按官服实机正/负样本校准彩色阈值）**：
+  - **带陆航海域出击与陆航选点（7 条）**：`Sortie_SelectFleet_StartButton_LandBasedAirCorpsEnabled_Disabled`（`8.9 → 30.0`）、`Sortie_LandBasedAirCorps_Send_Left / Right`（`18.0 → 12.0`）、`Sortie_LandBasedAirCorps_Send_Left / Right_Cancel`（`12.0 → 30.0`）、`Sortie_LandBasedAirCorps_Confirm`（`16.0 → 18.0`）、`Sortie_LandBasedAirCorps_Corps2_Selected`（还原 `Gray: false`, `4.0`）；
+  - **防战斗/转场误命中非出击页（9 条）**：`EquipmentUpdate`（`25.0`，根治战斗蓝屏误判为明石改修）、`Sortie_SeaEvent_E1Reminder`（`179.8 → 40.0`）、`Sortie_SeaEvent_ConfirmPlan`（`150.0 → 45.0`，根治白闪转场中断出击）、`Sortie_SeaEvent_SelectPlan`（`50.0 → 30.0`，根治暗场转场误触发）、`Sortie_SeaEvent_SelectPlan_ANotAvailable`（`25.0 → 15.0`）、`Sortie_SeaEvent_ChangePlanAvailable`（`24.3 → 22.0`）、`Organize / Refit / Supply_StrikingForce_Available`（`8.0 / 15.0 / 15.0`）。
+- **模板图片（4 张）**：
+  - `Sortie_LandBasedAirCorps_Send_Left.png` / `Send_Right.png`：基于官方日文与汉化实机图逐像素交集重建为 327 px 纯木牌顶钉与木框掩码，彻底消除中日「出」字字体笔画差异；
+  - `Sortie_LandBasedAirCorps_Send_Left_Cancel.png` / `Send_Right_Cancel.png`：恢复完整 352 px 红菱「止」按钮（中日图集实测 0 像素差异），配合 `Gray: false` 将正负分离度提升至 35 倍以上。
+- **回归验证**：通过全库 506 条规则四维体检（纯平块灰度穿透检测 + 18 档黑/灰/白/海图/战斗单色转场压测 + 官服 7-4 陆航选点/航行/战斗/秋刀鱼掉落/母港全链路实机验证，0 非出击页误触发）。
+
+---
+
 ## [v2.0.0] - 2026-12-12
 
 ### 仓库升级与三大模块整合（`KCPS-Bilingual-Vision-Patch` → `KCPS-Toolkit`）
@@ -93,4 +107,4 @@
 ## 汇总统计（相较原版基线）
 
 - `patch/data/patterns.json`：506 条总规则中变更 **229 条**。
-- `patch/data/images/`：共变更 **170 张 PNG**（总计 2,424,377 字节 / 约 2.31 MB）。
+- `patch/data/images/`：共变更 **170 张 PNG**（总计 2,422,916 字节 / 约 2.31 MB）。

@@ -1,6 +1,6 @@
 {
   "patch_name": "KCPS-Bilingual-Vision-Patch",
-  "version": "v1.2.0-planB-v11",
+  "version": "v1.2.1-planB-v11-hotfix",
   "generated_at": "2026-12-12",
   "baseline": {
     "description": "Vanilla KanCollePlayerSimulatorKai data/patterns.json and data/images (pre-Plan B baseline, 2026-12-10)",
@@ -10,8 +10,8 @@
   "patterns": {
     "file": "data/patterns.json",
     "format": "kcps-relaxed-json-utf8-bom",
-    "bytes": 89851,
-    "sha256": "505b2ab5d0a0fe51af851b3493bcd58355b1e0d227650c4c9ef72b223b32bfc4",
+    "bytes": 90092,
+    "sha256": "76bd09ca5e0214ab21797569e7b970f7639d16a152db67ae81a35a420cf19b65",
     "total_rules": 506,
     "modified_rules_count": 229,
     "added_rules_count": 0,
@@ -374,7 +374,7 @@
       {
         "name": "Factory_Construction_LargeShip_InstantOn",
         "path": "Factory_Construction_LargeShip_InstantOn.png",
-        "gray": false,
+        "gray": true,
         "difference_threshold": 12.0
       },
       {
@@ -602,7 +602,7 @@
       {
         "name": "Home_CombinedFleetDisband",
         "path": "Home_CombinedFleetDisband.png",
-        "gray": false,
+        "gray": true,
         "difference_threshold": 305.4
       },
       {
@@ -614,19 +614,19 @@
       {
         "name": "Home_ExpeditionReturned_Flag_1",
         "path": "Home_ExpeditionReturned_Flag_1.png",
-        "gray": false,
+        "gray": true,
         "difference_threshold": 10.0
       },
       {
         "name": "Home_ExpeditionReturned_Flag_2",
         "path": "Home_ExpeditionReturned_Flag_2.png",
-        "gray": false,
+        "gray": true,
         "difference_threshold": 10.0
       },
       {
         "name": "Home_ExpeditionReturned_Flag_3",
         "path": "Home_ExpeditionReturned_Flag_3.png",
-        "gray": false,
+        "gray": true,
         "difference_threshold": 10.0
       },
       {
@@ -840,6 +840,12 @@
         "difference_threshold": 30.0
       },
       {
+        "name": "Organize_StrikingForce_Available",
+        "path": "Organize_StrikingForce_Available.png",
+        "gray": false,
+        "difference_threshold": 8.0
+      },
+      {
         "name": "Quest_Page_1",
         "path": "Quest_Page_1.png",
         "gray": false,
@@ -916,12 +922,6 @@
         "path": "Sortie_Advance.png",
         "gray": false,
         "difference_threshold": 40.0
-      },
-      {
-        "name": "Sortie_Compass",
-        "path": "Sortie_Compass.png",
-        "gray": true,
-        "difference_threshold": 1500.0
       },
       {
         "name": "Sortie_Compass_Dialog",
@@ -1083,13 +1083,7 @@
         "name": "Sortie_LandBasedAirCorps_Confirm",
         "path": "Sortie_LandBasedAirCorps_Confirm.png",
         "gray": false,
-        "difference_threshold": 16.0
-      },
-      {
-        "name": "Sortie_LandBasedAirCorps_Corps2_Selected",
-        "path": "Sortie_LandBasedAirCorps_Corps2_Selected.png",
-        "gray": true,
-        "difference_threshold": 4.0
+        "difference_threshold": 18.0
       },
       {
         "name": "Sortie_LandBasedAirCorps_Equipment",
@@ -1101,25 +1095,25 @@
         "name": "Sortie_LandBasedAirCorps_Send_Left",
         "path": "Sortie_LandBasedAirCorps_Send_Left.png",
         "gray": false,
-        "difference_threshold": 18.0
+        "difference_threshold": 12.0
       },
       {
         "name": "Sortie_LandBasedAirCorps_Send_Left_Cancel",
         "path": "Sortie_LandBasedAirCorps_Send_Left_Cancel.png",
         "gray": false,
-        "difference_threshold": 12.0
+        "difference_threshold": 30.0
       },
       {
         "name": "Sortie_LandBasedAirCorps_Send_Right",
         "path": "Sortie_LandBasedAirCorps_Send_Right.png",
         "gray": false,
-        "difference_threshold": 18.0
+        "difference_threshold": 12.0
       },
       {
         "name": "Sortie_LandBasedAirCorps_Send_Right_Cancel",
         "path": "Sortie_LandBasedAirCorps_Send_Right_Cancel.png",
         "gray": false,
-        "difference_threshold": 12.0
+        "difference_threshold": 30.0
       },
       {
         "name": "Sortie_LeftBottomCompass",
@@ -1275,67 +1269,73 @@
         "name": "Sortie_SeaEvent_ChangePlanAvailable",
         "path": "Sortie_SeaEvent_ChangePlanAvailable.png",
         "gray": false,
-        "difference_threshold": 24.3
+        "difference_threshold": 22.0
       },
       {
         "name": "Sortie_SeaEvent_ConfirmPlan",
         "path": "Sortie_SeaEvent_ConfirmPlan.png",
         "gray": false,
-        "difference_threshold": 150.0
+        "difference_threshold": 45.0
       },
       {
         "name": "Sortie_SeaEvent_E1Reminder",
         "path": "Sortie_SeaEvent_E1Reminder.png",
         "gray": false,
-        "difference_threshold": 179.8
+        "difference_threshold": 40.0
       },
       {
         "name": "Sortie_SeaEvent_Page2Avaliable",
         "path": "Sortie_SeaEvent_Page2Avaliable.png",
-        "gray": false,
+        "gray": true,
         "difference_threshold": 18.0
       },
       {
         "name": "Sortie_SeaEvent_Page3Avaliable",
         "path": "Sortie_SeaEvent_Page3Avaliable.png",
-        "gray": false,
+        "gray": true,
         "difference_threshold": 18.0
       },
       {
         "name": "Sortie_SeaEvent_Page4Avaliable",
         "path": "Sortie_SeaEvent_Page4Avaliable.png",
-        "gray": false,
+        "gray": true,
         "difference_threshold": 18.0
       },
       {
         "name": "Sortie_SeaEvent_PlanA",
         "path": "Sortie_SeaEvent_PlanA.png",
-        "gray": false,
+        "gray": true,
         "difference_threshold": 20.0
       },
       {
         "name": "Sortie_SeaEvent_PlanB",
         "path": "Sortie_SeaEvent_PlanB.png",
-        "gray": false,
+        "gray": true,
         "difference_threshold": 20.0
       },
       {
         "name": "Sortie_SeaEvent_PlanD",
         "path": "Sortie_SeaEvent_PlanD.png",
-        "gray": false,
+        "gray": true,
         "difference_threshold": 20.0
       },
       {
         "name": "Sortie_SeaEvent_SelectPlan",
         "path": "Sortie_SeaEvent_SelectPlan.png",
         "gray": false,
-        "difference_threshold": 50.0
+        "difference_threshold": 30.0
+      },
+      {
+        "name": "Sortie_SeaEvent_SelectPlan_ANotAvailable",
+        "path": "Sortie_SeaEvent_SelectPlan_ANotAvailable.png",
+        "gray": false,
+        "difference_threshold": 15.0
       },
       {
         "name": "Sortie_SelectFleet_StartButton_LandBasedAirCorpsEnabled_Disabled",
         "path": "Sortie_SelectFleet_StartButton_LandBasedAirCorpsEnabled_Disabled.png",
         "gray": false,
-        "difference_threshold": 8.9
+        "difference_threshold": 30.0
       },
       {
         "name": "Sortie_SelectFleet_StartButton_Normal_Disabled",
@@ -1389,7 +1389,7 @@
         "name": "Supply_StrikingForce_Available",
         "path": "Supply_StrikingForce_Available.png",
         "gray": false,
-        "difference_threshold": 6.3
+        "difference_threshold": 15.0
       }
     ]
   },
@@ -1468,7 +1468,7 @@
   "images": {
     "directory": "data/images",
     "total_count": 170,
-    "total_bytes": 2424377,
+    "total_bytes": 2422916,
     "files": [
       {
         "file": "Docking.png",
@@ -2167,23 +2167,23 @@
       },
       {
         "file": "Sortie_LandBasedAirCorps_Send_Left.png",
-        "bytes": 9799,
-        "sha256": "9c237b592c2e0bb0c2d7367eaad8c6df14277d612d6b28a4c28ced82779ae8f7"
+        "bytes": 8868,
+        "sha256": "215d3825bef4d53fad9875317a0270a8f1bfaea233759e66d7b889f1a09916d9"
       },
       {
         "file": "Sortie_LandBasedAirCorps_Send_Left_Cancel.png",
-        "bytes": 7379,
-        "sha256": "48828b3f756240bff86a31f93fbe60c444daec067fac8e952d1e762cffeb3507"
+        "bytes": 7565,
+        "sha256": "74fdc7bb130b8da5c632b733ad81dd99ec7ba416e85075597d2aa19a017da4cc"
       },
       {
         "file": "Sortie_LandBasedAirCorps_Send_Right.png",
-        "bytes": 9775,
-        "sha256": "238d1612f02be2deef1bd7c742a678ba23967e444b4a12665e97374c60caaba8"
+        "bytes": 8842,
+        "sha256": "0f305b67305fde87e30f6137de83aeb98488d4893ace88b7666342e4f98fe08a"
       },
       {
         "file": "Sortie_LandBasedAirCorps_Send_Right_Cancel.png",
-        "bytes": 7364,
-        "sha256": "05d8ef668dd9403828f0e946703a1d83fa52b92c7bbe215bd739943015bab8e4"
+        "bytes": 7581,
+        "sha256": "1198f48aaebcf35d4c7105082224072e598b4fcde8862907f4e7f89c107ab288"
       },
       {
         "file": "Sortie_LeftBottomCompass.png",
