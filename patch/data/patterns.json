@@ -1,0 +1,3389 @@
+﻿[
+	{
+		Name: "Docking",
+		Memo: "",
+		Path: "Docking.png",
+		Gray: false,
+		DifferenceThreshold: 38.0
+	},
+	{
+		Name: "Docking_Dock1Button_Highlighted",
+		Memo: "",
+		Path: "Docking_Dock1Button_Highlighted.png",
+		DifferenceThreshold: 30.0
+	},
+	{
+		Name: "Docking_Dock1Button_Normal",
+		Memo: "",
+		Path: "Docking_Dock1Button_Normal.png",
+		DifferenceThreshold: 25.0
+	},
+	{
+		Name: "Docking_Dock2Button_Highlighted",
+		Memo: "",
+		Path: "Docking_Dock2Button_Highlighted.png",
+		DifferenceThreshold: 30.0
+	},
+	{
+		Name: "Docking_Dock2Button_Normal",
+		Memo: "",
+		Path: "Docking_Dock2Button_Normal.png",
+		DifferenceThreshold: 25.0
+	},
+	{
+		Name: "Docking_Dock3Button_Highlighted",
+		Memo: "",
+		Path: "Docking_Dock3Button_Highlighted.png",
+		DifferenceThreshold: 30.0
+	},
+	{
+		Name: "Docking_Dock3Button_Normal",
+		Memo: "",
+		Path: "Docking_Dock3Button_Normal.png",
+		DifferenceThreshold: 25.0
+	},
+	{
+		Name: "Docking_Dock4Button_Highlighted",
+		Memo: "",
+		Path: "Docking_Dock4Button_Highlighted.png",
+		DifferenceThreshold: 30.0
+	},
+	{
+		Name: "Docking_Dock4Button_Normal",
+		Memo: "",
+		Path: "Docking_Dock4Button_Normal.png",
+		DifferenceThreshold: 25.0
+	},
+	{
+		Name: "Docking_DockSelector",
+		Memo: "",
+		Path: "Docking_DockSelector.png",
+		Gray: false,
+		DifferenceThreshold: 76.63
+	},
+	{
+		Name: "Docking_Repair",
+		Memo: "截图时已经排除烟雾影响。注意要同时适配点击入渠开始和高速修复。不知道为什么有的时候有截到的图片是错位的，这里采用了较大的阈值。",
+		Path: "Docking_Repair.png",
+		Gray: false,
+		DifferenceThreshold: 120.0
+	},
+	{
+		Name: "Docking_ShipSelector",
+		Memo: "",
+		Path: "Docking_ShipSelector.png",
+		Gray: false,
+		DifferenceThreshold: 28.0
+	},
+	{
+		Name: "Docking_ShipSelector_Page_1",
+		Memo: "",
+		Path: "Docking_ShipSelector_Page_1.png",
+		Gray: false,
+		DifferenceThreshold: 3.5
+	},
+	{
+		Name: "Docking_ShipSelector_Sorting_Damage",
+		Memo: "",
+		Path: "Docking_ShipSelector_Sorting_Damage.png",
+		Gray: false,
+		DifferenceThreshold: 25.0
+	},
+	{
+		Name: "Docking_ShipSelector_Sorting_Level",
+		Memo: "",
+		Path: "Docking_ShipSelector_Sorting_Level.png",
+		Gray: false,
+		DifferenceThreshold: 25.0
+	},
+	{
+		Name: "Docking_ShipSelector_Sorting_Morale",
+		Memo: "2023年11月28日新增。",
+		Path: "Docking_ShipSelector_Sorting_Morale.png",
+		Gray: false,
+		DifferenceThreshold: 25.0
+	},
+	{
+		Name: "Docking_ShipSelector_Sorting_New",
+		Memo: "",
+		Path: "Docking_ShipSelector_Sorting_New.png",
+		Gray: false,
+		DifferenceThreshold: 25.0
+	},
+	{
+		Name: "Docking_ShipSelector_Sorting_RepairTime",
+		Memo: "",
+		Path: "Docking_ShipSelector_Sorting_RepairTime.png",
+		Gray: false,
+		DifferenceThreshold: 25.0
+	},
+	{
+		Name: "Docking_ShipSelector_Sorting_Type",
+		Memo: "",
+		Path: "Docking_ShipSelector_Sorting_Type.png",
+		Gray: false,
+		DifferenceThreshold: 25.0
+	},
+	{
+		Name: "Docking_ShipStatus",
+		Memo: "截图已避开烟雾影响区域。",
+		Path: "Docking_ShipStatus.png",
+		Gray: false,
+		DifferenceThreshold: 50.0
+	},
+	{
+		Name: "Docking_ShipStatus_InstantRepairCheckBox_Checked",
+		Memo: "",
+		Path: "Docking_ShipStatus_InstantRepairCheckBox_Checked.png",
+		Gray: false,
+
+		DifferenceThreshold: 110.0
+	},
+	{
+		Name: "Docking_ShipStatus_InstantRepairCheckBox_Unchecked",
+		Memo: "",
+		Path: "Docking_ShipStatus_InstantRepairCheckBox_Unchecked.png",
+		Gray: false,
+
+		DifferenceThreshold: 35.0
+	},
+	{
+		Name: "Docking_ShipStatus_StartButton_Disabled",
+		Memo: "",
+		Path: "Docking_ShipStatus_StartButton_Disabled.png",
+		Gray: false,
+		DifferenceThreshold: 180.0
+	},
+	{
+		Name: "EquipmentUpdate",
+		Memo: "",
+		Path: "EquipmentUpdate.png",
+		DifferenceThreshold: 8.0
+	},
+	{
+		Name: "Exercise_OpponentDetail",
+		Memo: "",
+		Path: "Exercise_OpponentDetail.png",
+		Gray: false,
+		DifferenceThreshold: 60.0
+	},
+	{
+		Name: "Exercise_SelectFleet",
+		Memo: "",
+		Path: "Exercise_SelectFleet.png",
+		Gray: true,
+		DifferenceThreshold: 45.0
+	},
+	{
+		Name: "Exercise_SelectFleet_Fleet1",
+		Memo: "为避免烟雾影响，不使用这个模板",
+		Path: "Exercise_SelectFleet_Fleet1.png",
+		DifferenceThreshold: 3.0
+	},
+	{
+		Name: "Exercise_SelectFleet_Fleet2",
+		Memo: "",
+		Path: "Exercise_SelectFleet_Fleet2.png",
+		DifferenceThreshold: 4.5
+	},
+	{
+		Name: "Exercise_SelectFleet_Fleet3",
+		Memo: "",
+		Path: "Exercise_SelectFleet_Fleet3.png",
+		DifferenceThreshold: 3.5
+	},
+	{
+		Name: "Exercise_SelectFleet_Fleet4",
+		Memo: "",
+		Path: "Exercise_SelectFleet_Fleet4.png",
+		DifferenceThreshold: 4.0
+	},
+	{
+		Name: "Exercise_SelectOpponent",
+		Memo: "",
+		Path: "Exercise_SelectOpponent.png",
+		Gray: true,
+		DifferenceThreshold: 45.0
+	},
+	{
+		Name: "Expedition_DecideButton_Highlighted",
+		Memo: "2019/07/18UI变更。",
+		Path: "Expedition_DecideButton_Highlighted.png",
+		Gray: false,
+
+		DifferenceThreshold: 60.0
+	},
+	{
+		Name: "Expedition_DecideButton_Normal",
+		Memo: "2019/07/18UI变更。",
+		Path: "Expedition_DecideButton_Normal.png",
+		Gray: false,
+
+		DifferenceThreshold: 35.0
+	},
+	{
+		Name: "Expedition_Fleet2_Selected",
+		Memo: "已考虑进烟雾影响。2019/08/08UI更新。",
+		Path: "Expedition_Fleet2_Selected.png",
+		Gray: false,
+		DifferenceThreshold: 6.0
+	},
+	{
+		Name: "Expedition_Fleet3_Selected",
+		Memo: "2019/08/08UI更新。",
+		Path: "Expedition_Fleet3_Selected.png",
+		Gray: false,
+		DifferenceThreshold: 6.0
+	},
+	{
+		Name: "Expedition_Fleet4_Selected",
+		Memo: "2019/08/08UI更新。",
+		Path: "Expedition_Fleet4_Selected.png",
+		Gray: false,
+		DifferenceThreshold: 6.5
+	},
+	{
+		Name: "Expedition_Sea1_LastExpedition",
+		Memo: "需要找到能明显区别那一页远征的特征，尽量不要依赖文字，因为会有字体问题。2019/08/08UI更新。因为阈值15总有人说67%分辨率会偶尔放错远征，所以再调小一点试试。",
+		Path: "Expedition_Sea1_LastExpedition.png",
+		Gray: true,
+		DifferenceThreshold: 18.0
+	},
+	{
+		Name: "Expedition_Sea1_Selected",
+		Memo: "2019/07/18UI变更。",
+		Path: "Expedition_Sea1_Selected.png",
+		Gray: false,
+		DifferenceThreshold: 40.0
+	},
+	{
+		Name: "Expedition_Sea2_LastExpedition",
+		Memo: "需要找到能明显区别那一页远征的特征，尽量不要依赖文字，因为会有字体问题。2019/08/08UI更新。之前镇守府海域调了阈值后好像没人说会发错远征了，有人说这一页会发错远征，所以从15再调小一点。",
+		Path: "Expedition_Sea2_LastExpedition.png",
+		Gray: true,
+		DifferenceThreshold: 18.0
+	},
+	{
+		Name: "Expedition_Sea2_Selected",
+		Memo: "2019/07/18UI变更。",
+		Path: "Expedition_Sea2_Selected.png",
+		Gray: false,
+		DifferenceThreshold: 50.0
+	},
+	{
+		Name: "Expedition_Sea3_Selected",
+		Memo: "2019/07/18UI变更。",
+		Path: "Expedition_Sea3_Selected.png",
+		Gray: false,
+		DifferenceThreshold: 45.0
+	},
+	{
+		Name: "Expedition_Sea4_LastExpedition",
+		Memo: "需要找到能明显区别那一页远征的特征，尽量不要依赖文字，因为会有字体问题。2019/08/08UI更新。",
+		Path: "Expedition_Sea4_LastExpedition.png",
+		Gray: true,
+		DifferenceThreshold: 45.0
+	},
+	{
+		Name: "Expedition_Sea4_Selected",
+		Memo: "2020/01/31UI变更。因为向下按钮挡住了判断区域，所以用排除法。",
+		Path: "Expedition_Sea4_Selected.png",
+		Gray: false,
+		DifferenceThreshold: 40.0
+	},
+	{
+		Name: "Expedition_Sea5_LastExpedition",
+		Memo: "需要找到能明显区别那一页远征的特征，尽量不要依赖文字，因为会有字体问题。",
+		Path: "Expedition_Sea5_LastExpedition.png",
+		Gray: true,
+		DifferenceThreshold: 45.0
+	},
+	{
+		Name: "Expedition_Sea5_Selected",
+		Memo: "2019/07/18UI变更。",
+		Path: "Expedition_Sea5_Selected.png",
+		Gray: false,
+		DifferenceThreshold: 50.0
+	},
+	{
+		Name: "Expedition_Sea6_Selected",
+		Memo: "2019/07/18UI变更。",
+		Path: "Expedition_Sea6_Selected.png",
+		Gray: false,
+		DifferenceThreshold: 40.0
+	},
+	{
+		Name: "Expedition_Sea7_Selected",
+		Memo: "2019/07/18UI变更。",
+		Path: "Expedition_Sea7_Selected.png",
+		Gray: false,
+		DifferenceThreshold: 45.0
+	},
+	{
+		Name: "Expedition_SeaEvent_NotAvaliable",
+		Memo: "2019/07/18UI变更后需要再下一次活动时获取。",
+		Path: "Expedition_SeaEvent_NotAvaliable.png",
+		Gray: true,
+		DifferenceThreshold: 0.9
+	},
+	{
+		Name: "Expedition_SeaEvent_Selected",
+		Memo: "和其他海域的截图策略不同，因为每次活动，活动海域图标的位置都会变，所以只能用排除法。UI更新后于2019夏活获取。",
+		Path: "Expedition_SeaEvent_Selected.png",
+		Gray: false,
+		DifferenceThreshold: 65.0
+	},
+	{
+		Name: "Expedition_SelectExpedition",
+		Memo: "远征详细字样。最好不要使用远征选择字样，因为在选了远征后它会变暗。2019/07/18UI变更。",
+		Path: "Expedition_SelectExpedition.png",
+		Gray: false,
+		DifferenceThreshold: 35.64
+	},
+	{
+		Name: "Expedition_SelectFleet",
+		Memo: "",
+		Path: "Expedition_SelectFleet.png",
+		Gray: false,
+		DifferenceThreshold: 18.0
+	},
+	{
+		Name: "Expedition_SelectFleet_StartButton_Disabled",
+		Memo: "阈值比较紧张",
+		Path: "Expedition_StartButton_Disabled.png",
+		Gray: false,
+		DifferenceThreshold: 20.0
+	},
+	{
+		Name: "Expedition_StopButton_Disabled",
+		Memo: "2019/07/18UI变更。",
+		Path: "Expedition_StopButton_Disabled.png",
+		Gray: false,
+
+		DifferenceThreshold: 30.0
+	},
+	{
+		Name: "Expedition_StopButton_Highlighted",
+		Memo: "用于判断远征发出。2019/07/18UI变更。",
+		Path: "Expedition_StopButton_Highlighted.png",
+		Gray: false,
+
+		DifferenceThreshold: 45.0
+	},
+	{
+		Name: "Expedition_StopButton_Normal",
+		Memo: "用于判断远征发出。2019/07/18UI变更。",
+		Path: "Expedition_StopButton_Normal.png",
+		Gray: false,
+
+		DifferenceThreshold: 35.0
+	},
+	{
+		Name: "Expedition_TemporaryResupplyButton_Hided",
+		Memo: "",
+		Path: "Expedition_TemporaryResupplyButton_Hided.png",
+		Gray: true,
+		DifferenceThreshold: 15.0
+	},
+	{
+		Name: "Factory",
+		Memo: "",
+		Path: "Factory.png",
+		Gray: false,
+		DifferenceThreshold: 45.0
+	},
+	{
+		Name: "Factory_Construction",
+		Memo: "",
+		Path: "Factory_Construction.png",
+		Gray: false,
+		DifferenceThreshold: 35.0
+	},
+	{
+		Name: "Factory_Construction_Dock1_Finished",
+		Memo: "",
+		Path: "Factory_Construction_Dock1_Finished.png",
+		Gray: false,
+		DifferenceThreshold: 100.0
+	},
+	{
+		Name: "Factory_Construction_Dock1_Idle",
+		Memo: "",
+		Path: "Factory_Construction_Dock1_Idle.png",
+		Gray: false,
+		DifferenceThreshold: 65.0
+	},
+	{
+		Name: "Factory_Construction_Dock1_UnderConstruction",
+		Memo: "",
+		Path: "Factory_Construction_Dock1_UnderConstruction.png",
+		Gray: false,
+		DifferenceThreshold: 25.0
+	},
+	{
+		Name: "Factory_Construction_Dock2_Finished",
+		Memo: "",
+		Path: "Factory_Construction_Dock2_Finished.png",
+		Gray: false,
+		DifferenceThreshold: 160.0
+	},
+	{
+		Name: "Factory_Construction_Dock2_Idle",
+		Memo: "",
+		Path: "Factory_Construction_Dock2_Idle.png",
+		Gray: false,
+		DifferenceThreshold: 20.0
+	},
+	{
+		Name: "Factory_Construction_Dock2_UnderConstruction",
+		Memo: "",
+		Path: "Factory_Construction_Dock2_UnderConstruction.png",
+		Gray: false,
+		DifferenceThreshold: 20.0
+	},
+	{
+		Name: "Factory_Construction_Dock3_Finished",
+		Memo: "",
+		Path: "Factory_Construction_Dock3_Finished.png",
+		Gray: false,
+		DifferenceThreshold: 160.0
+	},
+	{
+		Name: "Factory_Construction_Dock3_Idle",
+		Memo: "",
+		Path: "Factory_Construction_Dock3_Idle.png",
+		Gray: false,
+		DifferenceThreshold: 20.0
+	},
+	{
+		Name: "Factory_Construction_Dock3_UnderConstruction",
+		Memo: "",
+		Path: "Factory_Construction_Dock3_UnderConstruction.png",
+		Gray: false,
+		DifferenceThreshold: 20.0
+	},
+	{
+		Name: "Factory_Construction_Dock4_Finished",
+		Memo: "",
+		Path: "Factory_Construction_Dock4_Finished.png",
+		DifferenceThreshold: 17.0
+	},
+	{
+		Name: "Factory_Construction_Dock4_Idle",
+		Memo: "",
+		Path: "Factory_Construction_Dock4_Idle.png",
+		Gray: false,
+		DifferenceThreshold: 20.0
+	},
+	{
+		Name: "Factory_Construction_Dock4_UnderConstruction",
+		Memo: "",
+		Path: "Factory_Construction_Dock4_UnderConstruction.png",
+		Gray: false,
+		DifferenceThreshold: 20.0
+	},
+	{
+		Name: "Factory_Construction_Instant",
+		Memo: "和高速修复并没有重合的部分。去掉了会被UI样式和背景影响的部分。",
+		Path: "Factory_Construction_Instant.png",
+		Gray: false,
+		DifferenceThreshold: 120.0
+	},
+	{
+		Name: "Factory_Construction_LargeShip",
+		Memo: "",
+		Path: "Factory_Construction_LargeShip.png",
+		DifferenceThreshold: 110.0
+	},
+	{
+		Name: "Factory_Construction_LargeShip_Digit0",
+		Memo: "",
+		Path: "Factory_Construction_LargeShip_Digit0.png",
+		Gray: true,
+		DifferenceThreshold: 8.0
+	},
+	{
+		Name: "Factory_Construction_LargeShip_Digit1",
+		Memo: "",
+		Path: "Factory_Construction_LargeShip_Digit1.png",
+		Gray: true,
+		DifferenceThreshold: 8.0
+	},
+	{
+		Name: "Factory_Construction_LargeShip_Digit2",
+		Memo: "",
+		Path: "Factory_Construction_LargeShip_Digit2.png",
+		Gray: true,
+		DifferenceThreshold: 8.0
+	},
+	{
+		Name: "Factory_Construction_LargeShip_Digit3",
+		Memo: "",
+		Path: "Factory_Construction_LargeShip_Digit3.png",
+		Gray: true,
+		DifferenceThreshold: 8.0
+	},
+	{
+		Name: "Factory_Construction_LargeShip_Digit4",
+		Memo: "",
+		Path: "Factory_Construction_LargeShip_Digit4.png",
+		Gray: true,
+		DifferenceThreshold: 8.0
+	},
+	{
+		Name: "Factory_Construction_LargeShip_Digit5",
+		Memo: "",
+		Path: "Factory_Construction_LargeShip_Digit5.png",
+		Gray: true,
+		DifferenceThreshold: 8.0
+	},
+	{
+		Name: "Factory_Construction_LargeShip_Digit6",
+		Memo: "",
+		Path: "Factory_Construction_LargeShip_Digit6.png",
+		Gray: true,
+		DifferenceThreshold: 8.0
+	},
+	{
+		Name: "Factory_Construction_LargeShip_Digit7",
+		Memo: "",
+		Path: "Factory_Construction_LargeShip_Digit7.png",
+		Gray: true,
+		DifferenceThreshold: 8.0
+	},
+	{
+		Name: "Factory_Construction_LargeShip_Digit8",
+		Memo: "",
+		Path: "Factory_Construction_LargeShip_Digit8.png",
+		Gray: true,
+		DifferenceThreshold: 8.0
+	},
+	{
+		Name: "Factory_Construction_LargeShip_Digit9",
+		Memo: "",
+		Path: "Factory_Construction_LargeShip_Digit9.png",
+		Gray: true,
+		DifferenceThreshold: 8.0
+	},
+	{
+		Name: "Factory_Construction_LargeShip_InstantOff",
+		Memo: "",
+		Path: "Factory_Construction_LargeShip_InstantOff.png",
+		Gray: true,
+		DifferenceThreshold: 12.0
+	},
+	{
+		Name: "Factory_Construction_LargeShip_InstantOn",
+		Memo: "",
+		Path: "Factory_Construction_LargeShip_InstantOn.png",
+		DifferenceThreshold: 12.0
+	},
+	{
+		Name: "Factory_Construction_LargeShip_Material1",
+		Memo: "",
+		Path: "Factory_Construction_LargeShip_Material1.png",
+		Gray: true,
+		DifferenceThreshold: 12.0
+	},
+	{
+		Name: "Factory_Construction_LargeShip_Material100",
+		Memo: "",
+		Path: "Factory_Construction_LargeShip_Material100.png",
+		Gray: true,
+		DifferenceThreshold: 12.0
+	},
+	{
+		Name: "Factory_Construction_LargeShip_Material20",
+		Memo: "",
+		Path: "Factory_Construction_LargeShip_Material20.png",
+		Gray: true,
+		DifferenceThreshold: 12.0
+	},
+	{
+		Name: "Factory_Construction_Regular",
+		Memo: "",
+		Path: "Factory_Construction_Regular.png",
+		Gray: false,
+		DifferenceThreshold: 45.0
+	},
+	{
+		Name: "Factory_Construction_Regular_Digit0",
+		Memo: "",
+		Path: "Factory_Construction_Regular_Digit0.png",
+		Gray: true,
+		DifferenceThreshold: 14.0
+	},
+	{
+		Name: "Factory_Construction_Regular_Digit1",
+		Memo: "",
+		Path: "Factory_Construction_Regular_Digit1.png",
+		Gray: true,
+		DifferenceThreshold: 14.0
+	},
+	{
+		Name: "Factory_Construction_Regular_Digit2",
+		Memo: "",
+		Path: "Factory_Construction_Regular_Digit2.png",
+		Gray: true,
+		DifferenceThreshold: 14.0
+	},
+	{
+		Name: "Factory_Construction_Regular_Digit3",
+		Memo: "",
+		Path: "Factory_Construction_Regular_Digit3.png",
+		Gray: true,
+		DifferenceThreshold: 14.0
+	},
+	{
+		Name: "Factory_Construction_Regular_Digit4",
+		Memo: "",
+		Path: "Factory_Construction_Regular_Digit4.png",
+		Gray: true,
+		DifferenceThreshold: 14.0
+	},
+	{
+		Name: "Factory_Construction_Regular_Digit5",
+		Memo: "",
+		Path: "Factory_Construction_Regular_Digit5.png",
+		Gray: true,
+		DifferenceThreshold: 14.0
+	},
+	{
+		Name: "Factory_Construction_Regular_Digit6",
+		Memo: "",
+		Path: "Factory_Construction_Regular_Digit6.png",
+		Gray: true,
+		DifferenceThreshold: 14.0
+	},
+	{
+		Name: "Factory_Construction_Regular_Digit7",
+		Memo: "",
+		Path: "Factory_Construction_Regular_Digit7.png",
+		Gray: true,
+		DifferenceThreshold: 14.0
+	},
+	{
+		Name: "Factory_Construction_Regular_Digit8",
+		Memo: "",
+		Path: "Factory_Construction_Regular_Digit8.png",
+		Gray: true,
+		DifferenceThreshold: 14.0
+	},
+	{
+		Name: "Factory_Construction_Regular_Digit9",
+		Memo: "",
+		Path: "Factory_Construction_Regular_Digit9.png",
+		Gray: true,
+		DifferenceThreshold: 14.0
+	},
+	{
+		Name: "Factory_Construction_Regular_InstantOff",
+		Memo: "",
+		Path: "Factory_Construction_Regular_InstantOff.png",
+		Gray: false,
+
+		DifferenceThreshold: 4.5
+	},
+	{
+		Name: "Factory_Construction_Regular_InstantOn",
+		Memo: "",
+		Path: "Factory_Construction_Regular_InstantOn.png",
+		Gray: false,
+
+		DifferenceThreshold: 75.0
+	},
+	{
+		Name: "Factory_Construction_Warning",
+		Memo: "",
+		Path: "Factory_Construction_Warning.png",
+		Gray: true,
+		DifferenceThreshold: 1000.0
+	},
+	{
+		Name: "Factory_Development",
+		Memo: "",
+		Path: "Factory_Development.png",
+		Gray: false,
+		DifferenceThreshold: 45.0
+	},
+	{
+		Name: "Factory_Development_Digit0",
+		Memo: "",
+		Path: "Factory_Development_Digit0.png",
+		Gray: true,
+		DifferenceThreshold: 12.0
+	},
+	{
+		Name: "Factory_Development_Digit1",
+		Memo: "",
+		Path: "Factory_Development_Digit1.png",
+		Gray: true,
+		DifferenceThreshold: 12.0
+	},
+	{
+		Name: "Factory_Development_Digit2",
+		Memo: "",
+		Path: "Factory_Development_Digit2.png",
+		Gray: true,
+		DifferenceThreshold: 12.0
+	},
+	{
+		Name: "Factory_Development_Digit3",
+		Memo: "",
+		Path: "Factory_Development_Digit3.png",
+		Gray: true,
+		DifferenceThreshold: 12.0
+	},
+	{
+		Name: "Factory_Development_Digit4",
+		Memo: "",
+		Path: "Factory_Development_Digit4.png",
+		Gray: true,
+		DifferenceThreshold: 12.0
+	},
+	{
+		Name: "Factory_Development_Digit5",
+		Memo: "",
+		Path: "Factory_Development_Digit5.png",
+		Gray: true,
+		DifferenceThreshold: 12.0
+	},
+	{
+		Name: "Factory_Development_Digit6",
+		Memo: "",
+		Path: "Factory_Development_Digit6.png",
+		Gray: true,
+		DifferenceThreshold: 12.0
+	},
+	{
+		Name: "Factory_Development_Digit7",
+		Memo: "",
+		Path: "Factory_Development_Digit7.png",
+		Gray: true,
+		DifferenceThreshold: 12.0
+	},
+	{
+		Name: "Factory_Development_Digit8",
+		Memo: "",
+		Path: "Factory_Development_Digit8.png",
+		Gray: true,
+		DifferenceThreshold: 12.0
+	},
+	{
+		Name: "Factory_Development_Digit9",
+		Memo: "",
+		Path: "Factory_Development_Digit9.png",
+		Gray: true,
+		DifferenceThreshold: 12.0
+	},
+	{
+		Name: "Factory_Development_Triple_Off",
+		Memo: "",
+		Path: "Factory_Development_Triple_Off.png",
+		Gray: false,
+
+		DifferenceThreshold: 30.0
+	},
+	{
+		Name: "Factory_Development_Triple_On",
+		Memo: "",
+		Path: "Factory_Development_Triple_On.png",
+		Gray: false,
+
+		DifferenceThreshold: 30.0
+	},
+	{
+		Name: "Factory_ScrapShip_Equipment_Keep",
+		Memo: "",
+		Path: "Factory_ScrapShip_Equipment_Keep.png",
+		Gray: false,
+
+		DifferenceThreshold: 15.0
+	},
+	{
+		Name: "Factory_ScrapShip_Equipment_Scrap",
+		Memo: "",
+		Path: "Factory_ScrapShip_Equipment_Scrap.png",
+		Gray: false,
+
+		DifferenceThreshold: 35.0
+	},
+	{
+		Name: "Factory_ScrapShip_ScrapButton_Hidded",
+		Memo: "",
+		Path: "Factory_ScrapShip_ScrapButton_Hidded.png",
+		Gray: false,
+		DifferenceThreshold: 5.0
+	},
+	{
+		Name: "Factory_ScrapShip_ScrapButton_Highlighted",
+		Memo: "",
+		Path: "Factory_ScrapShip_ScrapButton_Highlighted.png",
+		Gray: false,
+
+		DifferenceThreshold: 120.0
+	},
+	{
+		Name: "Factory_ScrapShip_ScrapButton_Normal",
+		Memo: "",
+		Path: "Factory_ScrapShip_ScrapButton_Normal.png",
+		Gray: false,
+
+		DifferenceThreshold: 100.0
+	},
+	{
+		Name: "Factory_ScrapShip_ShipSelector",
+		Memo: "2025年7月26日更新后有改动。",
+		Path: "Factory_ScrapShip_ShipSelector.png",
+		Gray: false,
+		DifferenceThreshold: 25.36
+	},
+	{
+		Name: "Factory_ScrapShip_ShipSelector_Page_1",
+		Memo: "",
+		Path: "Factory_ScrapShip_ShipSelector_Page_1.png",
+		Gray: false,
+		DifferenceThreshold: 3.0
+	},
+	{
+		Name: "Factory_ScrapShip_ShipSelector_SelectAllButton_Selected",
+		Memo: "2025年7月26日更新后添加。2026年7月20日处理用户反馈1.6版阈值问题时阈值由1.8调高到5。",
+		Path: "Factory_ScrapShip_ShipSelector_SelectAllButton_Selected.png",
+		Gray: false,
+
+		DifferenceThreshold: 15.0
+	},
+	{
+		Name: "Factory_ScrapShip_ShipSelector_SelectAllButton_Unselected",
+		Memo: "2025年7月26日更新后添加。2026年7月20日处理用户反馈1.6版阈值问题时阈值由0.6调高到2。",
+		Path: "Factory_ScrapShip_ShipSelector_SelectAllButton_Unselected.png",
+		DifferenceThreshold: 2.0
+	},
+	{
+		Name: "Factory_ScrapShip_ShipSelector_Ship_CheckMark",
+		Memo: "阈值紧张",
+		Path: "Factory_ScrapShip_ShipSelector_Ship_CheckMark.png",
+		DifferenceThreshold: 1.2
+	},
+	{
+		Name: "Factory_ScrapShip_ShipSelector_Sorting_Damage",
+		Memo: "",
+		Path: "Factory_ScrapShip_ShipSelector_Sorting_Damage.png",
+		Gray: false,
+		DifferenceThreshold: 25.0
+	},
+	{
+		Name: "Factory_ScrapShip_ShipSelector_Sorting_Level",
+		Memo: "",
+		Path: "Factory_ScrapShip_ShipSelector_Sorting_Level.png",
+		Gray: false,
+		DifferenceThreshold: 25.0
+	},
+	{
+		Name: "Factory_ScrapShip_ShipSelector_Sorting_New",
+		Memo: "",
+		Path: "Factory_ScrapShip_ShipSelector_Sorting_New.png",
+		Gray: false,
+		DifferenceThreshold: 25.0
+	},
+	{
+		Name: "Factory_ScrapShip_ShipSelector_Sorting_Type",
+		Memo: "",
+		Path: "Factory_ScrapShip_ShipSelector_Sorting_Type.png",
+		Gray: false,
+		DifferenceThreshold: 25.0
+	},
+	{
+		Name: "Factory_SelectDockPurpose",
+		Memo: "",
+		Path: "Factory_SelectDockPurpose.png",
+		Gray: false,
+		DifferenceThreshold: 117.24
+	},
+	{
+		Name: "GameStart_Button_Highlighted",
+		Memo: "",
+		Path: "GameStart_Button_Highlighted.png",
+		Gray: false,
+		DifferenceThreshold: 140.0
+	},
+	{
+		Name: "GameStart_Button_Normal",
+		Memo: "",
+		Path: "GameStart_Button_Normal.png",
+		Gray: false,
+		DifferenceThreshold: 140.0
+	},
+	{
+		Name: "Get",
+		Memo: "获得道具或者新舰船",
+		Path: "Get.png",
+		Gray: false,
+		DifferenceThreshold: 35.0
+	},
+	{
+		Name: "GetReward",
+		Memo: "",
+		Path: "GetReward.png",
+		Gray: false,
+		DifferenceThreshold: 30.0
+	},
+	{
+		Name: "Home_CombinedFleetDisband",
+		Memo: "把提速战舰编入联合舰队后再拆掉锅炉后回母港会显示这个。",
+		Path: "Home_CombinedFleetDisband.png",
+		DifferenceThreshold: 500.0
+	},
+	{
+		Name: "Home_DockingButton_Normal",
+		Memo: "",
+		Path: "Home_DockingButton_Normal.png",
+		Gray: true,
+		DifferenceThreshold: 150.0
+	},
+	{
+		Name: "Home_ExpeditionReturned_Bonus",
+		Memo: "",
+		Path: "Home_ExpeditionReturned_Bonus.png",
+		Gray: false,
+		DifferenceThreshold: 80.0
+	},
+	{
+		Name: "Home_ExpeditionReturned_ContinueMark",
+		Memo: "某些舰船的立绘会导致阈值需要调高",
+		Path: "Home_ExpeditionReturned_ContinueMark.png",
+		Gray: false,
+		DifferenceThreshold: 25.0
+	},
+	{
+		Name: "Home_ExpeditionReturned_Flag_1",
+		Memo: "显示远征舰队归来。一式UI。2023年7月7日游戏更新。",
+		Path: "Home_ExpeditionReturned_Flag_1.png",
+		DifferenceThreshold: 10.0
+	},
+	{
+		Name: "Home_ExpeditionReturned_Flag_2",
+		Memo: "显示远征舰队归来。二式UI。2023年7月7日游戏更新。",
+		Path: "Home_ExpeditionReturned_Flag_2.png",
+		DifferenceThreshold: 10.0
+	},
+	{
+		Name: "Home_ExpeditionReturned_Flag_3",
+		Memo: "显示远征舰队归来。三式UI。2023年7月7日游戏更新。",
+		Path: "Home_ExpeditionReturned_Flag_3.png",
+		DifferenceThreshold: 10.0
+	},
+	{
+		Name: "Home_ExpeditionReturned_Rank",
+		Memo: "",
+		Path: "Home_ExpeditionReturned_Rank.png",
+		Gray: false,
+		DifferenceThreshold: 220.0
+	},
+	{
+		Name: "Home_FriendFleet",
+		Memo: "",
+		Path: "Home_FriendFleet.png",
+		DifferenceThreshold: 150.0
+	},
+	{
+		Name: "Home_FriendFleet_Disable",
+		Memo: "",
+		Path: "Home_FriendFleet_Disable.png",
+		DifferenceThreshold: 40.0
+	},
+	{
+		Name: "Home_FriendFleet_Enable",
+		Memo: "",
+		Path: "Home_FriendFleet_Enable.png",
+		DifferenceThreshold: 40.0
+	},
+	{
+		Name: "Home_FriendFleet_Powerful",
+		Memo: "当不使用友军舰队时该模板不可用",
+		Path: "Home_FriendFleet_Powerful.png",
+		DifferenceThreshold: 40.0
+	},
+	{
+		Name: "Home_FriendFleet_Regular",
+		Memo: "当不使用友军舰队时该模板不可用",
+		Path: "Home_FriendFleet_Regular.png",
+		DifferenceThreshold: 40.0
+	},
+	{
+		Name: "Home_FriendFleetAvailable_A",
+		Memo: "TODO：根据多种UI优化",
+		Path: "Home_FriendFleetAvailable_A.png",
+		Gray: true,
+		DifferenceThreshold: 600.0
+	},
+	{
+		Name: "Home_FriendFleetAvailable_B",
+		Memo: "TODO：根据多种UI优化",
+		Path: "Home_FriendFleetAvailable_B.png",
+		Gray: true,
+		DifferenceThreshold: 180.0
+	},
+	{
+		Name: "Home_Gear",
+		Memo: "母港右下角的齿轮。不可以用作判断页面，因为有些没稳定的画面时会匹配上这个，导致找不到路径",
+		Path: "Home_Gear.png",
+		DifferenceThreshold: 10.0
+	},
+	{
+		Name: "Home_OrganizeButton_Normal",
+		Memo: "",
+		Path: "Home_OrganizeButton_Normal.png",
+		DifferenceThreshold: 150.0
+	},
+	{
+		Name: "Home_Setting_Interface",
+		Memo: "",
+		Path: "Home_Setting_Interface.png",
+		DifferenceThreshold: 0.5
+	},
+	{
+		Name: "Home_Setting_Sound",
+		Memo: "",
+		Path: "Home_Setting_Sound.png",
+		DifferenceThreshold: 0.5
+	},
+	{
+		Name: "Home_Sortie",
+		Memo: "",
+		Path: "Home_Sortie.png",
+		Gray: false,
+		DifferenceThreshold: 200.0
+	},
+	{
+		Name: "Home_SortieButton_Normal",
+		Memo: "",
+		Path: "Home_SortieButton_Normal.png",
+		DifferenceThreshold: 100.0
+	},
+	{
+		Name: "Home_Sub",
+		Memo: "",
+		Path: "Home_Sub.png",
+		Gray: true,
+		DifferenceThreshold: 16.0
+	},
+	{
+		Name: "Home_SupplyButton_Normal",
+		Memo: "",
+		Path: "Home_SupplyButton_Normal.png",
+		DifferenceThreshold: 150.0
+	},
+	{
+		Name: "Maintenance",
+		Memo: "",
+		Path: "Maintenance.png",
+		DifferenceThreshold: 2500.0
+	},
+	{
+		Name: "NetworkError",
+		Memo: "猫了",
+		Path: "NetworkError.png",
+		Gray: true,
+		DifferenceThreshold: 500.0
+	},
+	{
+		Name: "Organize",
+		Memo: "",
+		Path: "Organize.png",
+		Gray: false,
+		DifferenceThreshold: 45.0
+	},
+	{
+		Name: "Organize_CombinedFleet_Allowed",
+		Memo: "为避免误判，增加这个模板判断。",
+		Path: "Organize_CombinedFleet_Allowed.png",
+		Gray: false,
+
+		DifferenceThreshold: 35.0
+	},
+	{
+		Name: "Organize_CombinedFleet_CarrierTaskForce_Allowed",
+		Memo: "取不重叠部分",
+		Path: "Organize_CombinedFleet_CarrierTaskForce_Allowed.png",
+		DifferenceThreshold: 3.0
+	},
+	{
+		Name: "Organize_CombinedFleet_CarrierTaskForce_NotAllowed",
+		Memo: "取不重叠部分",
+		Path: "Organize_CombinedFleet_CarrierTaskForce_NotAllowed.png",
+		DifferenceThreshold: 3.0
+	},
+	{
+		Name: "Organize_CombinedFleet_NotAllowed",
+		Memo: "为避免误判，增加这个模板判断。",
+		Path: "Organize_CombinedFleet_NotAllowed.png",
+		Gray: false,
+
+		DifferenceThreshold: 25.0
+	},
+	{
+		Name: "Organize_CombinedFleet_SelectType",
+		Memo: "",
+		Path: "Organize_CombinedFleet_SelectType.png",
+		DifferenceThreshold: 450.0
+	},
+	{
+		Name: "Organize_CombinedFleet_SurfaceTaskForce_Allowed",
+		Memo: "取不重叠部分",
+		Path: "Organize_CombinedFleet_SurfaceTaskForce_Allowed.png",
+		DifferenceThreshold: 6.0
+	},
+	{
+		Name: "Organize_CombinedFleet_SurfaceTaskForce_NotAllowed",
+		Memo: "取不重叠部分",
+		Path: "Organize_CombinedFleet_SurfaceTaskForce_NotAllowed.png",
+		Gray: true,
+		DifferenceThreshold: 6.0
+	},
+	{
+		Name: "Organize_CombinedFleet_TransportEscortFleet_Allowed",
+		Memo: "取不重叠部分",
+		Path: "Organize_CombinedFleet_TransportEscortFleet_Allowed.png",
+		DifferenceThreshold: 1.0
+	},
+	{
+		Name: "Organize_CombinedFleet_TransportEscortFleet_NotAllowed",
+		Memo: "取不重叠部分",
+		Path: "Organize_CombinedFleet_TransportEscortFleet_NotAllowed.png",
+		DifferenceThreshold: 0.6
+	},
+	{
+		Name: "Organize_Confirm",
+		Memo: "已排除烟雾影响",
+		Path: "Organize_Confirm.png",
+		Gray: false,
+		DifferenceThreshold: 80.0
+	},
+	{
+		Name: "Organize_Confirm_ChangeButton_Disabled",
+		Memo: "",
+		Path: "Organize_Confirm_ChangeButton_Disabled.png",
+		Gray: false,
+		DifferenceThreshold: 80.0
+	},
+	{
+		Name: "Organize_Expand",
+		Memo: "",
+		Path: "Organize_Expand.png",
+		Gray: false,
+		DifferenceThreshold: 30.0
+	},
+	{
+		Name: "Organize_Fleet_Combined",
+		Memo: "",
+		Path: "Organize_Fleet_Combined.png",
+		Gray: true,
+		DifferenceThreshold: 13.0
+	},
+	{
+		Name: "Organize_Fleet1_Seleted",
+		Memo: "2019/08/08UI更新。",
+		Path: "Organize_Fleet1_Seleted.png",
+		DifferenceThreshold: 2.5
+	},
+	{
+		Name: "Organize_Fleet2_Seleted",
+		Memo: "2019/08/08UI更新。",
+		Path: "Organize_Fleet2_Seleted.png",
+		Gray: false,
+		DifferenceThreshold: 14.0
+	},
+	{
+		Name: "Organize_Fleet3_Seleted",
+		Memo: "2019/08/08UI更新。",
+		Path: "Organize_Fleet3_Seleted.png",
+		Gray: false,
+		DifferenceThreshold: 14.0
+	},
+	{
+		Name: "Organize_Fleet4_Seleted",
+		Memo: "会被烟雾影响导致阈值变大。阈值紧张，没有使用。2019/08/08UI更新。",
+		Path: "Organize_Fleet4_Seleted.png",
+		Gray: false,
+		DifferenceThreshold: 25.0
+	},
+	{
+		Name: "Organize_NoEscorts",
+		Memo: "因为动画效果，选择尽量靠中间",
+		Path: "Organize_NoEscorts.png",
+		DifferenceThreshold: 5.0
+	},
+	{
+		Name: "Organize_Record",
+		Memo: "",
+		Path: "Organize_Record.png",
+		Gray: false,
+		DifferenceThreshold: 30.0
+	},
+	{
+		Name: "Organize_Record_PrevButton",
+		Memo: "阈值紧张",
+		Path: "Organize_Record_PrevButton.png",
+		Gray: false,
+		DifferenceThreshold: 14.0
+	},
+	{
+		Name: "Organize_SelectFleet",
+		Memo: "",
+		Path: "Organize_SelectFleet.png",
+		Gray: false,
+		DifferenceThreshold: 75.0
+	},
+	{
+		Name: "Organize_ShipSelector",
+		Memo: "",
+		Path: "Organize_ShipSelector.png",
+		Gray: false,
+		DifferenceThreshold: 60.0
+	},
+	{
+		Name: "Organize_ShipSelector_Category_BBButton_Selected",
+		Memo: "",
+		Path: "Organize_ShipSelector_Category_BBButton_Selected.png",
+		Gray: false,
+		DifferenceThreshold: 25.0
+	},
+	{
+		Name: "Organize_ShipSelector_Category_BBButton_Unselected",
+		Memo: "",
+		Path: "Organize_ShipSelector_Category_BBButton_Unselected.png",
+		Gray: false,
+		DifferenceThreshold: 25.0
+	},
+	{
+		Name: "Organize_ShipSelector_Category_CAButton_Selected",
+		Memo: "",
+		Path: "Organize_ShipSelector_Category_CAButton_Selected.png",
+		Gray: false,
+		DifferenceThreshold: 30.0
+	},
+	{
+		Name: "Organize_ShipSelector_Category_CAButton_Unselected",
+		Memo: "",
+		Path: "Organize_ShipSelector_Category_CAButton_Unselected.png",
+		Gray: false,
+		DifferenceThreshold: 25.0
+	},
+	{
+		Name: "Organize_ShipSelector_Category_CLButton_Selected",
+		Memo: "",
+		Path: "Organize_ShipSelector_Category_CLButton_Selected.png",
+		Gray: false,
+		DifferenceThreshold: 25.0
+	},
+	{
+		Name: "Organize_ShipSelector_Category_CLButton_Unselected",
+		Memo: "",
+		Path: "Organize_ShipSelector_Category_CLButton_Unselected.png",
+		Gray: false,
+		DifferenceThreshold: 25.0
+	},
+	{
+		Name: "Organize_ShipSelector_Category_CVButton_Selected",
+		Memo: "",
+		Path: "Organize_ShipSelector_Category_CVButton_Selected.png",
+		Gray: false,
+		DifferenceThreshold: 30.0
+	},
+	{
+		Name: "Organize_ShipSelector_Category_CVButton_Unselected",
+		Memo: "",
+		Path: "Organize_ShipSelector_Category_CVButton_Unselected.png",
+		Gray: false,
+		DifferenceThreshold: 25.0
+	},
+	{
+		Name: "Organize_ShipSelector_Category_DDButton_Selected",
+		Memo: "",
+		Path: "Organize_ShipSelector_Category_DDButton_Selected.png",
+		Gray: false,
+		DifferenceThreshold: 20.0
+	},
+	{
+		Name: "Organize_ShipSelector_Category_DDButton_Unselected",
+		Memo: "",
+		Path: "Organize_ShipSelector_Category_DDButton_Unselected.png",
+		Gray: false,
+		DifferenceThreshold: 20.0
+	},
+	{
+		Name: "Organize_ShipSelector_Category_DEButton_Selected",
+		Memo: "",
+		Path: "Organize_ShipSelector_Category_DEButton_Selected.png",
+		Gray: false,
+		DifferenceThreshold: 20.0
+	},
+	{
+		Name: "Organize_ShipSelector_Category_DEButton_Unselected",
+		Memo: "",
+		Path: "Organize_ShipSelector_Category_DEButton_Unselected.png",
+		Gray: false,
+		DifferenceThreshold: 15.0
+	},
+	{
+		Name: "Organize_ShipSelector_Category_OtherButton_Selected",
+		Memo: "",
+		Path: "Organize_ShipSelector_Category_OtherButton_Selected.png",
+		Gray: false,
+		DifferenceThreshold: 25.0
+	},
+	{
+		Name: "Organize_ShipSelector_Category_OtherButton_Unselected",
+		Memo: "",
+		Path: "Organize_ShipSelector_Category_OtherButton_Unselected.png",
+		Gray: false,
+		DifferenceThreshold: 20.0
+	},
+	{
+		Name: "Organize_ShipSelector_Category_SSButton_Selected",
+		Memo: "",
+		Path: "Organize_ShipSelector_Category_SSButton_Selected.png",
+		Gray: false,
+		DifferenceThreshold: 20.0
+	},
+	{
+		Name: "Organize_ShipSelector_Category_SSButton_Unselected",
+		Memo: "",
+		Path: "Organize_ShipSelector_Category_SSButton_Unselected.png",
+		Gray: false,
+		DifferenceThreshold: 20.0
+	},
+	{
+		Name: "Organize_ShipSelector_EventRestriction_Active",
+		Memo: "",
+		Path: "Organize_ShipSelector_EventRestriction_Active.png",
+		Gray: false,
+
+		DifferenceThreshold: 14.0
+	},
+	{
+		Name: "Organize_ShipSelector_EventRestriction_All",
+		Memo: "阈值范围紧张",
+		Path: "Organize_ShipSelector_EventRestriction_All.png",
+		Gray: false,
+
+		DifferenceThreshold: 14.0
+	},
+	{
+		Name: "Organize_ShipSelector_EventRestriction_None",
+		Memo: "",
+		Path: "Organize_ShipSelector_EventRestriction_None.png",
+		Gray: false,
+		DifferenceThreshold: 14.0
+	},
+	{
+		Name: "Organize_ShipSelector_EventRestriction_Standby",
+		Memo: "",
+		Path: "Organize_ShipSelector_EventRestriction_Standby.png",
+		Gray: false,
+
+		DifferenceThreshold: 14.0
+	},
+	{
+		Name: "Organize_ShipSelector_Page_1",
+		Memo: "",
+		Path: "Organize_ShipSelector_Page_1.png",
+		Gray: false,
+		DifferenceThreshold: 2.5
+	},
+	{
+		Name: "Organize_ShipSelector_Sorting_Damage",
+		Memo: "",
+		Path: "Organize_ShipSelector_Sorting_Damage.png",
+		Gray: false,
+		DifferenceThreshold: 30.0
+	},
+	{
+		Name: "Organize_ShipSelector_Sorting_Level",
+		Memo: "",
+		Path: "Organize_ShipSelector_Sorting_Level.png",
+		Gray: false,
+		DifferenceThreshold: 30.0
+	},
+	{
+		Name: "Organize_ShipSelector_Sorting_Morale",
+		Memo: "2023年11月28日新增。",
+		Path: "Organize_ShipSelector_Sorting_Morale.png",
+		Gray: false,
+		DifferenceThreshold: 30.0
+	},
+	{
+		Name: "Organize_ShipSelector_Sorting_New",
+		Memo: "",
+		Path: "Organize_ShipSelector_Sorting_New.png",
+		Gray: false,
+		DifferenceThreshold: 30.0
+	},
+	{
+		Name: "Organize_ShipSelector_Sorting_RepairTime",
+		Memo: "2023年11月28日新增。",
+		Path: "Organize_ShipSelector_Sorting_RepairTime.png",
+		Gray: false,
+		DifferenceThreshold: 30.0
+	},
+	{
+		Name: "Organize_ShipSelector_Sorting_Type",
+		Memo: "",
+		Path: "Organize_ShipSelector_Sorting_Type.png",
+		Gray: false,
+		DifferenceThreshold: 30.0
+	},
+	{
+		Name: "Organize_Stable",
+		Memo: "除去编成记录的箭头、游击部队向下箭头（在两列中间）、UI变化的地方",
+		Path: "Organize_Stable.png",
+		DifferenceThreshold: 20.0
+	},
+	{
+		Name: "Organize_StrikingForce_Available",
+		Memo: "游击部队四个字，就放在第三舰队的标识上面，不管第三舰队有没有选中一直都是绿色的。最后的队字会被破损烟雾影响，游字最左边会被联合舰队图标遮挡。和舰队图标一样，展开舰船列表之后会变暗。",
+		Path: "Organize_StrikingForce_Available.png",
+		DifferenceThreshold: 6.0
+	},
+	{
+		Name: "Organize_StrikingForce_Lower",
+		Memo: "用于指示游击部队编成当前显示的是下半部分，即第3到7船。最右下角的那个不可用的位置有游击部队字样。每次活动的字不同，这里取裁掉字的部分。",
+		Path: "Organize_StrikingForce_Lower.png",
+		Gray: true,
+		DifferenceThreshold: 200.0
+	},
+	{
+		Name: "Quest_CategoryFilter_Exercise_Selected",
+		Memo: "阈值紧张。",
+		Path: "Quest_CategoryFilter_Exercise_Selected.png",
+		Gray: false,
+		DifferenceThreshold: 20.0
+	},
+	{
+		Name: "Quest_CategoryFilter_Exercise_Unselected",
+		Memo: "阈值紧张。无需使用",
+		Path: "Quest_CategoryFilter_Exercise_Unselected.png",
+		Gray: false,
+
+		DifferenceThreshold: 15.0
+	},
+	{
+		Name: "Quest_CategoryFilter_Expedition_Selected",
+		Memo: "阈值相当紧张。",
+		Path: "Quest_CategoryFilter_Expedition_Selected.png",
+		Gray: false,
+		DifferenceThreshold: 18.0
+	},
+	{
+		Name: "Quest_CategoryFilter_Expedition_Unselected",
+		Memo: "阈值紧张。无需使用",
+		Path: "Quest_CategoryFilter_Expedition_Unselected.png",
+		Gray: false,
+
+		DifferenceThreshold: 15.0
+	},
+	{
+		Name: "Quest_CategoryFilter_Factory_Selected",
+		Memo: "阈值紧张。",
+		Path: "Quest_CategoryFilter_Factory_Selected.png",
+		Gray: false,
+		DifferenceThreshold: 20.0
+	},
+	{
+		Name: "Quest_CategoryFilter_Factory_Unselected",
+		Memo: "阈值紧张。无需使用",
+		Path: "Quest_CategoryFilter_Factory_Unselected.png",
+		Gray: false,
+
+		DifferenceThreshold: 15.0
+	},
+	{
+		Name: "Quest_CategoryFilter_Others_Selected",
+		Memo: "阈值相当紧张。",
+		Path: "Quest_CategoryFilter_Others_Selected.png",
+		Gray: false,
+		DifferenceThreshold: 20.0
+	},
+	{
+		Name: "Quest_CategoryFilter_Others_Unselected",
+		Memo: "阈值紧张。无需使用",
+		Path: "Quest_CategoryFilter_Others_Unselected.png",
+		Gray: false,
+
+		DifferenceThreshold: 15.0
+	},
+	{
+		Name: "Quest_CategoryFilter_Sortie_Selected",
+		Memo: "阈值相当紧张。",
+		Path: "Quest_CategoryFilter_Sortie_Selected.png",
+		Gray: false,
+		DifferenceThreshold: 20.0
+	},
+	{
+		Name: "Quest_CategoryFilter_Sortie_Unselected",
+		Memo: "阈值紧张。无需使用",
+		Path: "Quest_CategoryFilter_Sortie_Unselected.png",
+		Gray: false,
+
+		DifferenceThreshold: 15.0
+	},
+	{
+		Name: "Quest_Dark_Steady_A",
+		Memo: "较浅，不需要选奖励时出现",
+		Path: "Quest_Dark_Steady_A.png",
+		DifferenceThreshold: 1.5
+	},
+	{
+		Name: "Quest_Dark_Steady_B",
+		Memo: "较深，需要选奖励之后出现",
+		Path: "Quest_Dark_Steady_B.png",
+		DifferenceThreshold: 2.0
+	},
+	{
+		Name: "Quest_Dark_Title",
+		Memo: "用于加速识别。领奖励的时候。会被高光影响一点。",
+		Path: "Quest_Dark_Title.png",
+		Gray: false,
+		DifferenceThreshold: 13.0
+	},
+	{
+		Name: "Quest_Normal_Steady",
+		Memo: "用于判断画面稳定，可以进行点击。选取范围避开大淀。",
+		Path: "Quest_Normal_Steady.png",
+		DifferenceThreshold: 3.0
+	},
+	{
+		Name: "Quest_Normal_Title",
+		Memo: "",
+		Path: "Quest_Normal_Title.png",
+		DifferenceThreshold: 12.0
+	},
+	{
+		Name: "Quest_Ooyodo_NotShowing_Bottom",
+		Memo: "不显示大淀。为了避免大淀换服装的影响，用排除法，但排除法导致了潜在的过早判断成功的问题。因为大淀是从下往上渐入的，所以要用下方判断没有显示大淀。",
+		Path: "Quest_Ooyodo_NotShowing_Bottom.png",
+		DifferenceThreshold: 1.5
+	},
+	{
+		Name: "Quest_Ooyodo_NotShowing_Top_1",
+		Memo: "不显示大淀。为了避免大淀换服装的影响，用排除法，但排除法导致了潜在的过早判断成功的问题。因为大淀是从下往上渐入的，所以要用上方的区域判断是否渐入完毕。要避免和任务页面数据加载状况匹配上。当页有至少一个任务的时候。",
+		Path: "Quest_Ooyodo_NotShowing_Top_1.png",
+		DifferenceThreshold: 3.0
+	},
+	{
+		Name: "Quest_Ooyodo_NotShowing_Top_2",
+		Memo: "不显示大淀。为了避免大淀换服装的影响，用排除法，但排除法导致了潜在的过早判断成功的问题。因为大淀是从下往上渐入的，所以要用上方的区域判断是否渐入完毕。要避免和任务页面数据加载状况匹配上。",
+		Path: "Quest_Ooyodo_NotShowing_Top_2.png",
+		Gray: true,
+		DifferenceThreshold: 3.0
+	},
+	{
+		Name: "Quest_Page_1",
+		Memo: "",
+		Path: "Quest_Page_1.png",
+		Gray: false,
+		DifferenceThreshold: 2.5
+	},
+	{
+		Name: "Quest_SelectReward_2Items",
+		Memo: "",
+		Path: "Quest_SelectReward_2Items.png",
+		DifferenceThreshold: 600.0
+	},
+	{
+		Name: "Quest_SelectReward_3Items",
+		Memo: "",
+		Path: "Quest_SelectReward_3Items.png",
+		DifferenceThreshold: 600.0
+	},
+	{
+		Name: "Quest_SelectReward_5Ships",
+		Memo: "",
+		Path: "Quest_SelectReward_5Ships.png",
+		DifferenceThreshold: 600.0
+	},
+	{
+		Name: "Quest_SelectReward_Confirm",
+		Memo: "",
+		Path: "Quest_SelectReward_Confirm.png",
+		DifferenceThreshold: 300.0
+	},
+	{
+		Name: "Quest_Tint_Title",
+		Memo: "用于加速识别。选奖励的时候。",
+		Path: "Quest_Tint_Title.png",
+		Gray: false,
+		DifferenceThreshold: 12.0
+	},
+	{
+		Name: "Quest_TypeFilter_All",
+		Memo: "",
+		Path: "Quest_TypeFilter_All.png",
+		Gray: false,
+		DifferenceThreshold: 16.8
+	},
+	{
+		Name: "Quest_TypeFilter_Current",
+		Memo: "",
+		Path: "Quest_TypeFilter_Current.png",
+		Gray: false,
+		DifferenceThreshold: 16.8
+	},
+	{
+		Name: "Quest_TypeFilter_Daily",
+		Memo: "",
+		Path: "Quest_TypeFilter_Daily.png",
+		Gray: false,
+		DifferenceThreshold: 16.8
+	},
+	{
+		Name: "Quest_TypeFilter_Monthly",
+		Memo: "",
+		Path: "Quest_TypeFilter_Monthly.png",
+		Gray: false,
+		DifferenceThreshold: 16.8
+	},
+	{
+		Name: "Quest_TypeFilter_Once",
+		Memo: "",
+		Path: "Quest_TypeFilter_Once.png",
+		Gray: false,
+		DifferenceThreshold: 16.8
+	},
+	{
+		Name: "Quest_TypeFilter_Others",
+		Memo: "",
+		Path: "Quest_TypeFilter_Others.png",
+		Gray: false,
+		DifferenceThreshold: 16.8
+	},
+	{
+		Name: "Quest_TypeFilter_Weekly",
+		Memo: "",
+		Path: "Quest_TypeFilter_Weekly.png",
+		Gray: false,
+		DifferenceThreshold: 16.8
+	},
+	{
+		Name: "Refit",
+		Memo: "",
+		Path: "Refit.png",
+		Gray: false,
+		DifferenceThreshold: 10.0
+	},
+	{
+		Name: "Refit_Confirm",
+		Memo: "",
+		Path: "Refit_Confirm.png",
+		Gray: false,
+		DifferenceThreshold: 50.0
+	},
+	{
+		Name: "Refit_Confirm_Confirm",
+		Memo: "",
+		Path: "Refit_Confirm_Confirm.png",
+		DifferenceThreshold: 800.0
+	},
+	{
+		Name: "Refit_Equipment1_Empty",
+		Memo: "注意鼠标悬浮的影响",
+		Path: "Refit_Equipment1_Empty.png",
+		DifferenceThreshold: 0.15
+	},
+	{
+		Name: "Refit_Equipment1_RemoveAllButton",
+		Memo: "",
+		Path: "Refit_Equipment1_RemoveAllButton.png",
+		DifferenceThreshold: 1.0
+	},
+	{
+		Name: "Refit_Equipment2_Empty",
+		Memo: "注意鼠标悬浮的影响",
+		Path: "Refit_Equipment2_Empty.png",
+		DifferenceThreshold: 0.15
+	},
+	{
+		Name: "Refit_Equipment2_RemoveAllButton",
+		Memo: "",
+		Path: "Refit_Equipment2_RemoveAllButton.png",
+		DifferenceThreshold: 1.0
+	},
+	{
+		Name: "Refit_Equipment3_Empty",
+		Memo: "注意鼠标悬浮的影响",
+		Path: "Refit_Equipment3_Empty.png",
+		DifferenceThreshold: 0.15
+	},
+	{
+		Name: "Refit_Equipment3_RemoveAllButton",
+		Memo: "",
+		Path: "Refit_Equipment3_RemoveAllButton.png",
+		DifferenceThreshold: 1.0
+	},
+	{
+		Name: "Refit_Equipment4_Empty",
+		Memo: "注意鼠标悬浮的影响",
+		Path: "Refit_Equipment4_Empty.png",
+		DifferenceThreshold: 0.15
+	},
+	{
+		Name: "Refit_Equipment4_RemoveAllButton",
+		Memo: "",
+		Path: "Refit_Equipment4_RemoveAllButton.png",
+		DifferenceThreshold: 1.0
+	},
+	{
+		Name: "Refit_Equipment5_Empty",
+		Memo: "注意鼠标悬浮的影响",
+		Path: "Refit_Equipment5_Empty.png",
+		DifferenceThreshold: 0.3
+	},
+	{
+		Name: "Refit_Equipment5_RemoveAllButton",
+		Memo: "",
+		Path: "Refit_Equipment5_RemoveAllButton.png",
+		DifferenceThreshold: 1.0
+	},
+	{
+		Name: "Refit_EquipmentEx_Empty",
+		Memo: "",
+		Path: "Refit_EquipmentEx_Empty.png",
+		Gray: true,
+		DifferenceThreshold: 0.3
+	},
+	{
+		Name: "Refit_EquipmentEx_RemoveButton",
+		Memo: "",
+		Path: "Refit_EquipmentEx_RemoveButton.png",
+		DifferenceThreshold: 1.0
+	},
+	{
+		Name: "Refit_EquipmentSelector",
+		Memo: "",
+		Path: "Refit_EquipmentSelector.png",
+		Gray: false,
+		DifferenceThreshold: 120.0
+	},
+	{
+		Name: "Refit_EquipmentSelector_Category_Type1",
+		Memo: "2025年夏更新。",
+		Path: "Refit_EquipmentSelector_Category_Type1.png",
+		DifferenceThreshold: 1.44
+	},
+	{
+		Name: "Refit_EquipmentSelector_Category_Type10",
+		Memo: "2025年夏更新。",
+		Path: "Refit_EquipmentSelector_Category_Type10.png",
+		DifferenceThreshold: 2.7
+	},
+	{
+		Name: "Refit_EquipmentSelector_Category_Type11",
+		Memo: "2025年夏更新。",
+		Path: "Refit_EquipmentSelector_Category_Type11.png",
+		DifferenceThreshold: 1.59
+	},
+	{
+		Name: "Refit_EquipmentSelector_Category_Type12",
+		Memo: "2025年夏更新。",
+		Path: "Refit_EquipmentSelector_Category_Type12.png",
+		DifferenceThreshold: 2.25
+	},
+	{
+		Name: "Refit_EquipmentSelector_Category_Type13",
+		Memo: "2025年夏更新。",
+		Path: "Refit_EquipmentSelector_Category_Type13.png",
+		DifferenceThreshold: 1.89
+	},
+	{
+		Name: "Refit_EquipmentSelector_Category_Type14",
+		Memo: "2025年夏更新。",
+		Path: "Refit_EquipmentSelector_Category_Type14.png",
+		DifferenceThreshold: 3.96
+	},
+	{
+		Name: "Refit_EquipmentSelector_Category_Type15",
+		Memo: "2025年夏更新。",
+		Path: "Refit_EquipmentSelector_Category_Type15.png",
+		DifferenceThreshold: 3.57
+	},
+	{
+		Name: "Refit_EquipmentSelector_Category_Type16",
+		Memo: "2025年夏更新。不命名为16_1以对应按钮坐标名称。",
+		Path: "Refit_EquipmentSelector_Category_Type16_1.png",
+		DifferenceThreshold: 2.52
+	},
+	{
+		Name: "Refit_EquipmentSelector_Category_Type16_2",
+		Memo: "2025年夏更新。",
+		Path: "Refit_EquipmentSelector_Category_Type16_2.png",
+		DifferenceThreshold: 2.97
+	},
+	{
+		Name: "Refit_EquipmentSelector_Category_Type16_3",
+		Memo: "2025年夏更新。",
+		Path: "Refit_EquipmentSelector_Category_Type16_3.png",
+		DifferenceThreshold: 2.64
+	},
+	{
+		Name: "Refit_EquipmentSelector_Category_Type16_4",
+		Memo: "2025年夏更新。",
+		Path: "Refit_EquipmentSelector_Category_Type16_4.png",
+		DifferenceThreshold: 3.54
+	},
+	{
+		Name: "Refit_EquipmentSelector_Category_Type17",
+		Memo: "2025年夏更新。",
+		Path: "Refit_EquipmentSelector_Category_Type17.png",
+		DifferenceThreshold: 4.83
+	},
+	{
+		Name: "Refit_EquipmentSelector_Category_Type2",
+		Memo: "2025年夏更新。",
+		Path: "Refit_EquipmentSelector_Category_Type2.png",
+		DifferenceThreshold: 2.04
+	},
+	{
+		Name: "Refit_EquipmentSelector_Category_Type3",
+		Memo: "2025年夏更新。",
+		Path: "Refit_EquipmentSelector_Category_Type3.png",
+		DifferenceThreshold: 2.49
+	},
+	{
+		Name: "Refit_EquipmentSelector_Category_Type4",
+		Memo: "2025年夏更新。",
+		Path: "Refit_EquipmentSelector_Category_Type4.png",
+		DifferenceThreshold: 2.52
+	},
+	{
+		Name: "Refit_EquipmentSelector_Category_Type5",
+		Memo: "2025年夏更新。",
+		Path: "Refit_EquipmentSelector_Category_Type5.png",
+		DifferenceThreshold: 1.32
+	},
+	{
+		Name: "Refit_EquipmentSelector_Category_Type6",
+		Memo: "2025年夏更新。",
+		Path: "Refit_EquipmentSelector_Category_Type6.png",
+		DifferenceThreshold: 2.04
+	},
+	{
+		Name: "Refit_EquipmentSelector_Category_Type7",
+		Memo: "2025年夏更新。",
+		Path: "Refit_EquipmentSelector_Category_Type7.png",
+		DifferenceThreshold: 1.8
+	},
+	{
+		Name: "Refit_EquipmentSelector_Category_Type8",
+		Memo: "2025年夏更新。",
+		Path: "Refit_EquipmentSelector_Category_Type8.png",
+		DifferenceThreshold: 2.1
+	},
+	{
+		Name: "Refit_EquipmentSelector_Category_Type9",
+		Memo: "2025年夏更新。",
+		Path: "Refit_EquipmentSelector_Category_Type9.png",
+		DifferenceThreshold: 1.47
+	},
+	{
+		Name: "Refit_EquipmentSelector_Category_Types",
+		Memo: "半透明，底色可能是亮色或者不可用时的暗色。鼠标移动时也会变色。2025年夏更新。",
+		Path: "Refit_EquipmentSelector_Category_Types.png",
+		Gray: false,
+		DifferenceThreshold: 900.0
+	},
+	{
+		Name: "Refit_EquipmentSelector_Page_1",
+		Memo: "",
+		Path: "Refit_EquipmentSelector_Page_1.png",
+		Gray: false,
+		DifferenceThreshold: 2.0
+	},
+	{
+		Name: "Refit_EquipmentSelector_Status_InUse",
+		Memo: "",
+		Path: "Refit_EquipmentSelector_Status_InUse.png",
+		Gray: false,
+
+		DifferenceThreshold: 15.0
+	},
+	{
+		Name: "Refit_EquipmentSelector_Status_NotInUse",
+		Memo: "",
+		Path: "Refit_EquipmentSelector_Status_NotInUse.png",
+		Gray: false,
+
+		DifferenceThreshold: 6.0
+	},
+	{
+		Name: "Refit_EquipmentSelector_Subcategory_All",
+		Memo: "",
+		Path: "Refit_EquipmentSelector_Subcategory_All.png",
+		DifferenceThreshold: 1.32
+	},
+	{
+		Name: "Refit_Fleet1_Selected",
+		Memo: "会被烟雾影响。因为影响严重，并未使用。2019/08/08UI更新。",
+		Path: "Refit_Fleet1_Selected.png",
+		Gray: false,
+		DifferenceThreshold: 20.0
+	},
+	{
+		Name: "Refit_Fleet2_Selected",
+		Memo: "2019/08/08UI更新。",
+		Path: "Refit_Fleet2_Selected.png",
+		Gray: false,
+		DifferenceThreshold: 14.0
+	},
+	{
+		Name: "Refit_Fleet3_Selected",
+		Memo: "2019/08/08UI更新。",
+		Path: "Refit_Fleet3_Selected.png",
+		Gray: false,
+		DifferenceThreshold: 14.0
+	},
+	{
+		Name: "Refit_Fleet4_Selected",
+		Memo: "2019/08/08UI更新。",
+		Path: "Refit_Fleet4_Selected.png",
+		Gray: false,
+		DifferenceThreshold: 14.0
+	},
+	{
+		Name: "Refit_FleetOther_Selected",
+		Memo: "2019/08/08UI更新。",
+		Path: "Refit_FleetOther_Selected.png",
+		DifferenceThreshold: 2.0
+	},
+	{
+		Name: "Refit_SelectShip",
+		Memo: "选取较少被烟雾影响的部分。",
+		Path: "Refit_SelectShip.png",
+		Gray: false,
+		DifferenceThreshold: 60.0
+	},
+	{
+		Name: "Refit_ShipSelector_Page_1",
+		Memo: "",
+		Path: "Refit_ShipSelector_Page_1.png",
+		Gray: false,
+		DifferenceThreshold: 5.0
+	},
+	{
+		Name: "Refit_Stable",
+		Memo: "",
+		Path: "Refit_Stable.png",
+		DifferenceThreshold: 9.0
+	},
+	{
+		Name: "Refit_StrikingForce_Available",
+		Memo: "显示在第三舰队图标上方，不管是否选中第三舰队，这个图标都是亮的。游字左边和左下会被联合舰队图标遮挡。并未使用。",
+		Path: "Refit_StrikingForce_Available.png",
+		DifferenceThreshold: 14.0
+	},
+	{
+		Name: "Refit_StrikingForce_Lower",
+		Memo: "用于指示游击部队编成当前显示的是下半部分，即第2到7船。最左边的序号标识会跟着移动，标识图层在烟雾之上。舰队少于7船时不会显示上下箭头按钮。",
+		Path: "Refit_StrikingForce_Lower.png",
+		DifferenceThreshold: 12.0
+	},
+	{
+		Name: "Sortie_Advance",
+		Memo: "",
+		Path: "Sortie_Advance.png",
+		Gray: false,
+		DifferenceThreshold: 40.0
+	},
+	{
+		Name: "Sortie_AreaClear_BonusSelection2",
+		Memo: "海域通关选择奖励画面。2022年夏活首次出现。2选1。",
+		Path: "Sortie_AreaClear_BonusSelection2.png",
+		DifferenceThreshold: 150.0
+	},
+	{
+		Name: "Sortie_AreaClear_BonusSelection2_Confirm",
+		Memo: "",
+		Path: "Sortie_AreaClear_BonusSelection2_Confirm.png",
+		Gray: false,
+		DifferenceThreshold: 1200.0
+	},
+	{
+		Name: "Sortie_Battle_Day",
+		Memo: "",
+		Path: "Sortie_Battle_Day.png",
+		DifferenceThreshold: 30.0
+	},
+	{
+		Name: "Sortie_Battle_End",
+		Memo: "战斗结算之前出现。阈值为估算",
+		Path: "Sortie_Battle_End.png",
+		DifferenceThreshold: 2000.0
+	},
+	{
+		Name: "Sortie_Battle_Night",
+		Memo: "",
+		Path: "Sortie_Battle_Night.png",
+		DifferenceThreshold: 30.0
+	},
+	{
+		Name: "Sortie_Battle_Start",
+		Memo: "",
+		Path: "Sortie_Battle_Start.png",
+		DifferenceThreshold: 2000.0
+	},
+	{
+		Name: "Sortie_Battle_Wait",
+		Memo: "在Sortie_Battle_Start之前出现。阈值为估算",
+		Path: "Sortie_Battle_Wait.png",
+		DifferenceThreshold: 2000.0
+	},
+	{
+		Name: "Sortie_BattleRations",
+		Memo: "",
+		Path: "Sortie_BattleRations.png",
+		DifferenceThreshold: 210.0
+	},
+	{
+		Name: "Sortie_Boss",
+		Memo: "模板图像最后一次裁剪是在2019年春活E5",
+		Path: "Sortie_Boss.png",
+		DifferenceThreshold: 2.0
+	},
+	{
+		Name: "Sortie_Compass",
+		Memo: "",
+		Path: "Sortie_Compass.png",
+		Gray: true,
+		DifferenceThreshold: 1500.0
+	},
+	{
+		Name: "Sortie_Compass_Dialog",
+		Memo: "",
+		Path: "Sortie_Compass_Dialog.png",
+		Gray: true,
+		DifferenceThreshold: 15.0
+	},
+	{
+		Name: "Sortie_Detail",
+		Memo: "",
+		Path: "Sortie_Detail.png",
+		Gray: false,
+		DifferenceThreshold: 140.0
+	},
+	{
+		Name: "Sortie_EmergencyAnchorageRepair",
+		Memo: "",
+		Path: "Sortie_EmergencyAnchorageRepair.png",
+		DifferenceThreshold: 180.0
+	},
+	{
+		Name: "Sortie_EmergencyAnchorageRepair_NoButton_Highlighted",
+		Memo: "",
+		Path: "Sortie_EmergencyAnchorageRepair_NoButton_Highlighted.png",
+		DifferenceThreshold: 60.0
+	},
+	{
+		Name: "Sortie_EmergencyAnchorageRepair_NoButton_Normal",
+		Memo: "",
+		Path: "Sortie_EmergencyAnchorageRepair_NoButton_Normal.png",
+		DifferenceThreshold: 80.0
+	},
+	{
+		Name: "Sortie_EmergencyAnchorageRepair_YesButton_Highlighted",
+		Memo: "",
+		Path: "Sortie_EmergencyAnchorageRepair_YesButton_Highlighted.png",
+		DifferenceThreshold: 60.0
+	},
+	{
+		Name: "Sortie_EmergencyAnchorageRepair_YesButton_Normal",
+		Memo: "",
+		Path: "Sortie_EmergencyAnchorageRepair_YesButton_Normal.png",
+		DifferenceThreshold: 80.0
+	},
+	{
+		Name: "Sortie_EndPoint_1",
+		Memo: "2020/01/31UI变更。",
+		Path: "Sortie_EndPoint_1.png",
+		Gray: false,
+		DifferenceThreshold: 15.0
+	},
+	{
+		Name: "Sortie_EndPoint_2",
+		Memo: "2020/02/07新增，见于1-6。",
+		Path: "Sortie_EndPoint_2.png",
+		Gray: false,
+		DifferenceThreshold: 15.0
+	},
+	{
+		Name: "Sortie_EscortRetreat",
+		Memo: "光用左上角的字和下面白色的按钮会在选择是否夜战附近匹配到错的页面。所以需要加上中间的文字。联合舰队和游击部队都可用。",
+		Path: "Sortie_EscortRetreat.png",
+		Gray: true,
+		DifferenceThreshold: 120.0
+	},
+	{
+		Name: "Sortie_EventMapClear",
+		Memo: "",
+		Path: "Sortie_EventMapClear.png",
+		Gray: false,
+		DifferenceThreshold: 12.0
+	},
+	{
+		Name: "Sortie_EventPhaseClear",
+		Memo: "",
+		Path: "Sortie_EventPhaseClear.png",
+		Gray: false,
+		DifferenceThreshold: 21.6
+	},
+	{
+		Name: "Sortie_ExtraOperationAvaliable",
+		Memo: "",
+		Path: "Sortie_ExtraOperationAvaliable.png",
+		Gray: false,
+
+		DifferenceThreshold: 250.0
+	},
+	{
+		Name: "Sortie_FlagShipHeavilyDamaged_DamageControl",
+		Memo: "",
+		Path: "Sortie_FlagShipHeavilyDamaged_DamageControl.png",
+		Gray: true,
+		DifferenceThreshold: 45.0
+	},
+	{
+		Name: "Sortie_FlagShipHeavilyDamaged_DamageControl_RepairGoddess_Disabled",
+		Memo: "没有测试可选时会不会匹配上",
+		Path: "Sortie_FlagShipHeavilyDamaged_DamageControl_RepairGoddess_Disabled.png",
+		Gray: true,
+		DifferenceThreshold: 80.0
+	},
+	{
+		Name: "Sortie_FlagShipHeavilyDamaged_DamageControl_RepairTeam_Disabled",
+		Memo: "没有测试可选时会不会匹配上",
+		Path: "Sortie_FlagShipHeavilyDamaged_DamageControl_RepairTeam_Disabled.png",
+		Gray: true,
+		DifferenceThreshold: 80.0
+	},
+	{
+		Name: "Sortie_FlagShipHeavilyDamaged_Return",
+		Memo: "",
+		Path: "Sortie_FlagShipHeavilyDamaged_Return.png",
+		Gray: true,
+		DifferenceThreshold: 12.0
+	},
+	{
+		Name: "Sortie_Fleet1_Selected",
+		Memo: "会被烟雾影响。2019/08/08UI更新。",
+		Path: "Sortie_Fleet1_Selected.png",
+		Gray: false,
+		DifferenceThreshold: 6.0
+	},
+	{
+		Name: "Sortie_Fleet2_Selected",
+		Memo: "会被烟雾影响。2019/08/08UI更新。",
+		Path: "Sortie_Fleet2_Selected.png",
+		Gray: false,
+		DifferenceThreshold: 7.5
+	},
+	{
+		Name: "Sortie_Fleet3_Selected",
+		Memo: "2019/08/08UI更新。",
+		Path: "Sortie_Fleet3_Selected.png",
+		Gray: false,
+		DifferenceThreshold: 8.0
+	},
+	{
+		Name: "Sortie_Fleet4_Selected",
+		Memo: "2019/08/08UI更新。",
+		Path: "Sortie_Fleet4_Selected.png",
+		Gray: false,
+		DifferenceThreshold: 26.0
+	},
+	{
+		Name: "Sortie_Formation",
+		Memo: "",
+		Path: "Sortie_Formation.png",
+		Gray: true,
+		DifferenceThreshold: 120.0
+	},
+	{
+		Name: "Sortie_Formation_Combined",
+		Memo: "",
+		Path: "Sortie_Formation_Combined.png",
+		DifferenceThreshold: 6.0
+	},
+	{
+		Name: "Sortie_Formation_Combined_Battle",
+		Memo: "",
+		Path: "Sortie_Formation_Combined_Battle.png",
+		Gray: true,
+		DifferenceThreshold: 3.0
+	},
+	{
+		Name: "Sortie_Formation_Combined_Diamond",
+		Memo: "",
+		Path: "Sortie_Formation_Combined_Diamond.png",
+		Gray: true,
+		DifferenceThreshold: 3.0
+	},
+	{
+		Name: "Sortie_Formation_Seven_Alert",
+		Memo: "",
+		Path: "Sortie_Formation_Seven_Alert.png",
+		Gray: true,
+		DifferenceThreshold: 0.18
+	},
+	{
+		Name: "Sortie_Formation_Six_Alert",
+		Memo: "",
+		Path: "Sortie_Formation_Six_Alert.png",
+		Gray: true,
+		DifferenceThreshold: 1.2
+	},
+	{
+		Name: "Sortie_Formation_Six_Diamond",
+		Memo: "",
+		Path: "Sortie_Formation_Six_Diamond.png",
+		Gray: false,
+		DifferenceThreshold: 3.0
+	},
+	{
+		Name: "Sortie_Formation_Six_NoAlert",
+		Memo: "阈值需要等活动结束后调整",
+		Path: "Sortie_Formation_Six_NoAlert.png",
+		Gray: false,
+		DifferenceThreshold: 5.5
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Action_AirDefense_Highlighted",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_Action_AirDefense_Highlighted.png",
+		Gray: false,
+		DifferenceThreshold: 9.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Action_AirDefense_Normal",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_Action_AirDefense_Normal.png",
+		Gray: false,
+		DifferenceThreshold: 9.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Action_Mission_Highlighted",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_Action_Mission_Highlighted.png",
+		Gray: false,
+		DifferenceThreshold: 9.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Action_Mission_Normal",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_Action_Mission_Normal.png",
+		Gray: false,
+		DifferenceThreshold: 9.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Action_Rest_Highlighted",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_Action_Rest_Highlighted.png",
+		Gray: false,
+		DifferenceThreshold: 7.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Action_Rest_Normal",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_Action_Rest_Normal.png",
+		Gray: false,
+		DifferenceThreshold: 6.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Action_Standby_Highlighted",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_Action_Standby_Highlighted.png",
+		Gray: false,
+		DifferenceThreshold: 8.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Action_Standby_Normal",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_Action_Standby_Normal.png",
+		Gray: false,
+		DifferenceThreshold: 8.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Action_TakeCover_Highlighted",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_Action_TakeCover_Highlighted.png",
+		Gray: false,
+		DifferenceThreshold: 9.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Action_TakeCover_Normal",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_Action_TakeCover_Normal.png",
+		Gray: false,
+		DifferenceThreshold: 9.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_AircraftSelector",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_AircraftSelector.png",
+		Gray: false,
+		DifferenceThreshold: 120.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Avaliable_Event",
+		Memo: "截图时以避免右侧其他UI的影响",
+		Path: "Sortie_LandBasedAirCorps_Avaliable_Event.png",
+		DifferenceThreshold: 200.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Avaliable_Routine",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_Avaliable_Routine.png",
+		Gray: false,
+
+		DifferenceThreshold: 60.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Confirm",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_Confirm.png",
+		DifferenceThreshold: 50.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Corps1_Selected",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_Corps1_Selected.png",
+		DifferenceThreshold: 1.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Corps1_Unselected",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_Corps1_Unselected.png",
+		DifferenceThreshold: 1.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Corps2_Selected",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_Corps2_Selected.png",
+		Gray: false,
+		DifferenceThreshold: 4.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Corps2_Unselected",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_Corps2_Unselected.png",
+		Gray: false,
+		DifferenceThreshold: 4.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Corps3_Selected",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_Corps3_Selected.png",
+		Gray: false,
+		DifferenceThreshold: 4.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Corps3_Unselected",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_Corps3_Unselected.png",
+		Gray: false,
+		DifferenceThreshold: 4.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Equipment",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_Equipment.png",
+		Gray: false,
+		DifferenceThreshold: 25.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_NeedResupply",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_NeedResupply.png",
+		Gray: false,
+
+		DifferenceThreshold: 15.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Resupply",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_Resupply.png",
+		DifferenceThreshold: 400.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Send_Left",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_Send_Left.png",
+		DifferenceThreshold: 12.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Send_Left_Cancel",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_Send_Left_Cancel.png",
+		DifferenceThreshold: 20.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Send_Left_Corps1",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_Send_Left_Corps1.png",
+		DifferenceThreshold: 3.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Send_Left_Corps2",
+		Memo: "阈值紧张。虽然没出现误判，但根据Left_Crops3，也相应从18调低。",
+		Path: "Sortie_LandBasedAirCorps_Send_Left_Corps2.png",
+		DifferenceThreshold: 3.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Send_Left_Corps3",
+		Memo: "阈值紧张。原阈值18时某些用户处第一航空队误判断为第三航空队，无损时匹配值为17.79，故略降为16。",
+		Path: "Sortie_LandBasedAirCorps_Send_Left_Corps3.png",
+		DifferenceThreshold: 3.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Send_Left_Ready",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_Send_Left_Ready.png",
+		Gray: false,
+
+		DifferenceThreshold: 45.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Send_Right",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_Send_Right.png",
+		DifferenceThreshold: 12.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Send_Right_Cancel",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_Send_Right_Cancel.png",
+		DifferenceThreshold: 20.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Send_Right_Corps1",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_Send_Right_Corps1.png",
+		DifferenceThreshold: 3.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Send_Right_Corps2",
+		Memo: "阈值紧张。虽然没出现误判，但根据Left_Crops3，也相应从18调低。",
+		Path: "Sortie_LandBasedAirCorps_Send_Right_Corps2.png",
+		DifferenceThreshold: 3.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Send_Right_Corps3",
+		Memo: "阈值紧张。虽然没出现误判，但根据Left_Crops3，也相应从18调低。",
+		Path: "Sortie_LandBasedAirCorps_Send_Right_Corps3.png",
+		DifferenceThreshold: 3.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Send_Right_Ready",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_Send_Right_Ready.png",
+		Gray: false,
+
+		DifferenceThreshold: 45.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Squadron1_Empty",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_Squadron1_Empty.png",
+		DifferenceThreshold: 20.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Squadron1_NeedResupply",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_Squadron1_NeedResupply.png",
+		Gray: false,
+
+		DifferenceThreshold: 28.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Squadron1_Transfering",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_Squadron1_Transfering.png",
+		DifferenceThreshold: 20.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Squadron2_Empty",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_Squadron2_Empty.png",
+		DifferenceThreshold: 20.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Squadron2_NeedResupply",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_Squadron2_NeedResupply.png",
+		Gray: false,
+
+		DifferenceThreshold: 40.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Squadron2_Transfering",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_Squadron2_Transfering.png",
+		DifferenceThreshold: 20.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Squadron3_Empty",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_Squadron3_Empty.png",
+		DifferenceThreshold: 20.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Squadron3_NeedResupply",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_Squadron3_NeedResupply.png",
+		Gray: false,
+
+		DifferenceThreshold: 40.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Squadron3_Transfering",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_Squadron3_Transfering.png",
+		DifferenceThreshold: 20.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Squadron4_Empty",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_Squadron4_Empty.png",
+		DifferenceThreshold: 20.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Squadron4_NeedResupply",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_Squadron4_NeedResupply.png",
+		Gray: false,
+
+		DifferenceThreshold: 40.0
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Squadron4_Transfering",
+		Memo: "",
+		Path: "Sortie_LandBasedAirCorps_Squadron4_Transfering.png",
+		DifferenceThreshold: 20.0
+	},
+	{
+		Name: "Sortie_LeftBottomCompass",
+		Memo: "罗盘娘时这个地方是暗的，不符合。基地航空队会遮住大半，有时血条也会遮住",
+		Path: "Sortie_LeftBottomCompass.png",
+		Gray: true,
+		DifferenceThreshold: 50.0
+	},
+	{
+		Name: "Sortie_Map16_Clear",
+		Memo: "指1-6血条打空时，而不是每次通关1-6时，通关1-6的模板为Sortie_EndPoint_2",
+		Path: "Sortie_Map16_Clear.png",
+		Gray: false,
+		DifferenceThreshold: 12.0
+	},
+	{
+		Name: "Sortie_MaritimeResupply",
+		Memo: "",
+		Path: "Sortie_MaritimeResupply.png",
+		DifferenceThreshold: 150.0
+	},
+	{
+		Name: "Sortie_MaritimeResupply_NoButton_Highlighted",
+		Memo: "洋上补给、戦闘粮食",
+		Path: "Sortie_MaritimeResupply_NoButton_Highlighted.png",
+		DifferenceThreshold: 60.0
+	},
+	{
+		Name: "Sortie_MaritimeResupply_NoButton_Normal",
+		Memo: "洋上补给、戦闘粮食",
+		Path: "Sortie_MaritimeResupply_NoButton_Normal.png",
+		DifferenceThreshold: 100.0
+	},
+	{
+		Name: "Sortie_MaritimeResupply_YesButton_Highlighted",
+		Memo: "洋上补给、戦闘粮食",
+		Path: "Sortie_MaritimeResupply_YesButton_Highlighted.png",
+		DifferenceThreshold: 50.0
+	},
+	{
+		Name: "Sortie_MaritimeResupply_YesButton_Normal",
+		Memo: "洋上补给、戦闘粮食",
+		Path: "Sortie_MaritimeResupply_YesButton_Normal.png",
+		DifferenceThreshold: 80.0
+	},
+	{
+		Name: "Sortie_Midnight",
+		Memo: "退避页面也是这几个字样，所以页面上还要做区分",
+		Path: "Sortie_Midnight.png",
+		Gray: true,
+		DifferenceThreshold: 35.0
+	},
+	{
+		Name: "Sortie_Report_Caption",
+		Memo: "容易和夜战的“脱离判定”混淆，所以阈值提升空间不大",
+		Path: "Sortie_Report_Caption.png",
+		Gray: true,
+		DifferenceThreshold: 25.0
+	},
+	{
+		Name: "Sortie_Report_Content_Seven",
+		Memo: "",
+		Path: "Sortie_Report_Content_Seven.png",
+		DifferenceThreshold: 12.0
+	},
+	{
+		Name: "Sortie_Report_Content_Six",
+		Memo: "",
+		Path: "Sortie_Report_Content_Six.png",
+		Gray: false,
+		DifferenceThreshold: 40.4
+	},
+	{
+		Name: "Sortie_Report_ContinueMark",
+		Memo: "",
+		Path: "Sortie_Report_ContinueMark.png",
+		Gray: false,
+		DifferenceThreshold: 89.9
+	},
+	{
+		Name: "Sortie_Report_Rank_A",
+		Memo: "阈值设置到50时千代田甲拿Mvp时匹配值是40+，会匹配上？阈值降低到40，天雾改MVP的37.35会匹配上？阈值已经有一定概率匹配不上了",
+		Path: "Sortie_Report_Rank_A.png",
+		DifferenceThreshold: 40.0
+	},
+	{
+		Name: "Sortie_Report_Rank_B",
+		Memo: "",
+		Path: "Sortie_Report_Rank_B.png",
+		DifferenceThreshold: 40.0
+	},
+	{
+		Name: "Sortie_Report_Rank_C",
+		Memo: "",
+		Path: "Sortie_Report_Rank_C.png",
+		Gray: true,
+		DifferenceThreshold: 40.0
+	},
+	{
+		Name: "Sortie_Report_Rank_D",
+		Memo: "2026/06/30阈值从40增加到60看看还会不会卡D败",
+		Path: "Sortie_Report_Rank_D.png",
+		DifferenceThreshold: 60.0
+	},
+	{
+		Name: "Sortie_Report_Rank_E",
+		Memo: "",
+		Path: "Sortie_Report_Rank_E.png",
+		DifferenceThreshold: 40.0
+	},
+	{
+		Name: "Sortie_Report_Rank_S",
+		Memo: "S上会带闪光，导致阈值变大",
+		Path: "Sortie_Report_Rank_S.png",
+		Gray: true,
+		DifferenceThreshold: 600.0
+	},
+	{
+		Name: "Sortie_Report_Rank_SS",
+		Memo: "S上会带大闪光，导致阈值变大",
+		Path: "Sortie_Report_Rank_SS.png",
+		Gray: false,
+		DifferenceThreshold: 1400.0
+	},
+	{
+		Name: "Sortie_Sea1_Area1_Highlighted",
+		Memo: "",
+		Path: "Sortie_Sea1_Area1_Highlighted.png",
+		Gray: true,
+		DifferenceThreshold: 60.0
+	},
+	{
+		Name: "Sortie_Sea1_Area1_Normal",
+		Memo: "阈值紧张",
+		Path: "Sortie_Sea1_Area1_Normal.png",
+		Gray: false,
+		DifferenceThreshold: 300.0
+	},
+	{
+		Name: "Sortie_Sea1_Area5_Highlighted",
+		Memo: "",
+		Path: "Sortie_Sea1_Area5_Highlighted.png",
+		Gray: true,
+		DifferenceThreshold: 35.0
+	},
+	{
+		Name: "Sortie_Sea1_Area5_Normal",
+		Memo: "",
+		Path: "Sortie_Sea1_Area5_Normal.png",
+		Gray: false,
+		DifferenceThreshold: 220.0
+	},
+	{
+		Name: "Sortie_Sea2_Area1_Disabled",
+		Memo: "阈值紧张",
+		Path: "Sortie_Sea2_Area1_Disabled.png",
+		Gray: false,
+		DifferenceThreshold: 250.0
+	},
+	{
+		Name: "Sortie_Sea2_Area1_Highlighted",
+		Memo: "",
+		Path: "Sortie_Sea2_Area1_Highlighted.png",
+		Gray: true,
+		DifferenceThreshold: 60.0
+	},
+	{
+		Name: "Sortie_Sea2_Area1_Normal",
+		Memo: "阈值紧张",
+		Path: "Sortie_Sea2_Area1_Normal.png",
+		Gray: false,
+		DifferenceThreshold: 300.0
+	},
+	{
+		Name: "Sortie_Sea2_Area5_Highlighted",
+		Memo: "",
+		Path: "Sortie_Sea2_Area5_Highlighted.png",
+		Gray: false,
+		DifferenceThreshold: 140.0
+	},
+	{
+		Name: "Sortie_Sea2_Area5_Normal",
+		Memo: "",
+		Path: "Sortie_Sea2_Area5_Normal.png",
+		Gray: false,
+		DifferenceThreshold: 220.0
+	},
+	{
+		Name: "Sortie_Sea3_Area1_Disabled",
+		Memo: "阈值紧张",
+		Path: "Sortie_Sea3_Area1_Disabled.png",
+		Gray: false,
+		DifferenceThreshold: 250.0
+	},
+	{
+		Name: "Sortie_Sea3_Area1_Highlighted",
+		Memo: "",
+		Path: "Sortie_Sea3_Area1_Highlighted.png",
+		Gray: true,
+		DifferenceThreshold: 60.0
+	},
+	{
+		Name: "Sortie_Sea3_Area1_Normal",
+		Memo: "阈值紧张",
+		Path: "Sortie_Sea3_Area1_Normal.png",
+		Gray: false,
+		DifferenceThreshold: 300.0
+	},
+	{
+		Name: "Sortie_Sea3_Area5_Highlighted",
+		Memo: "",
+		Path: "Sortie_Sea3_Area5_Highlighted.png",
+		Gray: false,
+		DifferenceThreshold: 140.0
+	},
+	{
+		Name: "Sortie_Sea3_Area5_Normal",
+		Memo: "",
+		Path: "Sortie_Sea3_Area5_Normal.png",
+		Gray: false,
+		DifferenceThreshold: 220.0
+	},
+	{
+		Name: "Sortie_Sea4_Area1_Disabled",
+		Memo: "阈值紧张",
+		Path: "Sortie_Sea4_Area1_Disabled.png",
+		Gray: false,
+		DifferenceThreshold: 250.0
+	},
+	{
+		Name: "Sortie_Sea4_Area1_Highlighted",
+		Memo: "",
+		Path: "Sortie_Sea4_Area1_Highlighted.png",
+		Gray: true,
+		DifferenceThreshold: 60.0
+	},
+	{
+		Name: "Sortie_Sea4_Area1_Normal",
+		Memo: "阈值紧张",
+		Path: "Sortie_Sea4_Area1_Normal.png",
+		Gray: false,
+		DifferenceThreshold: 300.0
+	},
+	{
+		Name: "Sortie_Sea4_Area5_Highlighted",
+		Memo: "",
+		Path: "Sortie_Sea4_Area5_Highlighted.png",
+		Gray: false,
+		DifferenceThreshold: 140.0
+	},
+	{
+		Name: "Sortie_Sea4_Area5_Normal",
+		Memo: "",
+		Path: "Sortie_Sea4_Area5_Normal.png",
+		Gray: false,
+		DifferenceThreshold: 220.0
+	},
+	{
+		Name: "Sortie_Sea5_Area1_Disabled",
+		Memo: "阈值紧张",
+		Path: "Sortie_Sea5_Area1_Disabled.png",
+		Gray: false,
+		DifferenceThreshold: 250.0
+	},
+	{
+		Name: "Sortie_Sea5_Area1_Highlighted",
+		Memo: "",
+		Path: "Sortie_Sea5_Area1_Highlighted.png",
+		Gray: true,
+		DifferenceThreshold: 60.0
+	},
+	{
+		Name: "Sortie_Sea5_Area1_Normal",
+		Memo: "阈值紧张",
+		Path: "Sortie_Sea5_Area1_Normal.png",
+		Gray: false,
+		DifferenceThreshold: 300.0
+	},
+	{
+		Name: "Sortie_Sea5_Area5_Highlighted",
+		Memo: "",
+		Path: "Sortie_Sea5_Area5_Highlighted.png",
+		Gray: true,
+		DifferenceThreshold: 35.0
+	},
+	{
+		Name: "Sortie_Sea5_Area5_Normal",
+		Memo: "",
+		Path: "Sortie_Sea5_Area5_Normal.png",
+		Gray: false,
+		DifferenceThreshold: 220.0
+	},
+	{
+		Name: "Sortie_Sea6_Area1_Disabled",
+		Memo: "阈值紧张",
+		Path: "Sortie_Sea6_Area1_Disabled.png",
+		Gray: false,
+		DifferenceThreshold: 250.0
+	},
+	{
+		Name: "Sortie_Sea6_Area1_Highlighted",
+		Memo: "",
+		Path: "Sortie_Sea6_Area1_Highlighted.png",
+		Gray: true,
+		DifferenceThreshold: 60.0
+	},
+	{
+		Name: "Sortie_Sea6_Area1_Normal",
+		Memo: "阈值紧张",
+		Path: "Sortie_Sea6_Area1_Normal.png",
+		Gray: false,
+		DifferenceThreshold: 300.0
+	},
+	{
+		Name: "Sortie_Sea6_Area5_Highlighted",
+		Memo: "",
+		Path: "Sortie_Sea6_Area5_Highlighted.png",
+		Gray: true,
+		DifferenceThreshold: 35.0
+	},
+	{
+		Name: "Sortie_Sea6_Area5_Normal",
+		Memo: "",
+		Path: "Sortie_Sea6_Area5_Normal.png",
+		Gray: false,
+		DifferenceThreshold: 220.0
+	},
+	{
+		Name: "Sortie_Sea7_Area1_Disabled",
+		Memo: "阈值紧张",
+		Path: "Sortie_Sea7_Area1_Disabled.png",
+		Gray: false,
+		DifferenceThreshold: 200.0
+	},
+	{
+		Name: "Sortie_Sea7_Area1_Highlighted",
+		Memo: "",
+		Path: "Sortie_Sea7_Area1_Highlighted.png",
+		Gray: true,
+		DifferenceThreshold: 40.0
+	},
+	{
+		Name: "Sortie_Sea7_Area1_Normal",
+		Memo: "",
+		Path: "Sortie_Sea7_Area1_Normal.png",
+		Gray: false,
+		DifferenceThreshold: 200.0
+	},
+	{
+		Name: "Sortie_Sea7_Area5_Highlighted",
+		Memo: "",
+		Path: "Sortie_Sea7_Area5_Highlighted.png",
+		Gray: true,
+		DifferenceThreshold: 35.0
+	},
+	{
+		Name: "Sortie_Sea7_Area5_Normal",
+		Memo: "",
+		Path: "Sortie_Sea7_Area5_Normal.png",
+		Gray: false,
+		DifferenceThreshold: 220.0
+	},
+	{
+		Name: "Sortie_SeaEvent_AreaDetail",
+		Memo: "图像19冬活修改过，不知道为什么和18秋活不一样，19年春活没变，19夏活没变",
+		Path: "Sortie_SeaEvent_AreaDetail.png",
+		DifferenceThreshold: 40.0
+	},
+	{
+		Name: "Sortie_SeaEvent_ChangePlanAvailable",
+		Memo: "",
+		Path: "Sortie_SeaEvent_ChangePlanAvailable.png",
+		DifferenceThreshold: 40.0
+	},
+	{
+		Name: "Sortie_SeaEvent_ConfirmPlan",
+		Memo: "",
+		Path: "Sortie_SeaEvent_ConfirmPlan.png",
+		DifferenceThreshold: 300.0
+	},
+	{
+		Name: "Sortie_SeaEvent_E1Reminder",
+		Memo: "25秋活动发现不同活动和海域的这个图片可能看起来一样但实际上色调有差别。该阈值比标准值偏大",
+		Path: "Sortie_SeaEvent_E1Reminder.png",
+		DifferenceThreshold: 450.0
+	},
+	{
+		Name: "Sortie_SeaEvent_NotAvaliable",
+		Memo: "",
+		Path: "Sortie_SeaEvent_NotAvaliable.png",
+		Gray: true,
+		DifferenceThreshold: 1.0
+	},
+	{
+		Name: "Sortie_SeaEvent_Page1_A",
+		Memo: "用于定位页面，替换图片后应修改阈值。2026夏季活动。",
+		Path: "Sortie_SeaEvent_Page1_A.png",
+		DifferenceThreshold: 150.0
+	},
+	{
+		Name: "Sortie_SeaEvent_Page1_B",
+		Memo: "用于定位页面，替换图片后应修改阈值。2026夏季活动。高亮版。",
+		Path: "Sortie_SeaEvent_Page1_B.png",
+		Gray: false,
+		DifferenceThreshold: 240.0
+	},
+	{
+		Name: "Sortie_SeaEvent_Page1_C",
+		Memo: "用于定位页面，替换图片后应修改阈值。备用模板。",
+		Path: "Sortie_SeaEvent_Page1_C.png",
+		DifferenceThreshold: 0.0
+	},
+	{
+		Name: "Sortie_SeaEvent_Page1_D",
+		Memo: "用于定位页面，替换图片后应修改阈值。备用模板。",
+		Path: "Sortie_SeaEvent_Page1_D.png",
+		DifferenceThreshold: 0.0
+	},
+	{
+		Name: "Sortie_SeaEvent_Page2_A",
+		Memo: "用于定位页面，替换图片后应修改阈值。2025秋季活动。",
+		Path: "Sortie_SeaEvent_Page2_A.png",
+		DifferenceThreshold: 150.0
+	},
+	{
+		Name: "Sortie_SeaEvent_Page2_B",
+		Memo: "用于定位页面，替换图片后应修改阈值。高亮版。2025秋季活动。",
+		Path: "Sortie_SeaEvent_Page2_B.png",
+		DifferenceThreshold: 150.0
+	},
+	{
+		Name: "Sortie_SeaEvent_Page2_C",
+		Memo: "用于定位页面，替换图片后应修改阈值。备用模板。",
+		Path: "Sortie_SeaEvent_Page2_C.png",
+		DifferenceThreshold: 0.0
+	},
+	{
+		Name: "Sortie_SeaEvent_Page2_D",
+		Memo: "用于定位页面，替换图片后应修改阈值。备用模板。",
+		Path: "Sortie_SeaEvent_Page2_D.png",
+		DifferenceThreshold: 0.0
+	},
+	{
+		Name: "Sortie_SeaEvent_Page2Avaliable",
+		Memo: "翻页按钮。2025秋季活动。",
+		Path: "Sortie_SeaEvent_Page2Avaliable.png",
+		DifferenceThreshold: 120.0
+	},
+	{
+		Name: "Sortie_SeaEvent_Page3_A",
+		Memo: "用于定位页面，替换图片后应修改阈值。2025秋季活动。",
+		Path: "Sortie_SeaEvent_Page3_A.png",
+		DifferenceThreshold: 150.0
+	},
+	{
+		Name: "Sortie_SeaEvent_Page3_B",
+		Memo: "用于定位页面，替换图片后应修改阈值。高亮版。2025秋季活动。",
+		Path: "Sortie_SeaEvent_Page3_B.png",
+		DifferenceThreshold: 150.0
+	},
+	{
+		Name: "Sortie_SeaEvent_Page3_C",
+		Memo: "用于定位页面，替换图片后应修改阈值。备用模板。2019秋活。E5第二阶段。",
+		Path: "Sortie_SeaEvent_Page3_C.png",
+		DifferenceThreshold: 300.0
+	},
+	{
+		Name: "Sortie_SeaEvent_Page3_D",
+		Memo: "用于定位页面，替换图片后应修改阈值。备用模板。2019秋活。E5第二阶段。高亮版。",
+		Path: "Sortie_SeaEvent_Page3_D.png",
+		DifferenceThreshold: 300.0
+	},
+	{
+		Name: "Sortie_SeaEvent_Page3Avaliable",
+		Memo: "翻页按钮。2025秋季活动。",
+		Path: "Sortie_SeaEvent_Page3Avaliable.png",
+		DifferenceThreshold: 120.0
+	},
+	{
+		Name: "Sortie_SeaEvent_Page4_A",
+		Memo: "用于定位页面，替换图片后应修改阈值。2025秋季活动。",
+		Path: "Sortie_SeaEvent_Page4_A.png",
+		DifferenceThreshold: 100.0
+	},
+	{
+		Name: "Sortie_SeaEvent_Page4_B",
+		Memo: "用于定位页面，替换图片后应修改阈值。高亮版。2025秋季活动。",
+		Path: "Sortie_SeaEvent_Page4_B.png",
+		Gray: false,
+		DifferenceThreshold: 450.0
+	},
+	{
+		Name: "Sortie_SeaEvent_Page4_C",
+		Memo: "用于定位页面，替换图片后应修改阈值。备用模板。",
+		Path: "Sortie_SeaEvent_Page4_C.png",
+		DifferenceThreshold: 0.0
+	},
+	{
+		Name: "Sortie_SeaEvent_Page4_D",
+		Memo: "用于定位页面，替换图片后应修改阈值。备用模板。",
+		Path: "Sortie_SeaEvent_Page4_D.png",
+		DifferenceThreshold: 0.0
+	},
+	{
+		Name: "Sortie_SeaEvent_Page4Avaliable",
+		Memo: "翻页按钮。2025秋季活动。",
+		Path: "Sortie_SeaEvent_Page4Avaliable.png",
+		DifferenceThreshold: 150.0
+	},
+	{
+		Name: "Sortie_SeaEvent_Page5_A",
+		Memo: "用于定位页面，替换图片后应修改阈值。",
+		Path: "Sortie_SeaEvent_Page5_A.png",
+		DifferenceThreshold: 0.0
+	},
+	{
+		Name: "Sortie_SeaEvent_Page5_B",
+		Memo: "用于定位页面，替换图片后应修改阈值。高亮版。",
+		Path: "Sortie_SeaEvent_Page5_B.png",
+		DifferenceThreshold: 0.0
+	},
+	{
+		Name: "Sortie_SeaEvent_Page5_C",
+		Memo: "用于定位页面，替换图片后应修改阈值。备用模板。",
+		Path: "Sortie_SeaEvent_Page5_C.png",
+		DifferenceThreshold: 0.0
+	},
+	{
+		Name: "Sortie_SeaEvent_Page5_D",
+		Memo: "用于定位页面，替换图片后应修改阈值。备用模板。",
+		Path: "Sortie_SeaEvent_Page5_D.png",
+		DifferenceThreshold: 0.0
+	},
+	{
+		Name: "Sortie_SeaEvent_Page5Avaliable",
+		Memo: "翻页按钮。",
+		Path: "Sortie_SeaEvent_Page5Avaliable.png",
+		DifferenceThreshold: 0.0
+	},
+	{
+		Name: "Sortie_SeaEvent_PlanA",
+		Memo: "",
+		Path: "Sortie_SeaEvent_PlanA.png",
+		DifferenceThreshold: 15.0
+	},
+	{
+		Name: "Sortie_SeaEvent_PlanB",
+		Memo: "",
+		Path: "Sortie_SeaEvent_PlanB.png",
+		DifferenceThreshold: 15.0
+	},
+	{
+		Name: "Sortie_SeaEvent_PlanC",
+		Memo: "",
+		Path: "Sortie_SeaEvent_PlanC.png",
+		DifferenceThreshold: 20.0
+	},
+	{
+		Name: "Sortie_SeaEvent_PlanD",
+		Memo: "",
+		Path: "Sortie_SeaEvent_PlanD.png",
+		DifferenceThreshold: 12.0
+	},
+	{
+		Name: "Sortie_SeaEvent_SelectPlan",
+		Memo: "",
+		Path: "Sortie_SeaEvent_SelectPlan.png",
+		DifferenceThreshold: 700.0
+	},
+	{
+		Name: "Sortie_SeaEvent_SelectPlan_ANotAvailable",
+		Memo: "甲作战不可选时",
+		Path: "Sortie_SeaEvent_SelectPlan_ANotAvailable.png",
+		DifferenceThreshold: 25.0
+	},
+	{
+		Name: "Sortie_SelectFleet",
+		Memo: "截图时已经避免烟雾影响",
+		Path: "Sortie_SelectFleet.png",
+		Gray: false,
+		DifferenceThreshold: 45.0
+	},
+	{
+		Name: "Sortie_SelectFleet_LandBasedAirCorpsEnabled",
+		Memo: "",
+		Path: "Sortie_SelectFleet_LandBasedAirCorpsEnabled.png",
+		Gray: false,
+
+		DifferenceThreshold: 80.0
+	},
+	{
+		Name: "Sortie_SelectFleet_StartButton_LandBasedAirCorpsEnabled_Disabled",
+		Memo: "",
+		Path: "Sortie_SelectFleet_StartButton_LandBasedAirCorpsEnabled_Disabled.png",
+		DifferenceThreshold: 40.0
+	},
+	{
+		Name: "Sortie_SelectFleet_StartButton_Normal_Disabled",
+		Memo: "",
+		Path: "Sortie_SelectFleet_StartButton_Normal_Disabled.png",
+		Gray: false,
+		DifferenceThreshold: 120.0
+	},
+	{
+		Name: "Sortie_SelectMap",
+		Memo: "因为其他页面这个字样会变灰，阈值紧张",
+		Path: "Sortie_SelectMap.png",
+		Gray: false,
+		DifferenceThreshold: 25.0
+	},
+	{
+		Name: "Sortie_SelectWayPoint",
+		Memo: "判断能否选择路线。刚显示字的时候还不可以点击，显示了气泡才可以点击，但活动图不显示气泡。因为是循环执行的，所以用字来判断也能行。用气泡的话注意气泡的四周可能会被其他UI遮住，截取时要截中间。4-5I点甚至遮住了上半部分",
+		Path: "Sortie_SelectWayPoint.png",
+		Width: 0.0,
+		DifferenceThreshold: 500.0
+	},
+	{
+		Name: "Sortie_Smoke_Combined_All_Disabled_Highlighted",
+		Memo: "烟雾发生器。联合舰队。所有阵型可用。",
+		Path: "Sortie_Smoke_Combined_All_Disabled_Highlighted.png",
+		DifferenceThreshold: 1.5
+	},
+	{
+		Name: "Sortie_Smoke_Combined_All_Disabled_Normal",
+		Memo: "烟雾发生器。联合舰队。所有阵型可用。",
+		Path: "Sortie_Smoke_Combined_All_Disabled_Normal.png",
+		DifferenceThreshold: 1.0
+	},
+	{
+		Name: "Sortie_Smoke_Combined_All_Enabled",
+		Memo: "烟雾发生器。联合舰队。所有阵型可用。",
+		Path: "Sortie_Smoke_Combined_All_Enabled.png",
+		DifferenceThreshold: 0.4
+	},
+	{
+		Name: "Sortie_Smoke_Combined_NoDiamond_Disabled_Highlighted",
+		Memo: "烟雾发生器。联合舰队。无轮形阵。",
+		Path: "Sortie_Smoke_Combined_NoDiamond_Disabled_Highlighted.png",
+		DifferenceThreshold: 1.5
+	},
+	{
+		Name: "Sortie_Smoke_Combined_NoDiamond_Disabled_Normal",
+		Memo: "烟雾发生器。联合舰队。无轮形阵。",
+		Path: "Sortie_Smoke_Combined_NoDiamond_Disabled_Normal.png",
+		DifferenceThreshold: 1.0
+	},
+	{
+		Name: "Sortie_Smoke_Combined_NoDiamond_Enabled",
+		Memo: "烟雾发生器。联合舰队。无轮形阵。",
+		Path: "Sortie_Smoke_Combined_NoDiamond_Enabled.png",
+		DifferenceThreshold: 0.4
+	},
+	{
+		Name: "Sortie_Smoke_Combined_NoDiamondNoBattle_Disabled_Highlighted",
+		Memo: "烟雾发生器。联合舰队。无轮形阵、无战斗队形。",
+		Path: "Sortie_Smoke_Combined_NoDiamondNoBattle_Disabled_Highlighted.png",
+		DifferenceThreshold: 1.5
+	},
+	{
+		Name: "Sortie_Smoke_Combined_NoDiamondNoBattle_Disabled_Normal",
+		Memo: "烟雾发生器。联合舰队。无轮形阵、无战斗队形。",
+		Path: "Sortie_Smoke_Combined_NoDiamondNoBattle_Disabled_Normal.png",
+		DifferenceThreshold: 1.0
+	},
+	{
+		Name: "Sortie_Smoke_Combined_NoDiamondNoBattle_Enabled",
+		Memo: "烟雾发生器。联合舰队。无轮形阵、无战斗队形。",
+		Path: "Sortie_Smoke_Combined_NoDiamondNoBattle_Enabled.png",
+		DifferenceThreshold: 0.4
+	},
+	{
+		Name: "Sortie_Smoke_Single_WithAlert_Disabled_Highlighted",
+		Memo: "烟雾发生器。单舰队。有警戒阵，有没有轮形阵无所谓。",
+		Path: "Sortie_Smoke_Single_WithAlert_Disabled_Highlighted.png",
+		DifferenceThreshold: 1.5
+	},
+	{
+		Name: "Sortie_Smoke_Single_WithAlert_Disabled_Normal",
+		Memo: "烟雾发生器。单舰队。有警戒阵，有没有轮形阵无所谓。",
+		Path: "Sortie_Smoke_Single_WithAlert_Disabled_Normal.png",
+		DifferenceThreshold: 1.0
+	},
+	{
+		Name: "Sortie_Smoke_Single_WithAlert_Enabled",
+		Memo: "烟雾发生器。单舰队。有警戒阵，有没有轮形阵无所谓。",
+		Path: "Sortie_Smoke_Single_WithAlert_Enabled.png",
+		DifferenceThreshold: 1.5
+	},
+	{
+		Name: "Sortie_Smoke_Single_WithoutAlert_Disabled_Highlighted",
+		Memo: "烟雾发生器。单舰队。没警戒阵，有没有轮形阵无所谓。",
+		Path: "Sortie_Smoke_Single_WithoutAlert_Disabled_Highlighted.png",
+		DifferenceThreshold: 1.5
+	},
+	{
+		Name: "Sortie_Smoke_Single_WithoutAlert_Disabled_Normal",
+		Memo: "烟雾发生器。单舰队。没警戒阵，有没有轮形阵无所谓。",
+		Path: "Sortie_Smoke_Single_WithoutAlert_Disabled_Normal.png",
+		DifferenceThreshold: 1.0
+	},
+	{
+		Name: "Sortie_Smoke_Single_WithoutAlert_Enabled",
+		Memo: "烟雾发生器。单舰队。没警戒阵，有没有轮形阵无所谓。",
+		Path: "Sortie_Smoke_Single_WithoutAlert_Enabled.png",
+		DifferenceThreshold: 1.5
+	},
+	{
+		Name: "Sortie_UnlockMap",
+		Memo: "开放新海域",
+		Path: "Sortie_UnlockMap.png",
+		Gray: false,
+		DifferenceThreshold: 22.0
+	},
+	{
+		Name: "Supply",
+		Memo: "",
+		Path: "Supply.png",
+		Gray: false,
+		DifferenceThreshold: 25.0
+	},
+	{
+		Name: "Supply_Fleet1_Seleted",
+		Memo: "会被破损的烟雾影响。阈值比较紧张，没有使用。2019/08/08UI更新。",
+		Path: "Supply_Fleet1_Seleted.png",
+		Gray: false,
+		DifferenceThreshold: 20.0
+	},
+	{
+		Name: "Supply_Fleet2_Seleted",
+		Memo: "会被破损的烟雾影响。2019/08/08UI更新。",
+		Path: "Supply_Fleet2_Seleted.png",
+		Gray: false,
+		DifferenceThreshold: 14.0
+	},
+	{
+		Name: "Supply_Fleet3_Seleted",
+		Memo: "2019/08/08UI更新。",
+		Path: "Supply_Fleet3_Seleted.png",
+		Gray: false,
+		DifferenceThreshold: 14.0
+	},
+	{
+		Name: "Supply_Fleet4_Seleted",
+		Memo: "2019/08/08UI更新。",
+		Path: "Supply_Fleet4_Seleted.png",
+		Gray: false,
+		DifferenceThreshold: 12.0
+	},
+	{
+		Name: "Supply_FleetOther_Seleted",
+		Memo: "2019/08/08UI更新。",
+		Path: "Supply_FleetOther_Seleted.png",
+		DifferenceThreshold: 2.4
+	},
+	{
+		Name: "Supply_ResupplyFuelAndBulletButtonDisabled",
+		Memo: "补给后会比下面的阴影稍早一点变成该状态。会被阴影盖住。",
+		Path: "Supply_ResupplyFuelAndBulletButtonDisabled.png",
+		Gray: false,
+		DifferenceThreshold: 30.0
+	},
+	{
+		Name: "Supply_Selected_1",
+		Memo: "",
+		Path: "Supply_Selected_1.png",
+		DifferenceThreshold: 20.0
+	},
+	{
+		Name: "Supply_Selected_2",
+		Memo: "",
+		Path: "Supply_Selected_2.png",
+		DifferenceThreshold: 35.0
+	},
+	{
+		Name: "Supply_Selected_3",
+		Memo: "",
+		Path: "Supply_Selected_3.png",
+		DifferenceThreshold: 80.0
+	},
+	{
+		Name: "Supply_Selected_4",
+		Memo: "",
+		Path: "Supply_Selected_4.png",
+		DifferenceThreshold: 20.0
+	},
+	{
+		Name: "Supply_Selected_5",
+		Memo: "",
+		Path: "Supply_Selected_5.png",
+		DifferenceThreshold: 25.0
+	},
+	{
+		Name: "Supply_Selected_6",
+		Memo: "",
+		Path: "Supply_Selected_6.png",
+		Gray: false,
+		DifferenceThreshold: 200.0
+	},
+	{
+		Name: "Supply_Stable",
+		Memo: "",
+		Path: "Supply_Stable.png",
+		Gray: true,
+		DifferenceThreshold: 4.0
+	},
+	{
+		Name: "Supply_StrikingForce_Available",
+		Memo: "显示在第三舰队图标上方，不管是否选中第三舰队，这个图标都是亮的。游字左边和左下会被联合舰队图标遮挡。并未使用。",
+		Path: "Supply_StrikingForce_Available.png",
+		DifferenceThreshold: 13.0
+	},
+	{
+		Name: "Supply_StrikingForce_Lower",
+		Memo: "用于指示游击部队编成当前显示的是下半部分，即第2到7船。最左边的序号标识会跟着移动。烟雾会影响左半部分，所以仅保留右半部分。舰队少于7船时不会显示上下箭头按钮。",
+		Path: "Supply_StrikingForce_Lower.png",
+		Gray: false,
+		DifferenceThreshold: 4.0
+	}
+]

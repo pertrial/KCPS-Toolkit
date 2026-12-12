@@ -1,0 +1,32 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Local test & backup directories
+tmp/
+temp/
+kcps_patch_selftest_*/
+backup_bilingual_patch_*/
+backup_pre_*/
+
+# Private / runtime KCPS files (must never be committed)
+config.json
+Cache.json
+default.json
+*_state.json
+logs/
+*.log
+*.sqlite
+*.sqlite3
+*.bak

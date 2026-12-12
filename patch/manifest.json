@@ -1,0 +1,2330 @@
+{
+  "patch_name": "KCPS-Bilingual-Vision-Patch",
+  "version": "v1.0.0-planB-v8",
+  "generated_at": "2026-12-12",
+  "baseline": {
+    "description": "Vanilla KanCollePlayerSimulatorKai data/patterns.json and data/images (pre-Plan B baseline, 2026-12-10)",
+    "total_patterns": 506,
+    "total_images": 514
+  },
+  "patterns": {
+    "file": "data/patterns.json",
+    "format": "kcps-relaxed-json-utf8-bom",
+    "bytes": 89845,
+    "sha256": "441fa1f05711ca21b73ca7538a3dda5a0297b135559251ce2ae3e670643116b1",
+    "total_rules": 506,
+    "modified_rules_count": 207,
+    "added_rules_count": 0,
+    "removed_rules_count": 0,
+    "modified_rules": [
+      {
+        "name": "Docking",
+        "path": "Docking.png",
+        "gray": false,
+        "difference_threshold": 38.0
+      },
+      {
+        "name": "Docking_Repair",
+        "path": "Docking_Repair.png",
+        "gray": false,
+        "difference_threshold": 120.0
+      },
+      {
+        "name": "Docking_ShipSelector_Page_1",
+        "path": "Docking_ShipSelector_Page_1.png",
+        "gray": false,
+        "difference_threshold": 3.5
+      },
+      {
+        "name": "Docking_ShipSelector_Sorting_Damage",
+        "path": "Docking_ShipSelector_Sorting_Damage.png",
+        "gray": false,
+        "difference_threshold": 25.0
+      },
+      {
+        "name": "Docking_ShipSelector_Sorting_Level",
+        "path": "Docking_ShipSelector_Sorting_Level.png",
+        "gray": false,
+        "difference_threshold": 25.0
+      },
+      {
+        "name": "Docking_ShipSelector_Sorting_Morale",
+        "path": "Docking_ShipSelector_Sorting_Morale.png",
+        "gray": false,
+        "difference_threshold": 25.0
+      },
+      {
+        "name": "Docking_ShipSelector_Sorting_New",
+        "path": "Docking_ShipSelector_Sorting_New.png",
+        "gray": false,
+        "difference_threshold": 25.0
+      },
+      {
+        "name": "Docking_ShipSelector_Sorting_RepairTime",
+        "path": "Docking_ShipSelector_Sorting_RepairTime.png",
+        "gray": false,
+        "difference_threshold": 25.0
+      },
+      {
+        "name": "Docking_ShipSelector_Sorting_Type",
+        "path": "Docking_ShipSelector_Sorting_Type.png",
+        "gray": false,
+        "difference_threshold": 25.0
+      },
+      {
+        "name": "Docking_ShipStatus_InstantRepairCheckBox_Checked",
+        "path": "Docking_ShipStatus_InstantRepairCheckBox_Checked.png",
+        "gray": false,
+        "difference_threshold": 110.0
+      },
+      {
+        "name": "Docking_ShipStatus_InstantRepairCheckBox_Unchecked",
+        "path": "Docking_ShipStatus_InstantRepairCheckBox_Unchecked.png",
+        "gray": false,
+        "difference_threshold": 35.0
+      },
+      {
+        "name": "Exercise_OpponentDetail",
+        "path": "Exercise_OpponentDetail.png",
+        "gray": false,
+        "difference_threshold": 60.0
+      },
+      {
+        "name": "Exercise_SelectFleet",
+        "path": "Exercise_SelectFleet.png",
+        "gray": true,
+        "difference_threshold": 45.0,
+        "refined_in": [
+          "v4"
+        ]
+      },
+      {
+        "name": "Exercise_SelectOpponent",
+        "path": "Exercise_SelectOpponent.png",
+        "gray": true,
+        "difference_threshold": 45.0,
+        "refined_in": [
+          "v4"
+        ]
+      },
+      {
+        "name": "Expedition_DecideButton_Highlighted",
+        "path": "Expedition_DecideButton_Highlighted.png",
+        "gray": false,
+        "difference_threshold": 60.0
+      },
+      {
+        "name": "Expedition_DecideButton_Normal",
+        "path": "Expedition_DecideButton_Normal.png",
+        "gray": false,
+        "difference_threshold": 35.0
+      },
+      {
+        "name": "Expedition_Fleet2_Selected",
+        "path": "Expedition_Fleet2_Selected.png",
+        "gray": false,
+        "difference_threshold": 6.0
+      },
+      {
+        "name": "Expedition_Fleet3_Selected",
+        "path": "Expedition_Fleet3_Selected.png",
+        "gray": false,
+        "difference_threshold": 6.0
+      },
+      {
+        "name": "Expedition_Fleet4_Selected",
+        "path": "Expedition_Fleet4_Selected.png",
+        "gray": false,
+        "difference_threshold": 6.5
+      },
+      {
+        "name": "Expedition_Sea1_LastExpedition",
+        "path": "Expedition_Sea1_LastExpedition.png",
+        "gray": true,
+        "difference_threshold": 18.0
+      },
+      {
+        "name": "Expedition_Sea1_Selected",
+        "path": "Expedition_Sea1_Selected.png",
+        "gray": false,
+        "difference_threshold": 40.0
+      },
+      {
+        "name": "Expedition_Sea2_LastExpedition",
+        "path": "Expedition_Sea2_LastExpedition.png",
+        "gray": true,
+        "difference_threshold": 18.0
+      },
+      {
+        "name": "Expedition_Sea2_Selected",
+        "path": "Expedition_Sea2_Selected.png",
+        "gray": false,
+        "difference_threshold": 50.0
+      },
+      {
+        "name": "Expedition_Sea3_Selected",
+        "path": "Expedition_Sea3_Selected.png",
+        "gray": false,
+        "difference_threshold": 45.0
+      },
+      {
+        "name": "Expedition_Sea4_LastExpedition",
+        "path": "Expedition_Sea4_LastExpedition.png",
+        "gray": true,
+        "difference_threshold": 45.0
+      },
+      {
+        "name": "Expedition_Sea4_Selected",
+        "path": "Expedition_Sea4_Selected.png",
+        "gray": false,
+        "difference_threshold": 40.0
+      },
+      {
+        "name": "Expedition_Sea5_LastExpedition",
+        "path": "Expedition_Sea5_LastExpedition.png",
+        "gray": true,
+        "difference_threshold": 45.0
+      },
+      {
+        "name": "Expedition_Sea5_Selected",
+        "path": "Expedition_Sea5_Selected.png",
+        "gray": false,
+        "difference_threshold": 50.0
+      },
+      {
+        "name": "Expedition_Sea6_Selected",
+        "path": "Expedition_Sea6_Selected.png",
+        "gray": false,
+        "difference_threshold": 40.0
+      },
+      {
+        "name": "Expedition_Sea7_Selected",
+        "path": "Expedition_Sea7_Selected.png",
+        "gray": false,
+        "difference_threshold": 45.0
+      },
+      {
+        "name": "Expedition_SeaEvent_Selected",
+        "path": "Expedition_SeaEvent_Selected.png",
+        "gray": false,
+        "difference_threshold": 65.0
+      },
+      {
+        "name": "Expedition_SelectExpedition",
+        "path": "Expedition_SelectExpedition.png",
+        "gray": false,
+        "difference_threshold": 35.64
+      },
+      {
+        "name": "Expedition_SelectFleet",
+        "path": "Expedition_SelectFleet.png",
+        "gray": false,
+        "difference_threshold": 18.0
+      },
+      {
+        "name": "Expedition_SelectFleet_StartButton_Disabled",
+        "path": "Expedition_StartButton_Disabled.png",
+        "gray": false,
+        "difference_threshold": 20.0
+      },
+      {
+        "name": "Expedition_StopButton_Highlighted",
+        "path": "Expedition_StopButton_Highlighted.png",
+        "gray": false,
+        "difference_threshold": 45.0
+      },
+      {
+        "name": "Expedition_StopButton_Normal",
+        "path": "Expedition_StopButton_Normal.png",
+        "gray": false,
+        "difference_threshold": 35.0
+      },
+      {
+        "name": "Expedition_TemporaryResupplyButton_Hided",
+        "path": "Expedition_TemporaryResupplyButton_Hided.png",
+        "gray": true,
+        "difference_threshold": 15.0
+      },
+      {
+        "name": "Factory",
+        "path": "Factory.png",
+        "gray": false,
+        "difference_threshold": 45.0
+      },
+      {
+        "name": "Factory_Construction",
+        "path": "Factory_Construction.png",
+        "gray": false,
+        "difference_threshold": 35.0
+      },
+      {
+        "name": "Factory_Construction_Dock1_Finished",
+        "path": "Factory_Construction_Dock1_Finished.png",
+        "gray": false,
+        "difference_threshold": 100.0
+      },
+      {
+        "name": "Factory_Construction_Dock1_UnderConstruction",
+        "path": "Factory_Construction_Dock1_UnderConstruction.png",
+        "gray": false,
+        "difference_threshold": 25.0
+      },
+      {
+        "name": "Factory_Construction_Dock2_Idle",
+        "path": "Factory_Construction_Dock2_Idle.png",
+        "gray": false,
+        "difference_threshold": 20.0
+      },
+      {
+        "name": "Factory_Construction_Dock2_UnderConstruction",
+        "path": "Factory_Construction_Dock2_UnderConstruction.png",
+        "gray": false,
+        "difference_threshold": 20.0
+      },
+      {
+        "name": "Factory_Construction_Dock3_Idle",
+        "path": "Factory_Construction_Dock3_Idle.png",
+        "gray": false,
+        "difference_threshold": 20.0
+      },
+      {
+        "name": "Factory_Construction_Dock3_UnderConstruction",
+        "path": "Factory_Construction_Dock3_UnderConstruction.png",
+        "gray": false,
+        "difference_threshold": 20.0
+      },
+      {
+        "name": "Factory_Construction_Dock4_Idle",
+        "path": "Factory_Construction_Dock4_Idle.png",
+        "gray": false,
+        "difference_threshold": 20.0
+      },
+      {
+        "name": "Factory_Construction_Dock4_UnderConstruction",
+        "path": "Factory_Construction_Dock4_UnderConstruction.png",
+        "gray": false,
+        "difference_threshold": 20.0
+      },
+      {
+        "name": "Factory_Construction_Instant",
+        "path": "Factory_Construction_Instant.png",
+        "gray": false,
+        "difference_threshold": 120.0
+      },
+      {
+        "name": "Factory_Construction_LargeShip_Digit0",
+        "path": "Factory_Construction_LargeShip_Digit0.png",
+        "gray": true,
+        "difference_threshold": 8.0
+      },
+      {
+        "name": "Factory_Construction_LargeShip_Digit1",
+        "path": "Factory_Construction_LargeShip_Digit1.png",
+        "gray": true,
+        "difference_threshold": 8.0
+      },
+      {
+        "name": "Factory_Construction_LargeShip_Digit2",
+        "path": "Factory_Construction_LargeShip_Digit2.png",
+        "gray": true,
+        "difference_threshold": 8.0
+      },
+      {
+        "name": "Factory_Construction_LargeShip_Digit3",
+        "path": "Factory_Construction_LargeShip_Digit3.png",
+        "gray": true,
+        "difference_threshold": 8.0
+      },
+      {
+        "name": "Factory_Construction_LargeShip_Digit4",
+        "path": "Factory_Construction_LargeShip_Digit4.png",
+        "gray": true,
+        "difference_threshold": 8.0
+      },
+      {
+        "name": "Factory_Construction_LargeShip_Digit5",
+        "path": "Factory_Construction_LargeShip_Digit5.png",
+        "gray": true,
+        "difference_threshold": 8.0
+      },
+      {
+        "name": "Factory_Construction_LargeShip_Digit6",
+        "path": "Factory_Construction_LargeShip_Digit6.png",
+        "gray": true,
+        "difference_threshold": 8.0
+      },
+      {
+        "name": "Factory_Construction_LargeShip_Digit7",
+        "path": "Factory_Construction_LargeShip_Digit7.png",
+        "gray": true,
+        "difference_threshold": 8.0
+      },
+      {
+        "name": "Factory_Construction_LargeShip_Digit8",
+        "path": "Factory_Construction_LargeShip_Digit8.png",
+        "gray": true,
+        "difference_threshold": 8.0
+      },
+      {
+        "name": "Factory_Construction_LargeShip_Digit9",
+        "path": "Factory_Construction_LargeShip_Digit9.png",
+        "gray": true,
+        "difference_threshold": 8.0
+      },
+      {
+        "name": "Factory_Construction_LargeShip_InstantOn",
+        "path": "Factory_Construction_LargeShip_InstantOn.png",
+        "gray": null,
+        "difference_threshold": 12.0
+      },
+      {
+        "name": "Factory_Construction_Regular",
+        "path": "Factory_Construction_Regular.png",
+        "gray": false,
+        "difference_threshold": 45.0
+      },
+      {
+        "name": "Factory_Construction_Regular_Digit0",
+        "path": "Factory_Construction_Regular_Digit0.png",
+        "gray": true,
+        "difference_threshold": 14.0
+      },
+      {
+        "name": "Factory_Construction_Regular_Digit1",
+        "path": "Factory_Construction_Regular_Digit1.png",
+        "gray": true,
+        "difference_threshold": 14.0
+      },
+      {
+        "name": "Factory_Construction_Regular_Digit2",
+        "path": "Factory_Construction_Regular_Digit2.png",
+        "gray": true,
+        "difference_threshold": 14.0
+      },
+      {
+        "name": "Factory_Construction_Regular_Digit3",
+        "path": "Factory_Construction_Regular_Digit3.png",
+        "gray": true,
+        "difference_threshold": 14.0
+      },
+      {
+        "name": "Factory_Construction_Regular_Digit4",
+        "path": "Factory_Construction_Regular_Digit4.png",
+        "gray": true,
+        "difference_threshold": 14.0
+      },
+      {
+        "name": "Factory_Construction_Regular_Digit5",
+        "path": "Factory_Construction_Regular_Digit5.png",
+        "gray": true,
+        "difference_threshold": 14.0
+      },
+      {
+        "name": "Factory_Construction_Regular_Digit6",
+        "path": "Factory_Construction_Regular_Digit6.png",
+        "gray": true,
+        "difference_threshold": 14.0
+      },
+      {
+        "name": "Factory_Construction_Regular_Digit7",
+        "path": "Factory_Construction_Regular_Digit7.png",
+        "gray": true,
+        "difference_threshold": 14.0
+      },
+      {
+        "name": "Factory_Construction_Regular_Digit8",
+        "path": "Factory_Construction_Regular_Digit8.png",
+        "gray": true,
+        "difference_threshold": 14.0
+      },
+      {
+        "name": "Factory_Construction_Regular_Digit9",
+        "path": "Factory_Construction_Regular_Digit9.png",
+        "gray": true,
+        "difference_threshold": 14.0
+      },
+      {
+        "name": "Factory_Construction_Regular_InstantOff",
+        "path": "Factory_Construction_Regular_InstantOff.png",
+        "gray": false,
+        "difference_threshold": 4.5
+      },
+      {
+        "name": "Factory_Construction_Warning",
+        "path": "Factory_Construction_Warning.png",
+        "gray": true,
+        "difference_threshold": 1000.0,
+        "refined_in": [
+          "v4"
+        ]
+      },
+      {
+        "name": "Factory_Development",
+        "path": "Factory_Development.png",
+        "gray": false,
+        "difference_threshold": 45.0
+      },
+      {
+        "name": "Factory_Development_Digit0",
+        "path": "Factory_Development_Digit0.png",
+        "gray": true,
+        "difference_threshold": 12.0
+      },
+      {
+        "name": "Factory_Development_Digit1",
+        "path": "Factory_Development_Digit1.png",
+        "gray": true,
+        "difference_threshold": 12.0
+      },
+      {
+        "name": "Factory_Development_Digit2",
+        "path": "Factory_Development_Digit2.png",
+        "gray": true,
+        "difference_threshold": 12.0
+      },
+      {
+        "name": "Factory_Development_Digit3",
+        "path": "Factory_Development_Digit3.png",
+        "gray": true,
+        "difference_threshold": 12.0
+      },
+      {
+        "name": "Factory_Development_Digit4",
+        "path": "Factory_Development_Digit4.png",
+        "gray": true,
+        "difference_threshold": 12.0
+      },
+      {
+        "name": "Factory_Development_Digit5",
+        "path": "Factory_Development_Digit5.png",
+        "gray": true,
+        "difference_threshold": 12.0
+      },
+      {
+        "name": "Factory_Development_Digit6",
+        "path": "Factory_Development_Digit6.png",
+        "gray": true,
+        "difference_threshold": 12.0
+      },
+      {
+        "name": "Factory_Development_Digit7",
+        "path": "Factory_Development_Digit7.png",
+        "gray": true,
+        "difference_threshold": 12.0
+      },
+      {
+        "name": "Factory_Development_Digit8",
+        "path": "Factory_Development_Digit8.png",
+        "gray": true,
+        "difference_threshold": 12.0
+      },
+      {
+        "name": "Factory_Development_Digit9",
+        "path": "Factory_Development_Digit9.png",
+        "gray": true,
+        "difference_threshold": 12.0
+      },
+      {
+        "name": "Factory_ScrapShip_Equipment_Keep",
+        "path": "Factory_ScrapShip_Equipment_Keep.png",
+        "gray": false,
+        "difference_threshold": 15.0
+      },
+      {
+        "name": "Factory_ScrapShip_Equipment_Scrap",
+        "path": "Factory_ScrapShip_Equipment_Scrap.png",
+        "gray": false,
+        "difference_threshold": 35.0
+      },
+      {
+        "name": "Factory_ScrapShip_ScrapButton_Hidded",
+        "path": "Factory_ScrapShip_ScrapButton_Hidded.png",
+        "gray": false,
+        "difference_threshold": 5.0
+      },
+      {
+        "name": "Factory_ScrapShip_ScrapButton_Normal",
+        "path": "Factory_ScrapShip_ScrapButton_Normal.png",
+        "gray": false,
+        "difference_threshold": 100.0
+      },
+      {
+        "name": "Factory_ScrapShip_ShipSelector_Page_1",
+        "path": "Factory_ScrapShip_ShipSelector_Page_1.png",
+        "gray": false,
+        "difference_threshold": 3.0
+      },
+      {
+        "name": "Factory_ScrapShip_ShipSelector_Sorting_Damage",
+        "path": "Factory_ScrapShip_ShipSelector_Sorting_Damage.png",
+        "gray": false,
+        "difference_threshold": 25.0
+      },
+      {
+        "name": "Factory_ScrapShip_ShipSelector_Sorting_Level",
+        "path": "Factory_ScrapShip_ShipSelector_Sorting_Level.png",
+        "gray": false,
+        "difference_threshold": 25.0
+      },
+      {
+        "name": "Factory_ScrapShip_ShipSelector_Sorting_New",
+        "path": "Factory_ScrapShip_ShipSelector_Sorting_New.png",
+        "gray": false,
+        "difference_threshold": 25.0
+      },
+      {
+        "name": "Factory_ScrapShip_ShipSelector_Sorting_Type",
+        "path": "Factory_ScrapShip_ShipSelector_Sorting_Type.png",
+        "gray": false,
+        "difference_threshold": 25.0
+      },
+      {
+        "name": "GameStart_Button_Highlighted",
+        "path": "GameStart_Button_Highlighted.png",
+        "gray": false,
+        "difference_threshold": 140.0
+      },
+      {
+        "name": "GameStart_Button_Normal",
+        "path": "GameStart_Button_Normal.png",
+        "gray": false,
+        "difference_threshold": 140.0
+      },
+      {
+        "name": "Get",
+        "path": "Get.png",
+        "gray": false,
+        "difference_threshold": 35.0
+      },
+      {
+        "name": "GetReward",
+        "path": "GetReward.png",
+        "gray": false,
+        "difference_threshold": 30.0
+      },
+      {
+        "name": "Home_ExpeditionReturned_ContinueMark",
+        "path": "Home_ExpeditionReturned_ContinueMark.png",
+        "gray": false,
+        "difference_threshold": 25.0,
+        "refined_in": [
+          "v5"
+        ]
+      },
+      {
+        "name": "Home_ExpeditionReturned_Flag_1",
+        "path": "Home_ExpeditionReturned_Flag_1.png",
+        "gray": null,
+        "difference_threshold": 10.0
+      },
+      {
+        "name": "Home_ExpeditionReturned_Flag_2",
+        "path": "Home_ExpeditionReturned_Flag_2.png",
+        "gray": null,
+        "difference_threshold": 10.0
+      },
+      {
+        "name": "Home_ExpeditionReturned_Flag_3",
+        "path": "Home_ExpeditionReturned_Flag_3.png",
+        "gray": null,
+        "difference_threshold": 10.0
+      },
+      {
+        "name": "Home_ExpeditionReturned_Rank",
+        "path": "Home_ExpeditionReturned_Rank.png",
+        "gray": false,
+        "difference_threshold": 220.0,
+        "refined_in": [
+          "v4"
+        ]
+      },
+      {
+        "name": "Home_Sortie",
+        "path": "Home_Sortie.png",
+        "gray": false,
+        "difference_threshold": 200.0
+      },
+      {
+        "name": "NetworkError",
+        "path": "NetworkError.png",
+        "gray": true,
+        "difference_threshold": 500.0
+      },
+      {
+        "name": "Organize",
+        "path": "Organize.png",
+        "gray": false,
+        "difference_threshold": 45.0
+      },
+      {
+        "name": "Organize_Expand",
+        "path": "Organize_Expand.png",
+        "gray": false,
+        "difference_threshold": 30.0
+      },
+      {
+        "name": "Organize_Fleet2_Seleted",
+        "path": "Organize_Fleet2_Seleted.png",
+        "gray": false,
+        "difference_threshold": 14.0
+      },
+      {
+        "name": "Organize_Fleet3_Seleted",
+        "path": "Organize_Fleet3_Seleted.png",
+        "gray": false,
+        "difference_threshold": 14.0
+      },
+      {
+        "name": "Organize_Record",
+        "path": "Organize_Record.png",
+        "gray": false,
+        "difference_threshold": 30.0
+      },
+      {
+        "name": "Organize_SelectFleet",
+        "path": "Organize_SelectFleet.png",
+        "gray": false,
+        "difference_threshold": 75.0,
+        "refined_in": [
+          "v4"
+        ]
+      },
+      {
+        "name": "Organize_ShipSelector_Category_BBButton_Selected",
+        "path": "Organize_ShipSelector_Category_BBButton_Selected.png",
+        "gray": false,
+        "difference_threshold": 25.0
+      },
+      {
+        "name": "Organize_ShipSelector_Category_BBButton_Unselected",
+        "path": "Organize_ShipSelector_Category_BBButton_Unselected.png",
+        "gray": false,
+        "difference_threshold": 25.0
+      },
+      {
+        "name": "Organize_ShipSelector_Category_CAButton_Selected",
+        "path": "Organize_ShipSelector_Category_CAButton_Selected.png",
+        "gray": false,
+        "difference_threshold": 30.0
+      },
+      {
+        "name": "Organize_ShipSelector_Category_CAButton_Unselected",
+        "path": "Organize_ShipSelector_Category_CAButton_Unselected.png",
+        "gray": false,
+        "difference_threshold": 25.0
+      },
+      {
+        "name": "Organize_ShipSelector_Category_CLButton_Selected",
+        "path": "Organize_ShipSelector_Category_CLButton_Selected.png",
+        "gray": false,
+        "difference_threshold": 25.0
+      },
+      {
+        "name": "Organize_ShipSelector_Category_CLButton_Unselected",
+        "path": "Organize_ShipSelector_Category_CLButton_Unselected.png",
+        "gray": false,
+        "difference_threshold": 25.0
+      },
+      {
+        "name": "Organize_ShipSelector_Category_CVButton_Selected",
+        "path": "Organize_ShipSelector_Category_CVButton_Selected.png",
+        "gray": false,
+        "difference_threshold": 30.0
+      },
+      {
+        "name": "Organize_ShipSelector_Category_CVButton_Unselected",
+        "path": "Organize_ShipSelector_Category_CVButton_Unselected.png",
+        "gray": false,
+        "difference_threshold": 25.0
+      },
+      {
+        "name": "Organize_ShipSelector_Category_DDButton_Selected",
+        "path": "Organize_ShipSelector_Category_DDButton_Selected.png",
+        "gray": false,
+        "difference_threshold": 20.0
+      },
+      {
+        "name": "Organize_ShipSelector_Category_DDButton_Unselected",
+        "path": "Organize_ShipSelector_Category_DDButton_Unselected.png",
+        "gray": false,
+        "difference_threshold": 20.0
+      },
+      {
+        "name": "Organize_ShipSelector_Category_DEButton_Selected",
+        "path": "Organize_ShipSelector_Category_DEButton_Selected.png",
+        "gray": false,
+        "difference_threshold": 20.0
+      },
+      {
+        "name": "Organize_ShipSelector_Category_DEButton_Unselected",
+        "path": "Organize_ShipSelector_Category_DEButton_Unselected.png",
+        "gray": false,
+        "difference_threshold": 15.0
+      },
+      {
+        "name": "Organize_ShipSelector_Category_OtherButton_Selected",
+        "path": "Organize_ShipSelector_Category_OtherButton_Selected.png",
+        "gray": false,
+        "difference_threshold": 25.0
+      },
+      {
+        "name": "Organize_ShipSelector_Category_OtherButton_Unselected",
+        "path": "Organize_ShipSelector_Category_OtherButton_Unselected.png",
+        "gray": false,
+        "difference_threshold": 20.0
+      },
+      {
+        "name": "Organize_ShipSelector_Category_SSButton_Selected",
+        "path": "Organize_ShipSelector_Category_SSButton_Selected.png",
+        "gray": false,
+        "difference_threshold": 20.0
+      },
+      {
+        "name": "Organize_ShipSelector_Category_SSButton_Unselected",
+        "path": "Organize_ShipSelector_Category_SSButton_Unselected.png",
+        "gray": false,
+        "difference_threshold": 20.0
+      },
+      {
+        "name": "Organize_ShipSelector_EventRestriction_Active",
+        "path": "Organize_ShipSelector_EventRestriction_Active.png",
+        "gray": false,
+        "difference_threshold": 14.0
+      },
+      {
+        "name": "Organize_ShipSelector_EventRestriction_All",
+        "path": "Organize_ShipSelector_EventRestriction_All.png",
+        "gray": false,
+        "difference_threshold": 14.0
+      },
+      {
+        "name": "Organize_ShipSelector_EventRestriction_Standby",
+        "path": "Organize_ShipSelector_EventRestriction_Standby.png",
+        "gray": false,
+        "difference_threshold": 14.0
+      },
+      {
+        "name": "Organize_ShipSelector_Page_1",
+        "path": "Organize_ShipSelector_Page_1.png",
+        "gray": false,
+        "difference_threshold": 2.5
+      },
+      {
+        "name": "Organize_ShipSelector_Sorting_Damage",
+        "path": "Organize_ShipSelector_Sorting_Damage.png",
+        "gray": false,
+        "difference_threshold": 30.0
+      },
+      {
+        "name": "Organize_ShipSelector_Sorting_Level",
+        "path": "Organize_ShipSelector_Sorting_Level.png",
+        "gray": false,
+        "difference_threshold": 30.0
+      },
+      {
+        "name": "Organize_ShipSelector_Sorting_Morale",
+        "path": "Organize_ShipSelector_Sorting_Morale.png",
+        "gray": false,
+        "difference_threshold": 30.0
+      },
+      {
+        "name": "Organize_ShipSelector_Sorting_New",
+        "path": "Organize_ShipSelector_Sorting_New.png",
+        "gray": false,
+        "difference_threshold": 30.0
+      },
+      {
+        "name": "Organize_ShipSelector_Sorting_RepairTime",
+        "path": "Organize_ShipSelector_Sorting_RepairTime.png",
+        "gray": false,
+        "difference_threshold": 30.0
+      },
+      {
+        "name": "Organize_ShipSelector_Sorting_Type",
+        "path": "Organize_ShipSelector_Sorting_Type.png",
+        "gray": false,
+        "difference_threshold": 30.0
+      },
+      {
+        "name": "Quest_Page_1",
+        "path": "Quest_Page_1.png",
+        "gray": false,
+        "difference_threshold": 2.5
+      },
+      {
+        "name": "Refit",
+        "path": "Refit.png",
+        "gray": false,
+        "difference_threshold": 10.0
+      },
+      {
+        "name": "Refit_Confirm",
+        "path": "Refit_Confirm.png",
+        "gray": false,
+        "difference_threshold": 50.0
+      },
+      {
+        "name": "Refit_EquipmentSelector_Page_1",
+        "path": "Refit_EquipmentSelector_Page_1.png",
+        "gray": false,
+        "difference_threshold": 2.0
+      },
+      {
+        "name": "Refit_EquipmentSelector_Status_InUse",
+        "path": "Refit_EquipmentSelector_Status_InUse.png",
+        "gray": false,
+        "difference_threshold": 15.0
+      },
+      {
+        "name": "Refit_EquipmentSelector_Status_NotInUse",
+        "path": "Refit_EquipmentSelector_Status_NotInUse.png",
+        "gray": false,
+        "difference_threshold": 6.0
+      },
+      {
+        "name": "Refit_Fleet2_Selected",
+        "path": "Refit_Fleet2_Selected.png",
+        "gray": false,
+        "difference_threshold": 14.0
+      },
+      {
+        "name": "Refit_Fleet3_Selected",
+        "path": "Refit_Fleet3_Selected.png",
+        "gray": false,
+        "difference_threshold": 14.0
+      },
+      {
+        "name": "Refit_Fleet4_Selected",
+        "path": "Refit_Fleet4_Selected.png",
+        "gray": false,
+        "difference_threshold": 14.0
+      },
+      {
+        "name": "Refit_SelectShip",
+        "path": "Refit_SelectShip.png",
+        "gray": false,
+        "difference_threshold": 60.0
+      },
+      {
+        "name": "Refit_ShipSelector_Page_1",
+        "path": "Refit_ShipSelector_Page_1.png",
+        "gray": false,
+        "difference_threshold": 5.0
+      },
+      {
+        "name": "Sortie_Advance",
+        "path": "Sortie_Advance.png",
+        "gray": false,
+        "difference_threshold": 40.0
+      },
+      {
+        "name": "Sortie_Compass",
+        "path": "Sortie_Compass.png",
+        "gray": true,
+        "difference_threshold": 1500.0,
+        "refined_in": [
+          "v4"
+        ]
+      },
+      {
+        "name": "Sortie_Compass_Dialog",
+        "path": "Sortie_Compass_Dialog.png",
+        "gray": true,
+        "difference_threshold": 15.0,
+        "refined_in": [
+          "v4"
+        ]
+      },
+      {
+        "name": "Sortie_Detail",
+        "path": "Sortie_Detail.png",
+        "gray": false,
+        "difference_threshold": 140.0
+      },
+      {
+        "name": "Sortie_EndPoint_1",
+        "path": "Sortie_EndPoint_1.png",
+        "gray": false,
+        "difference_threshold": 15.0,
+        "refined_in": [
+          "v7"
+        ]
+      },
+      {
+        "name": "Sortie_EscortRetreat",
+        "path": "Sortie_EscortRetreat.png",
+        "gray": true,
+        "difference_threshold": 120.0
+      },
+      {
+        "name": "Sortie_EventMapClear",
+        "path": "Sortie_EventMapClear.png",
+        "gray": false,
+        "difference_threshold": 12.0,
+        "refined_in": [
+          "v6"
+        ]
+      },
+      {
+        "name": "Sortie_EventPhaseClear",
+        "path": "Sortie_EventPhaseClear.png",
+        "gray": false,
+        "difference_threshold": 21.6,
+        "refined_in": [
+          "v6"
+        ]
+      },
+      {
+        "name": "Sortie_FlagShipHeavilyDamaged_DamageControl",
+        "path": "Sortie_FlagShipHeavilyDamaged_DamageControl.png",
+        "gray": true,
+        "difference_threshold": 45.0
+      },
+      {
+        "name": "Sortie_FlagShipHeavilyDamaged_DamageControl_RepairGoddess_Disabled",
+        "path": "Sortie_FlagShipHeavilyDamaged_DamageControl_RepairGoddess_Disabled.png",
+        "gray": true,
+        "difference_threshold": 80.0
+      },
+      {
+        "name": "Sortie_FlagShipHeavilyDamaged_DamageControl_RepairTeam_Disabled",
+        "path": "Sortie_FlagShipHeavilyDamaged_DamageControl_RepairTeam_Disabled.png",
+        "gray": true,
+        "difference_threshold": 80.0
+      },
+      {
+        "name": "Sortie_FlagShipHeavilyDamaged_Return",
+        "path": "Sortie_FlagShipHeavilyDamaged_Return.png",
+        "gray": true,
+        "difference_threshold": 12.0
+      },
+      {
+        "name": "Sortie_Fleet1_Selected",
+        "path": "Sortie_Fleet1_Selected.png",
+        "gray": false,
+        "difference_threshold": 6.0
+      },
+      {
+        "name": "Sortie_Fleet2_Selected",
+        "path": "Sortie_Fleet2_Selected.png",
+        "gray": false,
+        "difference_threshold": 7.5,
+        "refined_in": [
+          "v4"
+        ]
+      },
+      {
+        "name": "Sortie_Fleet3_Selected",
+        "path": "Sortie_Fleet3_Selected.png",
+        "gray": false,
+        "difference_threshold": 8.0,
+        "refined_in": [
+          "v4"
+        ]
+      },
+      {
+        "name": "Sortie_Fleet4_Selected",
+        "path": "Sortie_Fleet4_Selected.png",
+        "gray": false,
+        "difference_threshold": 26.0,
+        "refined_in": [
+          "v4"
+        ]
+      },
+      {
+        "name": "Sortie_Formation",
+        "path": "Sortie_Formation.png",
+        "gray": true,
+        "difference_threshold": 120.0
+      },
+      {
+        "name": "Sortie_LandBasedAirCorps_Action_AirDefense_Highlighted",
+        "path": "Sortie_LandBasedAirCorps_Action_AirDefense_Highlighted.png",
+        "gray": false,
+        "difference_threshold": 9.0
+      },
+      {
+        "name": "Sortie_LandBasedAirCorps_Action_AirDefense_Normal",
+        "path": "Sortie_LandBasedAirCorps_Action_AirDefense_Normal.png",
+        "gray": false,
+        "difference_threshold": 9.0
+      },
+      {
+        "name": "Sortie_LandBasedAirCorps_Action_Mission_Highlighted",
+        "path": "Sortie_LandBasedAirCorps_Action_Mission_Highlighted.png",
+        "gray": false,
+        "difference_threshold": 9.0
+      },
+      {
+        "name": "Sortie_LandBasedAirCorps_Action_Mission_Normal",
+        "path": "Sortie_LandBasedAirCorps_Action_Mission_Normal.png",
+        "gray": false,
+        "difference_threshold": 9.0
+      },
+      {
+        "name": "Sortie_LandBasedAirCorps_Action_Rest_Highlighted",
+        "path": "Sortie_LandBasedAirCorps_Action_Rest_Highlighted.png",
+        "gray": false,
+        "difference_threshold": 7.0
+      },
+      {
+        "name": "Sortie_LandBasedAirCorps_Action_Rest_Normal",
+        "path": "Sortie_LandBasedAirCorps_Action_Rest_Normal.png",
+        "gray": false,
+        "difference_threshold": 6.0
+      },
+      {
+        "name": "Sortie_LandBasedAirCorps_Action_Standby_Highlighted",
+        "path": "Sortie_LandBasedAirCorps_Action_Standby_Highlighted.png",
+        "gray": false,
+        "difference_threshold": 8.0
+      },
+      {
+        "name": "Sortie_LandBasedAirCorps_Action_Standby_Normal",
+        "path": "Sortie_LandBasedAirCorps_Action_Standby_Normal.png",
+        "gray": false,
+        "difference_threshold": 8.0
+      },
+      {
+        "name": "Sortie_LandBasedAirCorps_Action_TakeCover_Highlighted",
+        "path": "Sortie_LandBasedAirCorps_Action_TakeCover_Highlighted.png",
+        "gray": false,
+        "difference_threshold": 9.0
+      },
+      {
+        "name": "Sortie_LandBasedAirCorps_Action_TakeCover_Normal",
+        "path": "Sortie_LandBasedAirCorps_Action_TakeCover_Normal.png",
+        "gray": false,
+        "difference_threshold": 9.0
+      },
+      {
+        "name": "Sortie_LandBasedAirCorps_Confirm",
+        "path": "Sortie_LandBasedAirCorps_Confirm.png",
+        "gray": null,
+        "difference_threshold": 50.0
+      },
+      {
+        "name": "Sortie_LandBasedAirCorps_Equipment",
+        "path": "Sortie_LandBasedAirCorps_Equipment.png",
+        "gray": false,
+        "difference_threshold": 25.0
+      },
+      {
+        "name": "Sortie_LeftBottomCompass",
+        "path": "Sortie_LeftBottomCompass.png",
+        "gray": true,
+        "difference_threshold": 50.0
+      },
+      {
+        "name": "Sortie_Map16_Clear",
+        "path": "Sortie_Map16_Clear.png",
+        "gray": false,
+        "difference_threshold": 12.0,
+        "refined_in": [
+          "v6"
+        ]
+      },
+      {
+        "name": "Sortie_Midnight",
+        "path": "Sortie_Midnight.png",
+        "gray": true,
+        "difference_threshold": 35.0,
+        "refined_in": [
+          "v6"
+        ]
+      },
+      {
+        "name": "Sortie_Report_Caption",
+        "path": "Sortie_Report_Caption.png",
+        "gray": true,
+        "difference_threshold": 25.0,
+        "refined_in": [
+          "v4"
+        ]
+      },
+      {
+        "name": "Sortie_Report_Content_Six",
+        "path": "Sortie_Report_Content_Six.png",
+        "gray": false,
+        "difference_threshold": 40.4,
+        "refined_in": [
+          "v4",
+          "v7"
+        ]
+      },
+      {
+        "name": "Sortie_Report_ContinueMark",
+        "path": "Sortie_Report_ContinueMark.png",
+        "gray": false,
+        "difference_threshold": 89.9,
+        "refined_in": [
+          "v7"
+        ]
+      },
+      {
+        "name": "Sortie_Sea1_Area1_Highlighted",
+        "path": "Sortie_Sea1_Area1_Highlighted.png",
+        "gray": true,
+        "difference_threshold": 60.0,
+        "refined_in": [
+          "v4"
+        ]
+      },
+      {
+        "name": "Sortie_Sea1_Area1_Normal",
+        "path": "Sortie_Sea1_Area1_Normal.png",
+        "gray": false,
+        "difference_threshold": 300.0
+      },
+      {
+        "name": "Sortie_Sea1_Area5_Highlighted",
+        "path": "Sortie_Sea1_Area5_Highlighted.png",
+        "gray": true,
+        "difference_threshold": 35.0,
+        "refined_in": [
+          "v4"
+        ]
+      },
+      {
+        "name": "Sortie_Sea2_Area1_Highlighted",
+        "path": "Sortie_Sea2_Area1_Highlighted.png",
+        "gray": true,
+        "difference_threshold": 60.0,
+        "refined_in": [
+          "v4"
+        ]
+      },
+      {
+        "name": "Sortie_Sea2_Area1_Normal",
+        "path": "Sortie_Sea2_Area1_Normal.png",
+        "gray": false,
+        "difference_threshold": 300.0
+      },
+      {
+        "name": "Sortie_Sea3_Area1_Highlighted",
+        "path": "Sortie_Sea3_Area1_Highlighted.png",
+        "gray": true,
+        "difference_threshold": 60.0,
+        "refined_in": [
+          "v4"
+        ]
+      },
+      {
+        "name": "Sortie_Sea3_Area1_Normal",
+        "path": "Sortie_Sea3_Area1_Normal.png",
+        "gray": false,
+        "difference_threshold": 300.0
+      },
+      {
+        "name": "Sortie_Sea4_Area1_Highlighted",
+        "path": "Sortie_Sea4_Area1_Highlighted.png",
+        "gray": true,
+        "difference_threshold": 60.0,
+        "refined_in": [
+          "v4"
+        ]
+      },
+      {
+        "name": "Sortie_Sea4_Area1_Normal",
+        "path": "Sortie_Sea4_Area1_Normal.png",
+        "gray": false,
+        "difference_threshold": 300.0
+      },
+      {
+        "name": "Sortie_Sea5_Area1_Highlighted",
+        "path": "Sortie_Sea5_Area1_Highlighted.png",
+        "gray": true,
+        "difference_threshold": 60.0,
+        "refined_in": [
+          "v4"
+        ]
+      },
+      {
+        "name": "Sortie_Sea5_Area1_Normal",
+        "path": "Sortie_Sea5_Area1_Normal.png",
+        "gray": false,
+        "difference_threshold": 300.0
+      },
+      {
+        "name": "Sortie_Sea5_Area5_Highlighted",
+        "path": "Sortie_Sea5_Area5_Highlighted.png",
+        "gray": true,
+        "difference_threshold": 35.0,
+        "refined_in": [
+          "v4"
+        ]
+      },
+      {
+        "name": "Sortie_Sea6_Area1_Highlighted",
+        "path": "Sortie_Sea6_Area1_Highlighted.png",
+        "gray": true,
+        "difference_threshold": 60.0,
+        "refined_in": [
+          "v4"
+        ]
+      },
+      {
+        "name": "Sortie_Sea6_Area1_Normal",
+        "path": "Sortie_Sea6_Area1_Normal.png",
+        "gray": false,
+        "difference_threshold": 300.0
+      },
+      {
+        "name": "Sortie_Sea6_Area5_Highlighted",
+        "path": "Sortie_Sea6_Area5_Highlighted.png",
+        "gray": true,
+        "difference_threshold": 35.0,
+        "refined_in": [
+          "v4"
+        ]
+      },
+      {
+        "name": "Sortie_Sea7_Area1_Highlighted",
+        "path": "Sortie_Sea7_Area1_Highlighted.png",
+        "gray": true,
+        "difference_threshold": 40.0,
+        "refined_in": [
+          "v4"
+        ]
+      },
+      {
+        "name": "Sortie_Sea7_Area1_Normal",
+        "path": "Sortie_Sea7_Area1_Normal.png",
+        "gray": false,
+        "difference_threshold": 200.0
+      },
+      {
+        "name": "Sortie_Sea7_Area5_Highlighted",
+        "path": "Sortie_Sea7_Area5_Highlighted.png",
+        "gray": true,
+        "difference_threshold": 35.0,
+        "refined_in": [
+          "v4"
+        ]
+      },
+      {
+        "name": "Sortie_SelectFleet_StartButton_Normal_Disabled",
+        "path": "Sortie_SelectFleet_StartButton_Normal_Disabled.png",
+        "gray": false,
+        "difference_threshold": 120.0
+      },
+      {
+        "name": "Sortie_SelectMap",
+        "path": "Sortie_SelectMap.png",
+        "gray": false,
+        "difference_threshold": 25.0
+      },
+      {
+        "name": "Sortie_UnlockMap",
+        "path": "Sortie_UnlockMap.png",
+        "gray": false,
+        "difference_threshold": 22.0,
+        "refined_in": [
+          "v6"
+        ]
+      },
+      {
+        "name": "Supply",
+        "path": "Supply.png",
+        "gray": false,
+        "difference_threshold": 25.0
+      },
+      {
+        "name": "Supply_Fleet2_Seleted",
+        "path": "Supply_Fleet2_Seleted.png",
+        "gray": false,
+        "difference_threshold": 14.0
+      },
+      {
+        "name": "Supply_Fleet3_Seleted",
+        "path": "Supply_Fleet3_Seleted.png",
+        "gray": false,
+        "difference_threshold": 14.0
+      },
+      {
+        "name": "Supply_Fleet4_Seleted",
+        "path": "Supply_Fleet4_Seleted.png",
+        "gray": false,
+        "difference_threshold": 12.0
+      },
+      {
+        "name": "Supply_ResupplyFuelAndBulletButtonDisabled",
+        "path": "Supply_ResupplyFuelAndBulletButtonDisabled.png",
+        "gray": false,
+        "difference_threshold": 30.0
+      }
+    ]
+  },
+  "v4_to_v8_refinements": {
+    "v4": {
+      "rules_modified": [
+        "Exercise_SelectFleet",
+        "Exercise_SelectOpponent",
+        "Factory_Construction_Warning",
+        "Home_ExpeditionReturned_Rank",
+        "Organize_SelectFleet",
+        "Sortie_Compass",
+        "Sortie_Compass_Dialog",
+        "Sortie_EndPoint_2",
+        "Sortie_Fleet2_Selected",
+        "Sortie_Fleet3_Selected",
+        "Sortie_Fleet4_Selected",
+        "Sortie_Report_Caption",
+        "Sortie_Report_Content_Six",
+        "Sortie_Sea1_Area1_Highlighted",
+        "Sortie_Sea1_Area5_Highlighted",
+        "Sortie_Sea2_Area1_Highlighted",
+        "Sortie_Sea3_Area1_Highlighted",
+        "Sortie_Sea4_Area1_Highlighted",
+        "Sortie_Sea5_Area1_Highlighted",
+        "Sortie_Sea5_Area5_Highlighted",
+        "Sortie_Sea6_Area1_Highlighted",
+        "Sortie_Sea6_Area5_Highlighted",
+        "Sortie_Sea7_Area1_Highlighted",
+        "Sortie_Sea7_Area5_Highlighted"
+      ],
+      "images_modified": []
+    },
+    "v5": {
+      "rules_modified": [
+        "Home_ExpeditionReturned_ContinueMark"
+      ],
+      "images_modified": [
+        "Home_ExpeditionReturned_ContinueMark.png"
+      ]
+    },
+    "v6": {
+      "rules_modified": [
+        "Sortie_EventMapClear",
+        "Sortie_EventPhaseClear",
+        "Sortie_Map16_Clear",
+        "Sortie_Midnight",
+        "Sortie_UnlockMap"
+      ],
+      "images_modified": [
+        "Sortie_EventMapClear.png",
+        "Sortie_EventPhaseClear.png",
+        "Sortie_Map16_Clear.png",
+        "Sortie_Midnight.png",
+        "Sortie_UnlockMap.png"
+      ]
+    },
+    "v7": {
+      "rules_modified": [
+        "Sortie_EndPoint_1",
+        "Sortie_Report_Content_Six",
+        "Sortie_Report_ContinueMark"
+      ],
+      "images_modified": [
+        "Sortie_Report_Content_Six.png",
+        "Sortie_Report_ContinueMark.png"
+      ]
+    },
+    "v8": {
+      "rules_modified": [],
+      "images_modified": [
+        "Refit_EquipmentSelector.png"
+      ]
+    }
+  },
+  "images": {
+    "directory": "data/images",
+    "total_count": 144,
+    "modified_count": 144,
+    "added_count": 0,
+    "total_bytes": 1686841,
+    "files": [
+      {
+        "file": "Docking.png",
+        "status": "modified",
+        "bytes": 8462,
+        "sha256": "69bbc5b69dd7947ebb2c9e6954462cd72caa99d8a3b09d19342d380a401a5976"
+      },
+      {
+        "file": "Docking_Repair.png",
+        "status": "modified",
+        "bytes": 21965,
+        "sha256": "015d40dfac5a425e3e9eac42812b01734855e5e049eda126a6bc1369b77ed516"
+      },
+      {
+        "file": "Docking_ShipSelector_Page_1.png",
+        "status": "modified",
+        "bytes": 5505,
+        "sha256": "e8bf12ae7bd4a7f3c7fb176ef036d18c00fc430017ec4a4d6d501570a037a71b"
+      },
+      {
+        "file": "Docking_ShipSelector_Sorting_Damage.png",
+        "status": "modified",
+        "bytes": 7545,
+        "sha256": "e3581dde2b14e93515a5118278d1dce4714e7c3b3a04438e0353647cd76d3cb0"
+      },
+      {
+        "file": "Docking_ShipSelector_Sorting_Level.png",
+        "status": "modified",
+        "bytes": 7502,
+        "sha256": "6efb716c33fea80b1974ef7072395eb1b581c94e75e798860c4405681e296ec0"
+      },
+      {
+        "file": "Docking_ShipSelector_Sorting_Morale.png",
+        "status": "modified",
+        "bytes": 7561,
+        "sha256": "5dd06b39e9fc2b73c0304f59231a461939cd95812a1bb15f198398bae4206aed"
+      },
+      {
+        "file": "Docking_ShipSelector_Sorting_New.png",
+        "status": "modified",
+        "bytes": 7652,
+        "sha256": "d27a8daee9e5a70f2e32f0021002998e90912af46483d179e2b35a3f5149bc4f"
+      },
+      {
+        "file": "Docking_ShipSelector_Sorting_RepairTime.png",
+        "status": "modified",
+        "bytes": 7472,
+        "sha256": "bd5ec48dda788c833f332eca4062a97e6cb96f0e72d484aeab735d0968fa6849"
+      },
+      {
+        "file": "Docking_ShipSelector_Sorting_Type.png",
+        "status": "modified",
+        "bytes": 7209,
+        "sha256": "bb74b7dd9ee7709a545c676ce60482cf145a018d17558a70dd78383feae747d4"
+      },
+      {
+        "file": "Exercise_OpponentDetail.png",
+        "status": "modified",
+        "bytes": 19323,
+        "sha256": "085ce808374d75ed595048259025b0bbe5388d39e70b3fc24fd4b923a43f206e"
+      },
+      {
+        "file": "Exercise_SelectFleet.png",
+        "status": "modified",
+        "bytes": 26342,
+        "sha256": "f744a67e27cd6267ea9e171cfcd62e67d86b8d24c7c0450866141384f81bf9da"
+      },
+      {
+        "file": "Expedition_DecideButton_Highlighted.png",
+        "status": "modified",
+        "bytes": 15330,
+        "sha256": "6b1531aea0488bb37c57aa022e7a67c92bd2d9acf4d15ae6ff222fb0bfbac2f2"
+      },
+      {
+        "file": "Expedition_DecideButton_Normal.png",
+        "status": "modified",
+        "bytes": 14755,
+        "sha256": "2b07287ebf4ef49d31a8c2969e8bd6ee91eb0f7a07e7bfa6b4018f397e526789"
+      },
+      {
+        "file": "Expedition_Fleet2_Selected.png",
+        "status": "modified",
+        "bytes": 6776,
+        "sha256": "626235df68e67c97914d8bf92fdb9b2bbe2be2f51d567a5bd8e77f42c19a443d"
+      },
+      {
+        "file": "Expedition_Fleet3_Selected.png",
+        "status": "modified",
+        "bytes": 6831,
+        "sha256": "29a7502ea8544770801ddccef77047c60145253ec1f53700ec636e2a5a745e67"
+      },
+      {
+        "file": "Expedition_Fleet4_Selected.png",
+        "status": "modified",
+        "bytes": 6827,
+        "sha256": "17d364aaf644c59ab960954f9507a1b2aae105931cfc0091ea2680264d88f7d1"
+      },
+      {
+        "file": "Expedition_Sea1_LastExpedition.png",
+        "status": "modified",
+        "bytes": 3552,
+        "sha256": "c72dcd5085a30bcafa6227546fb23923109c77ad6308b4c2bafca0e05a23ec45"
+      },
+      {
+        "file": "Expedition_Sea1_Selected.png",
+        "status": "modified",
+        "bytes": 7240,
+        "sha256": "2cbbe530803af75e0c9e687600b518afdcae3f2cf498c2425bafdeb6b63df5d8"
+      },
+      {
+        "file": "Expedition_Sea2_LastExpedition.png",
+        "status": "modified",
+        "bytes": 3552,
+        "sha256": "c72dcd5085a30bcafa6227546fb23923109c77ad6308b4c2bafca0e05a23ec45"
+      },
+      {
+        "file": "Expedition_Sea4_LastExpedition.png",
+        "status": "modified",
+        "bytes": 7233,
+        "sha256": "cb400f3c305eb1fc60852f9ee8648f228c09eaec0d1c76029374e1806eafd0ec"
+      },
+      {
+        "file": "Expedition_Sea4_Selected.png",
+        "status": "modified",
+        "bytes": 7223,
+        "sha256": "221bcae32a3f9ced74202b1271422c596f0a02d2b8666959137e9eb3b1fe16a7"
+      },
+      {
+        "file": "Expedition_Sea5_LastExpedition.png",
+        "status": "modified",
+        "bytes": 7062,
+        "sha256": "57b2b43fe7343a15d74cd141f1baa0dd554796c9c8f4be5ebb1137ceb6118045"
+      },
+      {
+        "file": "Expedition_SelectFleet.png",
+        "status": "modified",
+        "bytes": 9797,
+        "sha256": "c44244d9c2d29bcb46a152748a7dd39a13c2196c2a14125d5a2dc4a32cb05443"
+      },
+      {
+        "file": "Expedition_StartButton_Disabled.png",
+        "status": "modified",
+        "bytes": 8690,
+        "sha256": "84d23bfedeacff99903354e19ab943fbaa271d6023f3c9118365548bf11c53bc"
+      },
+      {
+        "file": "Expedition_StopButton_Highlighted.png",
+        "status": "modified",
+        "bytes": 8681,
+        "sha256": "12b07c58e3d95539157209332917451744a607a5f5687e61883a4a1b6cd4fd4e"
+      },
+      {
+        "file": "Expedition_StopButton_Normal.png",
+        "status": "modified",
+        "bytes": 9700,
+        "sha256": "e65733925efc29721f64c1644895c684a9d064bbcc2bcb523d58db6a55afb8a8"
+      },
+      {
+        "file": "Factory.png",
+        "status": "modified",
+        "bytes": 18882,
+        "sha256": "bca8b2cf040d5d53925da3d05362f6995bfacd9bd8be7f76f9445d3ef6ac369d"
+      },
+      {
+        "file": "Factory_Construction.png",
+        "status": "modified",
+        "bytes": 11593,
+        "sha256": "0480ab93f6b87e9bb86f955a6de174002d9b3328ebf0e03e8e77b492a376cd45"
+      },
+      {
+        "file": "Factory_Construction_Dock1_Finished.png",
+        "status": "modified",
+        "bytes": 13490,
+        "sha256": "89049f84a1a99637d9dcae0658bd2f9e7ef40b3f03a4cdb2fcbfc70c324486ac"
+      },
+      {
+        "file": "Factory_Construction_Dock1_UnderConstruction.png",
+        "status": "modified",
+        "bytes": 9485,
+        "sha256": "b631e928d9dd6b58254ff6f1c570d17aee86cd102aa5c508ac5d26727fc490cb"
+      },
+      {
+        "file": "Factory_Construction_Dock2_Idle.png",
+        "status": "modified",
+        "bytes": 8472,
+        "sha256": "7953074ab6e1328599868ce4d150b5b697ee74f460840d78f3b10dedb17f0e4e"
+      },
+      {
+        "file": "Factory_Construction_Dock2_UnderConstruction.png",
+        "status": "modified",
+        "bytes": 9010,
+        "sha256": "f679631dc6f902662f507d54d7d1eafac6d1b545ebec7ff807086a227697ac35"
+      },
+      {
+        "file": "Factory_Construction_Dock3_Idle.png",
+        "status": "modified",
+        "bytes": 7843,
+        "sha256": "f325ffd54622f001fa42e0c033e190d19742f7b4000508c8dd712728ad935efa"
+      },
+      {
+        "file": "Factory_Construction_Dock3_UnderConstruction.png",
+        "status": "modified",
+        "bytes": 8162,
+        "sha256": "cb204b6a34895ef46bb4fda4fd088c2292a3b4f571e4babfe0d97fb0febbc849"
+      },
+      {
+        "file": "Factory_Construction_Dock4_Idle.png",
+        "status": "modified",
+        "bytes": 7782,
+        "sha256": "9633d91c96422a88f1f43374fedde6f743fa99b6465937e7a255c29a242c4eb7"
+      },
+      {
+        "file": "Factory_Construction_Dock4_UnderConstruction.png",
+        "status": "modified",
+        "bytes": 8153,
+        "sha256": "91ab99eb8c7e47991d79e0666496eaebd854d3fb41c1858d7706607dfacd802b"
+      },
+      {
+        "file": "Factory_Construction_Instant.png",
+        "status": "modified",
+        "bytes": 25098,
+        "sha256": "6ed9d9a17fac27bfd70fb99290467d1d28aa94f5fc018bb23dd8cac419e52e58"
+      },
+      {
+        "file": "Factory_Construction_LargeShip_Digit0.png",
+        "status": "modified",
+        "bytes": 3095,
+        "sha256": "bb7f676de0ad130720d4d235c426dd3dcf0f69b40188d2688b09f8c2169b30ba"
+      },
+      {
+        "file": "Factory_Construction_LargeShip_Digit1.png",
+        "status": "modified",
+        "bytes": 3024,
+        "sha256": "7b16be15d3b78e771842fb6cc62461bd12f797a2ebc0d31e6664d24a0ab8e2f1"
+      },
+      {
+        "file": "Factory_Construction_LargeShip_Digit2.png",
+        "status": "modified",
+        "bytes": 3312,
+        "sha256": "72fe9cd448a8d68656439da3ac1d4c91685014ba5cf22e7cf43de41280ef3254"
+      },
+      {
+        "file": "Factory_Construction_LargeShip_Digit3.png",
+        "status": "modified",
+        "bytes": 3406,
+        "sha256": "23a14cb159a01c69102d316ec1b463434f02c6e38af682fcad183a89eead076d"
+      },
+      {
+        "file": "Factory_Construction_LargeShip_Digit4.png",
+        "status": "modified",
+        "bytes": 3033,
+        "sha256": "de3cb4c76641a01a9acfdd81a33c4cd09f473be2aec02a74f985d6f84d2849d2"
+      },
+      {
+        "file": "Factory_Construction_LargeShip_Digit5.png",
+        "status": "modified",
+        "bytes": 3353,
+        "sha256": "0f7c71bde5d0ddf9debe4ad5d1934745be3f4cde138d734f2f001adbfde70ca8"
+      },
+      {
+        "file": "Factory_Construction_LargeShip_Digit6.png",
+        "status": "modified",
+        "bytes": 3364,
+        "sha256": "d9bf174d4b4ee773ab963e0193c3cc26d0bfa0e6b5a01bc931edc7eb68bb562f"
+      },
+      {
+        "file": "Factory_Construction_LargeShip_Digit7.png",
+        "status": "modified",
+        "bytes": 3189,
+        "sha256": "3997871133eb9eac993eff6a4667c95bfbcaf375f45b0f4dc2560a3e607344f2"
+      },
+      {
+        "file": "Factory_Construction_LargeShip_Digit8.png",
+        "status": "modified",
+        "bytes": 3428,
+        "sha256": "6ac1da16bb878ca5fdd31b3969e262897dbb9398894694f2ec7b9d4d41bd6b3e"
+      },
+      {
+        "file": "Factory_Construction_LargeShip_Digit9.png",
+        "status": "modified",
+        "bytes": 3347,
+        "sha256": "8b3caa2bd611c60e4f4b6b624d719dfc6964a82d77f524c8e5b1e2d08fc9e5ba"
+      },
+      {
+        "file": "Factory_Construction_Regular.png",
+        "status": "modified",
+        "bytes": 11185,
+        "sha256": "4c9f882ceac44e5202928c28a8b09d9db21f7658d07e3b7bee5e37fe734a8577"
+      },
+      {
+        "file": "Factory_Construction_Regular_Digit0.png",
+        "status": "modified",
+        "bytes": 2481,
+        "sha256": "bcbe69b8830a237f41e21ecc15eb3eea6cd97650d590ece64393410b54cfac17"
+      },
+      {
+        "file": "Factory_Construction_Regular_Digit1.png",
+        "status": "modified",
+        "bytes": 1965,
+        "sha256": "5e7b435b2f526494e799eb67663bc790aa02e1c7a593b26124079e203b7c5af2"
+      },
+      {
+        "file": "Factory_Construction_Regular_Digit2.png",
+        "status": "modified",
+        "bytes": 2512,
+        "sha256": "a0c8f6e8528608d3db4d6b8ac134a698d78977a47677dc886f883d4c391dc1f6"
+      },
+      {
+        "file": "Factory_Construction_Regular_Digit3.png",
+        "status": "modified",
+        "bytes": 2524,
+        "sha256": "a8053eb91f0409884b89db07d69694c79ecd0c96c87ef31ee573dfe776f160a1"
+      },
+      {
+        "file": "Factory_Construction_Regular_Digit4.png",
+        "status": "modified",
+        "bytes": 2302,
+        "sha256": "224f36249268c19b20a1e8fef223eb2458c404d2d2a084843c5a90e176aa6cad"
+      },
+      {
+        "file": "Factory_Construction_Regular_Digit5.png",
+        "status": "modified",
+        "bytes": 2554,
+        "sha256": "1c514ba575ce518cca0e8743b20e4e764472c2d5e5107a7b1a045f119f7360c0"
+      },
+      {
+        "file": "Factory_Construction_Regular_Digit6.png",
+        "status": "modified",
+        "bytes": 2674,
+        "sha256": "fb7dac8b626627d25cce8a23962a8c1ba0c2c8dbe4fcf84e06855b6b9e32f81f"
+      },
+      {
+        "file": "Factory_Construction_Regular_Digit7.png",
+        "status": "modified",
+        "bytes": 2423,
+        "sha256": "2e17df1386aa1ccc4784bac0e63bffb560423e5380ddd795e8a34a74a8e299aa"
+      },
+      {
+        "file": "Factory_Construction_Regular_Digit8.png",
+        "status": "modified",
+        "bytes": 2800,
+        "sha256": "e59ba32dcee20f19a493f1d7887af936060160cf0cdf185e7ccf34e33aa4d6b1"
+      },
+      {
+        "file": "Factory_Construction_Regular_Digit9.png",
+        "status": "modified",
+        "bytes": 2705,
+        "sha256": "7adaa569fd8375f0eaccbd09bb931dfabfd5614b43cb250704e0af727e254479"
+      },
+      {
+        "file": "Factory_Construction_Regular_InstantOff.png",
+        "status": "modified",
+        "bytes": 5947,
+        "sha256": "dae603847b6b755407ee711cb27705bd884a4b1ab6794e35844720d6045bd731"
+      },
+      {
+        "file": "Factory_Development.png",
+        "status": "modified",
+        "bytes": 12209,
+        "sha256": "07470213f8cb967f56585476d586a7c7d6f2bb20a3c1d8bf936c98941da5db28"
+      },
+      {
+        "file": "Factory_Development_Digit0.png",
+        "status": "modified",
+        "bytes": 2610,
+        "sha256": "76673e13bcad5e43d04d539b19eb6797b40cdf8eaf4462856ded86aa2ec6f066"
+      },
+      {
+        "file": "Factory_Development_Digit1.png",
+        "status": "modified",
+        "bytes": 2006,
+        "sha256": "c8982bfb1d58779d62ce920923f4e3c0fb040f06c94d3ad03d5a96d25a1b4a7a"
+      },
+      {
+        "file": "Factory_Development_Digit2.png",
+        "status": "modified",
+        "bytes": 2525,
+        "sha256": "7c35014cedf4fedc87d379458341458e3a981a72995ddcccfc656229616f6edc"
+      },
+      {
+        "file": "Factory_Development_Digit3.png",
+        "status": "modified",
+        "bytes": 2510,
+        "sha256": "30dc290327273f6a9913b93f01b2fb41d967c1ecc84dd36846a9d4776e8ab941"
+      },
+      {
+        "file": "Factory_Development_Digit4.png",
+        "status": "modified",
+        "bytes": 2300,
+        "sha256": "b52f4de4675167dff3003871365366c4da50ddd7406b74c3d3eee987cb2b8199"
+      },
+      {
+        "file": "Factory_Development_Digit5.png",
+        "status": "modified",
+        "bytes": 2529,
+        "sha256": "dbe7b0143678368cca330e624f1bad23904ea2c76d8f6b23b407e4cda25e57fc"
+      },
+      {
+        "file": "Factory_Development_Digit6.png",
+        "status": "modified",
+        "bytes": 2634,
+        "sha256": "68d0de8cd88fe835dea1bd6ca8c4faa6c43a2780b27729164380c54c5b3e6d79"
+      },
+      {
+        "file": "Factory_Development_Digit7.png",
+        "status": "modified",
+        "bytes": 2435,
+        "sha256": "4fd2828b62cab6cc61cbdcb305d487db042e294749eb112099e38d88b146f013"
+      },
+      {
+        "file": "Factory_Development_Digit8.png",
+        "status": "modified",
+        "bytes": 2753,
+        "sha256": "19997c5d5a6a98af96c8933c811802b369c03b885706b0ff9513d709447a814d"
+      },
+      {
+        "file": "Factory_Development_Digit9.png",
+        "status": "modified",
+        "bytes": 2632,
+        "sha256": "a92a22b0a6e587161fd06ec6152f8ebb8fbdf2bb213d0cb20f4f2a341ebe1498"
+      },
+      {
+        "file": "Factory_ScrapShip_Equipment_Keep.png",
+        "status": "modified",
+        "bytes": 6043,
+        "sha256": "cf65f13d2be88340a4d2668881ae898a0d59caa73c684f14d9636302549afff9"
+      },
+      {
+        "file": "Factory_ScrapShip_ScrapButton_Normal.png",
+        "status": "modified",
+        "bytes": 16147,
+        "sha256": "4ff9d57ee01e95168d8aa8f6c3fb05f85de0f8e3c203ce20b8dbacac50bb5f72"
+      },
+      {
+        "file": "Factory_ScrapShip_ShipSelector_Page_1.png",
+        "status": "modified",
+        "bytes": 5485,
+        "sha256": "80ebb002a1f7389584df1b4a84c5faf5fb447962988f159f035cd9313822ed5c"
+      },
+      {
+        "file": "Factory_ScrapShip_ShipSelector_Sorting_Damage.png",
+        "status": "modified",
+        "bytes": 8202,
+        "sha256": "ebdcd73d8426932346528c8bbb7ddec4929aa6ede606e72d8aa6fb88ab64131d"
+      },
+      {
+        "file": "Factory_ScrapShip_ShipSelector_Sorting_Level.png",
+        "status": "modified",
+        "bytes": 8093,
+        "sha256": "fdc05581aa5549a50ca705d2586c4e62cc212db67c2be4a32ba56783a350c5fc"
+      },
+      {
+        "file": "Factory_ScrapShip_ShipSelector_Sorting_New.png",
+        "status": "modified",
+        "bytes": 8542,
+        "sha256": "cfb97c937b1e23a2dc5e617eff2c19cfff18f5632a0f0034e358291bb1174f3c"
+      },
+      {
+        "file": "Factory_ScrapShip_ShipSelector_Sorting_Type.png",
+        "status": "modified",
+        "bytes": 7913,
+        "sha256": "eb62cc800bc3515aa7e2443771e30e6d5f8685e417b1b0354a612df8b7e175b0"
+      },
+      {
+        "file": "GameStart_Button_Highlighted.png",
+        "status": "modified",
+        "bytes": 32151,
+        "sha256": "1e5e0c292bd457493c18a0b87923a1fbd44b6c5f333eafb9f3c0d6bd8db4b126"
+      },
+      {
+        "file": "GameStart_Button_Normal.png",
+        "status": "modified",
+        "bytes": 30652,
+        "sha256": "f3c998e136ea3e2d63362ca622bd26f542ddf3007cf13f2905020b0eeb50e83c"
+      },
+      {
+        "file": "Get.png",
+        "status": "modified",
+        "bytes": 10898,
+        "sha256": "3836a28104781aa62339779835c387f5b600cd820f99915555e61c90c63911f2"
+      },
+      {
+        "file": "GetReward.png",
+        "status": "modified",
+        "bytes": 11406,
+        "sha256": "0ab903d77c4eb40a5e59614fb3e571ea4639b00f84603d69e877f40d179615b4"
+      },
+      {
+        "file": "Home_ExpeditionReturned_ContinueMark.png",
+        "status": "modified",
+        "bytes": 8268,
+        "sha256": "0e590f8cbac0b07bee97b293ee5a71e7c7bb773f1a05af13f0b611e1c66c1ac1",
+        "refined_in": [
+          "v5"
+        ]
+      },
+      {
+        "file": "Home_ExpeditionReturned_Rank.png",
+        "status": "modified",
+        "bytes": 31909,
+        "sha256": "78c4b59649ef5fd49db5413b37d3e56e51d71f1760d0e2f7c34b2a458e532652"
+      },
+      {
+        "file": "Home_Sortie.png",
+        "status": "modified",
+        "bytes": 78914,
+        "sha256": "be517bdb49553043f8c78b8c1b3e5935f21be4cc9c2f54377e074f4614bb42d6"
+      },
+      {
+        "file": "NetworkError.png",
+        "status": "modified",
+        "bytes": 130606,
+        "sha256": "2cfec75c1de717e9c1e984b0932d0a8b467173255585c13af141a321ecb88c8f"
+      },
+      {
+        "file": "Organize.png",
+        "status": "modified",
+        "bytes": 8922,
+        "sha256": "12b6d003fd75f9ec7d7faf80b7d41ce1bef25e14cc46b29bd6d944df88b7337f"
+      },
+      {
+        "file": "Organize_Expand.png",
+        "status": "modified",
+        "bytes": 9756,
+        "sha256": "a005a508543bafe5d2d3b80034aafbbbba6e39b0828e87739b396044b1e3f382"
+      },
+      {
+        "file": "Organize_Record.png",
+        "status": "modified",
+        "bytes": 9838,
+        "sha256": "ea64922ef7a2ba5305477932a168370d835ea97257394000d7facc1c5155b43a"
+      },
+      {
+        "file": "Organize_ShipSelector_EventRestriction_Active.png",
+        "status": "modified",
+        "bytes": 6050,
+        "sha256": "cf6bac32e5e1be84b825a401834d2bfd2c2b07489f454b25aa7142260c6902f3"
+      },
+      {
+        "file": "Organize_ShipSelector_EventRestriction_All.png",
+        "status": "modified",
+        "bytes": 6045,
+        "sha256": "91b08358291fcc020daa318224642431f0a320a24bb9ae0b54d2b45a5171eb25"
+      },
+      {
+        "file": "Organize_ShipSelector_EventRestriction_None.png",
+        "status": "modified",
+        "bytes": 7732,
+        "sha256": "9576d4575af3fef8d29af89655e6369f5d92d6a84b9de4240a76d34bd14c2760"
+      },
+      {
+        "file": "Organize_ShipSelector_EventRestriction_Standby.png",
+        "status": "modified",
+        "bytes": 6210,
+        "sha256": "4b5a955e5b563ef3b48cdf95e1234ad8700f993ca877112294afccea98d848a2"
+      },
+      {
+        "file": "Organize_ShipSelector_Page_1.png",
+        "status": "modified",
+        "bytes": 5491,
+        "sha256": "9d95d372959b0d0932f7702623b10acbe853ea991c942292ee737eee6a1d4f04"
+      },
+      {
+        "file": "Organize_ShipSelector_Sorting_Damage.png",
+        "status": "modified",
+        "bytes": 8182,
+        "sha256": "cdd9151b0a12013bad899e431ceaae6ba4ae91691c733983d4f4567ad93819df"
+      },
+      {
+        "file": "Organize_ShipSelector_Sorting_Level.png",
+        "status": "modified",
+        "bytes": 8113,
+        "sha256": "0797ef2d535547dd3400e9fd9bf9856622000e79902e61812b9cfe76456638d5"
+      },
+      {
+        "file": "Organize_ShipSelector_Sorting_Morale.png",
+        "status": "modified",
+        "bytes": 8488,
+        "sha256": "3e9a5d2c3353968eda6e4df4fe6620ed475fc23f94f8b02e9188b8b19b030ceb"
+      },
+      {
+        "file": "Organize_ShipSelector_Sorting_New.png",
+        "status": "modified",
+        "bytes": 8479,
+        "sha256": "2f16b72ccd8dc0f6538a0f66bf7f11faa73056c0e23824d5957445ed853a0234"
+      },
+      {
+        "file": "Organize_ShipSelector_Sorting_RepairTime.png",
+        "status": "modified",
+        "bytes": 8127,
+        "sha256": "a6ad70d9fa51821486a39a135d8f6697e4924e41783d6f126b42ec308f2a685f"
+      },
+      {
+        "file": "Organize_ShipSelector_Sorting_Type.png",
+        "status": "modified",
+        "bytes": 7839,
+        "sha256": "5f106623df0c64194f3533ff48f1f32142c7ed4a899e0002f739254cdd27fe46"
+      },
+      {
+        "file": "Quest_Page_1.png",
+        "status": "modified",
+        "bytes": 5784,
+        "sha256": "adab0a1ee5965e83f7c85f561dc106d067413c66161dd056f2cd1c9a22a0c03c"
+      },
+      {
+        "file": "Refit.png",
+        "status": "modified",
+        "bytes": 7822,
+        "sha256": "bd4c4c1189d8f3abe67f8a5d9ef9e600fb3489c5266b0bbc75bff6462ba13c26"
+      },
+      {
+        "file": "Refit_Confirm.png",
+        "status": "modified",
+        "bytes": 8855,
+        "sha256": "8d692876797a86ebf4034df3bfd064ef1488d07cf91ddf0fe13873593814dcdf"
+      },
+      {
+        "file": "Refit_EquipmentSelector.png",
+        "status": "modified",
+        "bytes": 22061,
+        "sha256": "552121e9f4e2256995a2d23eef414e3a699d2f0433ce97a9daebee7496fe5a38",
+        "refined_in": [
+          "v8"
+        ]
+      },
+      {
+        "file": "Refit_EquipmentSelector_Page_1.png",
+        "status": "modified",
+        "bytes": 5066,
+        "sha256": "6793362b298d9edea4ea482ac35c094ce1c3f528093375c1950d044997bb4f1f"
+      },
+      {
+        "file": "Refit_EquipmentSelector_Status_InUse.png",
+        "status": "modified",
+        "bytes": 5802,
+        "sha256": "edcc49bf2a57291e1244059368d82562703f1df872be08e1c42e726d92db1674"
+      },
+      {
+        "file": "Refit_EquipmentSelector_Status_NotInUse.png",
+        "status": "modified",
+        "bytes": 5945,
+        "sha256": "bf5e0779e2ca5ffd2c77eb18b00a7ef147e0de53c9404c9ecf6d232e79897c44"
+      },
+      {
+        "file": "Refit_SelectShip.png",
+        "status": "modified",
+        "bytes": 23815,
+        "sha256": "fc2627d834ac8d80af721d12c02947c249b59303e84878b853b026735eb2d3aa"
+      },
+      {
+        "file": "Refit_ShipSelector_Page_1.png",
+        "status": "modified",
+        "bytes": 5162,
+        "sha256": "96aaebae9dc4b4a7db15e9d30f2ae2ee0dfce5f8fede5b660a1e84b9fe86f8d9"
+      },
+      {
+        "file": "Sortie_Advance.png",
+        "status": "modified",
+        "bytes": 18514,
+        "sha256": "f2ae0960319add40d1987780a6ba2c575131c86a1bcf93940b9c3bdc2f2e395f"
+      },
+      {
+        "file": "Sortie_Compass_Dialog.png",
+        "status": "modified",
+        "bytes": 28723,
+        "sha256": "1e9733032c7e15cc04861e88db18db2869466fbde2070b6582dba91b645f1a91"
+      },
+      {
+        "file": "Sortie_Detail.png",
+        "status": "modified",
+        "bytes": 25733,
+        "sha256": "dffa39a68de47a68a9b25d605569c0f6053b9a4eaf25fd81dedb687fa8fd9acc"
+      },
+      {
+        "file": "Sortie_EscortRetreat.png",
+        "status": "modified",
+        "bytes": 29407,
+        "sha256": "0ba2635720b545c796bc19b5b247cea54c887b0eacc70a0036592a92d8e99822"
+      },
+      {
+        "file": "Sortie_EventMapClear.png",
+        "status": "modified",
+        "bytes": 8000,
+        "sha256": "141ef54fe255a97bccdb98b961f5805ce1265619e93faa76f516fab7fbcc3032",
+        "refined_in": [
+          "v6"
+        ]
+      },
+      {
+        "file": "Sortie_EventPhaseClear.png",
+        "status": "modified",
+        "bytes": 8753,
+        "sha256": "82b367dd13e28f8c545bb6eeb4be2c5864601e3935af60b525bc2145c46ece92",
+        "refined_in": [
+          "v6"
+        ]
+      },
+      {
+        "file": "Sortie_FlagShipHeavilyDamaged_DamageControl.png",
+        "status": "modified",
+        "bytes": 10062,
+        "sha256": "7540200d5da58840e23763c47fe626d2174bacf572f0625fcbf44b4ddaaccd85"
+      },
+      {
+        "file": "Sortie_FlagShipHeavilyDamaged_DamageControl_RepairGoddess_Disabled.png",
+        "status": "modified",
+        "bytes": 27866,
+        "sha256": "e0f4cebc9fe31969072e869fe99faa3839315a27df7a526f4694e3c987616fc9"
+      },
+      {
+        "file": "Sortie_FlagShipHeavilyDamaged_DamageControl_RepairTeam_Disabled.png",
+        "status": "modified",
+        "bytes": 25260,
+        "sha256": "57cd8159bba44b7768574c749dbe264df0c093bda9b009747a023b55c7e13c52"
+      },
+      {
+        "file": "Sortie_FlagShipHeavilyDamaged_Return.png",
+        "status": "modified",
+        "bytes": 8482,
+        "sha256": "05f1c97497107804769f621a32641dcee38af79c28f26866144094e2e7cbe8fa"
+      },
+      {
+        "file": "Sortie_Fleet1_Selected.png",
+        "status": "modified",
+        "bytes": 6791,
+        "sha256": "926700290fbd68e3797f60ee5195f4d9352964a354d551b27fed9ce91cfe24f2"
+      },
+      {
+        "file": "Sortie_Fleet2_Selected.png",
+        "status": "modified",
+        "bytes": 6522,
+        "sha256": "87319162f7205d6b13fac1bd8f00fc6747c6ad71d3de23d07dd9e3c2b741971a"
+      },
+      {
+        "file": "Sortie_Fleet3_Selected.png",
+        "status": "modified",
+        "bytes": 6635,
+        "sha256": "562d8055556339545a79d52fe02c1765b8de31e27a8a051254e0a4925ceb6a7a"
+      },
+      {
+        "file": "Sortie_Formation.png",
+        "status": "modified",
+        "bytes": 16290,
+        "sha256": "a5f6dce70ead7267cf785bb6ef117c59d744b68c0a3197b014516dd6067122e3"
+      },
+      {
+        "file": "Sortie_LandBasedAirCorps_Action_AirDefense_Highlighted.png",
+        "status": "modified",
+        "bytes": 7525,
+        "sha256": "c886cb600ebe26b40ff2b75febde5723c12a7bb0a79b3cbf6bbc24e28d5b1215"
+      },
+      {
+        "file": "Sortie_LandBasedAirCorps_Action_AirDefense_Normal.png",
+        "status": "modified",
+        "bytes": 7547,
+        "sha256": "bb2218ca24aba659ffa91ba1f4e374ab757d7ca9ff4bcebf9b26a9fe4a7b6ed8"
+      },
+      {
+        "file": "Sortie_LandBasedAirCorps_Action_Mission_Highlighted.png",
+        "status": "modified",
+        "bytes": 7512,
+        "sha256": "a4490d42ec8172a1b6e1a030b360f54ca799fe8f79302bfa4444edfa4772d2b7"
+      },
+      {
+        "file": "Sortie_LandBasedAirCorps_Action_Mission_Normal.png",
+        "status": "modified",
+        "bytes": 7581,
+        "sha256": "303e4b7d3de3401fd6230b254acb84fe5cdce7a45cf24d433ab8d349ab114d83"
+      },
+      {
+        "file": "Sortie_LandBasedAirCorps_Action_Rest_Highlighted.png",
+        "status": "modified",
+        "bytes": 7728,
+        "sha256": "74a46845a13e6562cd8d71b78a006e57b330805b8c9415182ef3647a0e7b670b"
+      },
+      {
+        "file": "Sortie_LandBasedAirCorps_Action_Rest_Normal.png",
+        "status": "modified",
+        "bytes": 7667,
+        "sha256": "3a1cea987836646526b94cbed4733cc6ee0dc07b66d94c3c0cb7684746f42286"
+      },
+      {
+        "file": "Sortie_LandBasedAirCorps_Action_Standby_Highlighted.png",
+        "status": "modified",
+        "bytes": 7524,
+        "sha256": "23b2589ac52e97e3719199d181bcc688170781c89da7cbf2baaa52108b209959"
+      },
+      {
+        "file": "Sortie_LandBasedAirCorps_Action_Standby_Normal.png",
+        "status": "modified",
+        "bytes": 7610,
+        "sha256": "267e5182b9d0dee757605263f1286a9d0f5b17a7f24c38e52629c4cc696c43d6"
+      },
+      {
+        "file": "Sortie_LandBasedAirCorps_Action_TakeCover_Highlighted.png",
+        "status": "modified",
+        "bytes": 7439,
+        "sha256": "ba9b96317c3021b36eb4878f1bc5454db1be1f8068d8b4596990d62170a5fc76"
+      },
+      {
+        "file": "Sortie_LandBasedAirCorps_Action_TakeCover_Normal.png",
+        "status": "modified",
+        "bytes": 7426,
+        "sha256": "c9fa271e7bba19c6f10e999acf82b58eae3014a5a633deb3c9a7f578908b3516"
+      },
+      {
+        "file": "Sortie_LeftBottomCompass.png",
+        "status": "modified",
+        "bytes": 18553,
+        "sha256": "58ac996a30d04395762ee5a10ee6dae9255bc7cac1e55174967ada477179a930"
+      },
+      {
+        "file": "Sortie_Map16_Clear.png",
+        "status": "modified",
+        "bytes": 8775,
+        "sha256": "34d75b966528768afacf158914ef7b50def67f751c97ced34324097bfdbf9ac4",
+        "refined_in": [
+          "v6"
+        ]
+      },
+      {
+        "file": "Sortie_Midnight.png",
+        "status": "modified",
+        "bytes": 12545,
+        "sha256": "79de549fbf6a63d6bb3a9ce86c8090eb770a85ba667f2e955941fcf352a923c8",
+        "refined_in": [
+          "v6"
+        ]
+      },
+      {
+        "file": "Sortie_Report_Caption.png",
+        "status": "modified",
+        "bytes": 13552,
+        "sha256": "82aee28a85d62cbc7fb26370a94d6133d6e7a21f9f5961eaacd5696c1b32f348"
+      },
+      {
+        "file": "Sortie_Report_Content_Six.png",
+        "status": "modified",
+        "bytes": 8549,
+        "sha256": "a7c82b5463e639aeaff6454b4496fc4f7178fc6dfd3a6df6c033ac7796a3d44b",
+        "refined_in": [
+          "v7"
+        ]
+      },
+      {
+        "file": "Sortie_Report_ContinueMark.png",
+        "status": "modified",
+        "bytes": 8627,
+        "sha256": "c8b81416b5637de6bc4d91569bc4d40abed85c745793b0bdfd7d5135b630e7e3",
+        "refined_in": [
+          "v7"
+        ]
+      },
+      {
+        "file": "Sortie_Sea7_Area1_Highlighted.png",
+        "status": "modified",
+        "bytes": 76979,
+        "sha256": "2f965a06b1ff1120a100f1ffca77b5162a060c548bc1080254682c2192c833de"
+      },
+      {
+        "file": "Sortie_Sea7_Area1_Normal.png",
+        "status": "modified",
+        "bytes": 90765,
+        "sha256": "8b95f9452f65fc499a4cd44bd34833ed22088b46e067d63c07d58606c5e5dad3"
+      },
+      {
+        "file": "Sortie_SelectFleet_StartButton_Normal_Disabled.png",
+        "status": "modified",
+        "bytes": 23919,
+        "sha256": "d9bda3dab23344210b822413b89388241a27cd9afe223bd6f784d89df28621f2"
+      },
+      {
+        "file": "Sortie_UnlockMap.png",
+        "status": "modified",
+        "bytes": 8695,
+        "sha256": "47d124b970ffc45185f87c5abbff45f8e3bae9bcfe063d733ff9eb1edc498fb9",
+        "refined_in": [
+          "v6"
+        ]
+      },
+      {
+        "file": "Supply.png",
+        "status": "modified",
+        "bytes": 8913,
+        "sha256": "cb600512ae60a06ce1597b48362922997752a62f569ac335e672d2341df74d91"
+      },
+      {
+        "file": "Supply_ResupplyFuelAndBulletButtonDisabled.png",
+        "status": "modified",
+        "bytes": 20036,
+        "sha256": "8aeea0aef169cac378633b48a7b1a9467e52fe05268c5382acc8c298f07a78c4"
+      }
+    ]
+  }
+}
