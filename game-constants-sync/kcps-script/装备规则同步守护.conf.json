@@ -1,0 +1,17 @@
+[
+  {
+    "Name": "【装备规则同步守护】",
+    "List": [
+      {
+        "Type": "KancollePlayerSimulatorKai.MemoWorkflow, KancollePlayerSimulatorKai, Version=1.6.0.2, Culture=neutral, PublicKeyToken=null",
+        "Guid": "f4b28d19-6a3c-4e85-9f12-3c7e5a9b2001",
+        "Name": "装备规则同步守护",
+        "EnableOnLoad": true,
+        "Memo": "═══════════════════════════════════\r\n  KCPS 装备规则自动同步守护\r\n═══════════════════════════════════\r\n\r\n官服更新新改二 / 5槽舰 / 补强槽星级规则后，\r\n无需重下 KCPS 整包、无需重启软件，自动补齐数据库并热生效。\r\n\r\n【工作原理】\r\n1. 零外部依赖\r\n   依托 KCPS 内置 IronPython 与 .NET 运行时，\r\n   不依赖 Node.js / Python / Kanxy 或任何外部工具。\r\n\r\n2. 云端热拉取 + 离线兜底\r\n   自动从 pertrial/KCPS-Toolkit 拉取 12 KB 最新槽位规则，\r\n   合并进程内 GameState.LastConst（或离线 Cache.json）。\r\n\r\n3. 预检备份 + 即时热刷新\r\n   先在临时副本跑外键与完整性双检，有变更才备份原库并增量写入，\r\n   写入后自动刷新 FittingService 缓存，无需重启 KCPS。\r\n\r\n【快捷操作】\r\n· 立即检查同步：点击上方「立即触发」\r\n· 修改检查周期或镜像源：编辑同目录「装备规则同步配置.json」",
+        "EnableScript": true,
+        "Script": "",
+        "TriggerOnEnabled": false
+      }
+    ]
+  }
+]

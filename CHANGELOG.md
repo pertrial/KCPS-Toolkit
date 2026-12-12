@@ -12,7 +12,8 @@
 - **新增模块：装备与槽位规则自动同步（`game-constants-sync/`）**：
   - 提供抗混淆沙盒提取器 `extract_mainjs_rules.mjs`（支持无登录 `--scan-max` 独立扫描官服 `kcs2/js/main.js` 全部 `SlotUtil.excludeEquipList` 分槽位禁用规则）；
   - 新增 GitHub Actions（`.github/workflows/update-slot-exclusions.yml`）每日自动同步官服最新槽位规则至 `data/slot_exclusions.json`（含北上改三 Slot4/5、各改二補/改二偵等全部 34 条规则）；
-  - 提供纯 Go 零依赖单文件更新器源码 `updater-go/`（默认内置本仓库 jsDelivr CDN + GitHub Raw 热更源与离线快照兜底，全量外键与完整性自检后原子写回 `GameConstants.sqlite3`）及 PowerShell 同步脚本。
+  - 提供纯 Go 零依赖单文件更新器源码 `updater-go/`（默认内置本仓库 jsDelivr CDN + GitHub Raw 热更源与离线快照兜底，全量外键与完整性自检后原子写回 `GameConstants.sqlite3`）及 PowerShell 同步脚本；
+  - 新增 KCPS 进程内零依赖 IronPython 守护套件 `game-constants-sync/kcps-script/`（`装备规则同步守护.py` + 一键生成配置 `.bat`），启动及定时拉取云端规则增量更新数据库，并通过 `FittingService.ResetAsync()` + `InvalidateAllCachesAsync()` 实现**免重启 KCPS 即时热生效**。
 
 ---
 

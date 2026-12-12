@@ -39,8 +39,12 @@ pwsh -ExecutionPolicy Bypass -File vision-patch/scripts/restore.ps1 -KcpsRoot "�
 ### 模块三：装备与槽位规则自动同步（[`game-constants-sync/`](game-constants-sync/)）
 
 - 本仓库通过 GitHub Actions（[`.github/workflows/update-slot-exclusions.yml`](.github/workflows/update-slot-exclusions.yml)）每日自动从官服静态前端 `kcs2/js/main.js` 零登录提取最新全舰船分槽位禁用规则，发布至 [`data/slot_exclusions.json`](data/slot_exclusions.json)（约 12 KB）。
-- **普通用户（单文件零依赖）**：将编译好的 `KCPS装备规则同步.exe`（默认已内置本仓库 jsDelivr CDN + GitHub Raw 热更地址与离线兜底快照）放到 KCPS 根目录**双击运行**即可自动备份、增量更新 `data\GameConstants.sqlite3` 并校验外键与完整性（免 Kanxy / 免 Node / 免 Python）。
-- **命令行 / 脚本用户**：
+- **方式 A · KCPS 内置守护脚本（推荐，零依赖且无需重启 KCPS）**：
+  1. 将 [`game-constants-sync/kcps-script/`](game-constants-sync/kcps-script/) 复制到 KCPS 目录（如 `KCPS根目录\KCPS-GameConstantsSync\`）；
+  2. 双击 `一键生成导入配置.bat` 生成 `装备规则同步守护.conf.json` 并导入 KCPS；
+  3. 启用后启动自动同步 + 每 6 小时静默检查，写入后直接热刷新内存中的 `FittingService` 缓存，**零外部依赖、免重启 KCPS 即时生效**（也可随时点「立即触发」）。
+- **方式 B · 单文件双击 `.exe`**：将编译好的 `KCPS装备规则同步.exe`（内置本仓库 jsDelivr CDN + GitHub Raw 热更源与离线快照）放到 KCPS 根目录双击运行（免 Kanxy / 免 Node / 免 Python）。
+- **方式 C · PowerShell 命令行**：
 
 ```powershell
 # 预演检查（自动拉取云端最新 slot_exclusions.json + 读取 poi 或离线 Cache.json）
@@ -50,7 +54,7 @@ pwsh -ExecutionPolicy Bypass -File game-constants-sync/Sync-KcpsGameConstants.ps
 pwsh -ExecutionPolicy Bypass -File game-constants-sync/Sync-KcpsGameConstants.ps1 -KcpsRoot "你的KCPS目录"
 ```
 
-- 自行编译单文件 `.exe` 与高级参数说明见 [`game-constants-sync/README.md`](game-constants-sync/README.md)。
+- 详细说明、自行编译单文件 `.exe` 与高级参数见 [`game-constants-sync/README.md`](game-constants-sync/README.md)。
 
 ---
 

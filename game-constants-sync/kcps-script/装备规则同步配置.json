@@ -1,0 +1,12 @@
+{
+  "enabled": true,
+  "syncOnStart": true,
+  "startDelaySeconds": 4,
+  "checkIntervalMinutes": 360,
+  "httpTimeoutSeconds": 8,
+  "hotRefreshFittingService": true,
+  "rulesUrls": [
+    "https://cdn.jsdelivr.net/gh/pertrial/KCPS-Toolkit@main/data/slot_exclusions.json",
+    "https://raw.githubusercontent.com/pertrial/KCPS-Toolkit/main/data/slot_exclusions.json"
+  ]
+}

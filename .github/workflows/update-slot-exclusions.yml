@@ -87,18 +87,19 @@ jobs:
             if (changed) {
               fs.copyFileSync("/tmp/slot_exclusions.new.json", "data/slot_exclusions.json");
               fs.copyFileSync("/tmp/slot_exclusions.new.json", "game-constants-sync/updater-go/slot_exclusions.json");
+              fs.copyFileSync("/tmp/slot_exclusions.new.json", "game-constants-sync/kcps-script/slot_exclusions.json");
               console.log("Updated slot_exclusions.json (rules count=" + next.slotRuleCount + ").");
             }
           '
 
       - name: Commit & push if changed
         run: |
-          if git diff --quiet data/slot_exclusions.json game-constants-sync/updater-go/slot_exclusions.json; then
+          if git diff --quiet data/slot_exclusions.json game-constants-sync/updater-go/slot_exclusions.json game-constants-sync/kcps-script/slot_exclusions.json; then
             echo "No changes to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/slot_exclusions.json game-constants-sync/updater-go/slot_exclusions.json
+          git add data/slot_exclusions.json game-constants-sync/updater-go/slot_exclusions.json game-constants-sync/kcps-script/slot_exclusions.json
           git commit -m "chore(data): update slot_exclusions.json ($(date -u +%Y-%m-%d))"
           git push

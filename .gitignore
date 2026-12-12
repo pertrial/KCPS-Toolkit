@@ -32,3 +32,4 @@ logs/
 *.bak
 *.exe
 sync_urls.txt
+slot_exclusions.cache.json
