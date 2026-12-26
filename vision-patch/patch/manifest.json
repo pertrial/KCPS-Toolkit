@@ -1,7 +1,7 @@
 {
   "patch_name": "KCPS-Bilingual-Vision-Patch",
-  "version": "v1.2.1-planB-v11-hotfix",
-  "generated_at": "2026-12-12",
+  "version": "v1.2.2-planB-v11-formation-fix",
+  "generated_at": "2026-12-26",
   "baseline": {
     "description": "Vanilla KanCollePlayerSimulatorKai data/patterns.json and data/images (pre-Plan B baseline, 2026-12-10)",
     "total_patterns": 506,
@@ -10,10 +10,10 @@
   "patterns": {
     "file": "data/patterns.json",
     "format": "kcps-relaxed-json-utf8-bom",
-    "bytes": 90092,
-    "sha256": "95c712e5d1f26d99792e0717e271c2faa044aa1eed073a65836325b8d7c1ac59",
+    "bytes": 90110,
+    "sha256": "4c9f2cc62f919f9828d5837015c1fccf066cbfc3f78e835772e610f737a9a6bb",
     "total_rules": 506,
-    "modified_rules_count": 229,
+    "modified_rules_count": 232,
     "added_rules_count": 0,
     "removed_rules_count": 0,
     "modified_rules": [
@@ -1014,6 +1014,24 @@
         "difference_threshold": 120.0
       },
       {
+        "name": "Sortie_Formation_Combined",
+        "path": "Sortie_Formation_Combined.png",
+        "gray": false,
+        "difference_threshold": 18.0
+      },
+      {
+        "name": "Sortie_Formation_Seven_Alert",
+        "path": "Sortie_Formation_Seven_Alert.png",
+        "gray": false,
+        "difference_threshold": 2.0
+      },
+      {
+        "name": "Sortie_Formation_Six_Alert",
+        "path": "Sortie_Formation_Six_Alert.png",
+        "gray": false,
+        "difference_threshold": 3.6
+      },
+      {
         "name": "Sortie_LandBasedAirCorps_Action_AirDefense_Highlighted",
         "path": "Sortie_LandBasedAirCorps_Action_AirDefense_Highlighted.png",
         "gray": false,
@@ -1393,77 +1411,20 @@
       }
     ]
   },
-  "v4_to_v8_refinements": {
-    "v4": {
-      "rules_modified": [
-        "Exercise_SelectFleet",
-        "Exercise_SelectOpponent",
-        "Factory_Construction_Warning",
-        "Home_ExpeditionReturned_Rank",
-        "Organize_SelectFleet",
-        "Sortie_Compass",
-        "Sortie_Compass_Dialog",
-        "Sortie_EndPoint_2",
-        "Sortie_Fleet2_Selected",
-        "Sortie_Fleet3_Selected",
-        "Sortie_Fleet4_Selected",
-        "Sortie_Report_Caption",
-        "Sortie_Report_Content_Six",
-        "Sortie_Sea1_Area1_Highlighted",
-        "Sortie_Sea1_Area5_Highlighted",
-        "Sortie_Sea2_Area1_Highlighted",
-        "Sortie_Sea3_Area1_Highlighted",
-        "Sortie_Sea4_Area1_Highlighted",
-        "Sortie_Sea5_Area1_Highlighted",
-        "Sortie_Sea5_Area5_Highlighted",
-        "Sortie_Sea6_Area1_Highlighted",
-        "Sortie_Sea6_Area5_Highlighted",
-        "Sortie_Sea7_Area1_Highlighted",
-        "Sortie_Sea7_Area5_Highlighted"
-      ],
-      "images_modified": []
-    },
-    "v5": {
-      "rules_modified": [
-        "Home_ExpeditionReturned_ContinueMark"
-      ],
-      "images_modified": [
-        "Home_ExpeditionReturned_ContinueMark.png"
-      ]
-    },
-    "v6": {
-      "rules_modified": [
-        "Sortie_EventMapClear",
-        "Sortie_EventPhaseClear",
-        "Sortie_Map16_Clear",
-        "Sortie_Midnight",
-        "Sortie_UnlockMap"
-      ],
-      "images_modified": [
-        "Sortie_EventMapClear.png",
-        "Sortie_EventPhaseClear.png",
-        "Sortie_Map16_Clear.png",
-        "Sortie_Midnight.png",
-        "Sortie_UnlockMap.png"
-      ]
-    },
-    "v7": {
-      "rules_modified": [
-        "Sortie_EndPoint_1",
-        "Sortie_Report_Content_Six",
-        "Sortie_Report_ContinueMark"
-      ],
-      "images_modified": [
-        "Sortie_Report_Content_Six.png",
-        "Sortie_Report_ContinueMark.png"
-      ]
-    },
-    "v8": {
-      "rules_modified": [],
-      "images_modified": [
-        "Refit_EquipmentSelector.png"
-      ]
-    }
+  "simple_pages": {
+    "file": "data/SimplePages.json",
+    "format": "kcps-relaxed-json-utf8-bom",
+    "bytes": 56592,
+    "sha256": "31fb193605b6bd1f7280c33f25c4a27841aaf74bc291f0dfb79a34caaa367cb8",
+    "total_pages": 211,
+    "modified_pages_count": 1,
+    "modified_pages": [
+      {
+        "name": "Sortie_Formation_Abstract",
+        "parent": "Sortie_Map_Abstract",
+        "change": "Match text-free formation dot patterns (Six_NoAlert | Six_Alert | Seven_Alert | Combined) instead of JP dialog text Sortie_Formation"
+      }
+    ]
   },
   "images": {
     "directory": "data/images",
@@ -2321,5 +2282,77 @@
         "sha256": "1697d74357ce78486cdffaf1b0ae2fc896d91e20182dda936f7be93acbad2598"
       }
     ]
+  },
+  "v4_to_v8_refinements": {
+    "v4": {
+      "rules_modified": [
+        "Exercise_SelectFleet",
+        "Exercise_SelectOpponent",
+        "Factory_Construction_Warning",
+        "Home_ExpeditionReturned_Rank",
+        "Organize_SelectFleet",
+        "Sortie_Compass",
+        "Sortie_Compass_Dialog",
+        "Sortie_EndPoint_2",
+        "Sortie_Fleet2_Selected",
+        "Sortie_Fleet3_Selected",
+        "Sortie_Fleet4_Selected",
+        "Sortie_Report_Caption",
+        "Sortie_Report_Content_Six",
+        "Sortie_Sea1_Area1_Highlighted",
+        "Sortie_Sea1_Area5_Highlighted",
+        "Sortie_Sea2_Area1_Highlighted",
+        "Sortie_Sea3_Area1_Highlighted",
+        "Sortie_Sea4_Area1_Highlighted",
+        "Sortie_Sea5_Area1_Highlighted",
+        "Sortie_Sea5_Area5_Highlighted",
+        "Sortie_Sea6_Area1_Highlighted",
+        "Sortie_Sea6_Area5_Highlighted",
+        "Sortie_Sea7_Area1_Highlighted",
+        "Sortie_Sea7_Area5_Highlighted"
+      ],
+      "images_modified": []
+    },
+    "v5": {
+      "rules_modified": [
+        "Home_ExpeditionReturned_ContinueMark"
+      ],
+      "images_modified": [
+        "Home_ExpeditionReturned_ContinueMark.png"
+      ]
+    },
+    "v6": {
+      "rules_modified": [
+        "Sortie_EventMapClear",
+        "Sortie_EventPhaseClear",
+        "Sortie_Map16_Clear",
+        "Sortie_Midnight",
+        "Sortie_UnlockMap"
+      ],
+      "images_modified": [
+        "Sortie_EventMapClear.png",
+        "Sortie_EventPhaseClear.png",
+        "Sortie_Map16_Clear.png",
+        "Sortie_Midnight.png",
+        "Sortie_UnlockMap.png"
+      ]
+    },
+    "v7": {
+      "rules_modified": [
+        "Sortie_EndPoint_1",
+        "Sortie_Report_Content_Six",
+        "Sortie_Report_ContinueMark"
+      ],
+      "images_modified": [
+        "Sortie_Report_Content_Six.png",
+        "Sortie_Report_ContinueMark.png"
+      ]
+    },
+    "v8": {
+      "rules_modified": [],
+      "images_modified": [
+        "Refit_EquipmentSelector.png"
+      ]
+    }
   }
 }

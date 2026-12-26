@@ -1,0 +1,2624 @@
+﻿[
+	{
+		Name: "Docking_Abstract",
+		Memo: "",
+		Parent: "Home_Sub_Abstract",
+		PatternExpression: [
+			"Docking"
+		],
+		LinkList: [
+			"Organize_FromMenu",
+			"Supply_FromMenu",
+			"Refit_FromMenu",
+			"Factory_FromMenu"
+		]
+	},
+	{
+		Name: "Docking_Repair",
+		Memo: "立即入渠时和对已入渠船使用高速修复时会显示",
+		PatternExpression: [
+			"Docking_Repair"
+		],
+		LinkList: [
+			"Docking_Repair_Back"
+		]
+	},
+	{
+		Name: "Docking_SelectDock",
+		Memo: "因为有时页面除了上方和左侧的UI，其他部分全黑，需要排除这种状况，所以要判断Docking_DockSelector",
+		Parent: "Docking_Abstract",
+		PatternExpression: [
+			"Docking_DockSelector",
+			"Docking_ShipSelector",
+			"!",
+			"&"
+		]
+	},
+	{
+		Name: "Docking_ShipSelector",
+		Memo: "",
+		Parent: "Docking_Abstract",
+		PatternExpression: [
+			"Docking_ShipSelector"
+		],
+		LinkList: [
+			"Docking_ShipSelector_Back"
+		]
+	},
+	{
+		Name: "Docking_ShipStatus",
+		Memo: "",
+		Parent: "Docking_Abstract",
+		PatternExpression: [
+			"Docking_ShipStatus"
+		],
+		LinkList: [
+			"Docking_ShipStatus_Back"
+		]
+	},
+	{
+		Name: "EquipmentUpdate",
+		Memo: "",
+		PatternExpression: [
+			"EquipmentUpdate"
+		]
+	},
+	{
+		Name: "Exercise_OpponentDetail",
+		Memo: "",
+		PatternExpression: [
+			"Exercise_OpponentDetail"
+		],
+		LinkList: [
+			"Exercise_OpponentDetail_Back"
+		]
+	},
+	{
+		Name: "Exercise_SelectFleet_Abstract",
+		Memo: "",
+		PatternExpression: [
+			"Exercise_SelectFleet"
+		],
+		LinkList: [
+			"Exercise_SelectFleet_Back"
+		]
+	},
+	{
+		Name: "Exercise_SelectFleet_Fleet1",
+		Memo: "",
+		Parent: "Exercise_SelectFleet_Abstract",
+		PatternExpression: [
+			"Exercise_SelectFleet_Fleet2",
+			"Exercise_SelectFleet_Fleet3",
+			"|",
+			"Exercise_SelectFleet_Fleet4",
+			"|",
+			"!"
+		]
+	},
+	{
+		Name: "Exercise_SelectFleet_Fleet2",
+		Memo: "",
+		Parent: "Exercise_SelectFleet_Abstract",
+		PatternExpression: [
+			"Exercise_SelectFleet_Fleet2"
+		]
+	},
+	{
+		Name: "Exercise_SelectFleet_Fleet3",
+		Memo: "",
+		Parent: "Exercise_SelectFleet_Abstract",
+		PatternExpression: [
+			"Exercise_SelectFleet_Fleet3"
+		]
+	},
+	{
+		Name: "Exercise_SelectFleet_Fleet4",
+		Memo: "",
+		Parent: "Exercise_SelectFleet_Abstract",
+		PatternExpression: [
+			"Exercise_SelectFleet_Fleet4"
+		]
+	},
+	{
+		Name: "Exercise_SelectOpponent",
+		Memo: "",
+		Parent: "Home_Sortie_Abstract",
+		PatternExpression: [
+			"Exercise_SelectOpponent"
+		],
+		LinkList: [
+			"Exercise_ToSortie",
+			"Exercise_ToExpedition"
+		]
+	},
+	{
+		Name: "Expedition_Fleet2",
+		Memo: "",
+		Parent: "Expedition_SelectFleet_Abstract",
+		PatternExpression: [
+			"Expedition_Fleet2_Selected"
+		],
+		LinkList: [
+			"Expedition_ToFleet3",
+			"Expedition_ToFleet4"
+		]
+	},
+	{
+		Name: "Expedition_Fleet3",
+		Memo: "",
+		Parent: "Expedition_SelectFleet_Abstract",
+		PatternExpression: [
+			"Expedition_Fleet3_Selected"
+		],
+		LinkList: [
+			"Expedition_ToFleet2",
+			"Expedition_ToFleet4"
+		]
+	},
+	{
+		Name: "Expedition_Fleet4",
+		Memo: "",
+		Parent: "Expedition_SelectFleet_Abstract",
+		PatternExpression: [
+			"Expedition_Fleet4_Selected"
+		],
+		LinkList: [
+			"Expedition_ToFleet2",
+			"Expedition_ToFleet3"
+		]
+	},
+	{
+		Name: "Expedition_Sea1",
+		Memo: "",
+		Parent: "Expedition_SelectExpedition_Abstract",
+		PatternExpression: [
+			"Expedition_Sea1_Selected"
+		],
+		LinkList: [
+			"Expedition_ToSea2",
+			"Expedition_ToSea3",
+			"Expedition_ToSea4",
+			"Expedition_ToSea5",
+			"Expedition_ToSea6",
+			"Expedition_ToSea7",
+			"Expedition_ToSeaEvent"
+		]
+	},
+	{
+		Name: "Expedition_Sea2",
+		Memo: "",
+		Parent: "Expedition_SelectExpedition_Abstract",
+		PatternExpression: [
+			"Expedition_Sea2_Selected"
+		],
+		LinkList: [
+			"Expedition_ToSea1",
+			"Expedition_ToSea3",
+			"Expedition_ToSea4",
+			"Expedition_ToSea5",
+			"Expedition_ToSea6",
+			"Expedition_ToSea7",
+			"Expedition_ToSeaEvent"
+		]
+	},
+	{
+		Name: "Expedition_Sea3",
+		Memo: "",
+		Parent: "Expedition_SelectExpedition_Abstract",
+		PatternExpression: [
+			"Expedition_Sea3_Selected"
+		],
+		LinkList: [
+			"Expedition_ToSea1",
+			"Expedition_ToSea2",
+			"Expedition_ToSea4",
+			"Expedition_ToSea5",
+			"Expedition_ToSea6",
+			"Expedition_ToSea7",
+			"Expedition_ToSeaEvent"
+		]
+	},
+	{
+		Name: "Expedition_Sea4",
+		Memo: "",
+		Parent: "Expedition_SelectExpedition_Abstract",
+		PatternExpression: [
+			"Expedition_Sea4_Selected"
+		],
+		LinkList: [
+			"Expedition_ToSea1",
+			"Expedition_ToSea2",
+			"Expedition_ToSea3",
+			"Expedition_ToSea5",
+			"Expedition_ToSea6",
+			"Expedition_ToSea7",
+			"Expedition_ToSeaEvent"
+		]
+	},
+	{
+		Name: "Expedition_Sea5",
+		Memo: "",
+		Parent: "Expedition_SelectExpedition_Abstract",
+		PatternExpression: [
+			"Expedition_Sea5_Selected"
+		],
+		LinkList: [
+			"Expedition_ToSea1",
+			"Expedition_ToSea2",
+			"Expedition_ToSea3",
+			"Expedition_ToSea4",
+			"Expedition_ToSea6",
+			"Expedition_ToSea7",
+			"Expedition_ToSeaEvent"
+		]
+	},
+	{
+		Name: "Expedition_Sea6",
+		Memo: "",
+		Parent: "Expedition_SelectExpedition_Abstract",
+		PatternExpression: [
+			"Expedition_Sea6_Selected"
+		],
+		LinkList: [
+			"Expedition_ToSea1",
+			"Expedition_ToSea2",
+			"Expedition_ToSea3",
+			"Expedition_ToSea4",
+			"Expedition_ToSea5",
+			"Expedition_ToSea7",
+			"Expedition_ToSeaEvent"
+		]
+	},
+	{
+		Name: "Expedition_Sea7",
+		Memo: "",
+		Parent: "Expedition_SelectExpedition_Abstract",
+		PatternExpression: [
+			"Expedition_Sea7_Selected"
+		],
+		LinkList: [
+			"Expedition_ToSea1",
+			"Expedition_ToSea2",
+			"Expedition_ToSea3",
+			"Expedition_ToSea4",
+			"Expedition_ToSea5",
+			"Expedition_ToSea6",
+			"Expedition_ToSeaEvent"
+		]
+	},
+	{
+		Name: "Expedition_SeaEvent",
+		Memo: "",
+		Parent: "Expedition_SelectExpedition_Abstract",
+		PatternExpression: [
+			"Expedition_SeaEvent_Selected"
+		],
+		LinkList: [
+			"Expedition_ToSea1",
+			"Expedition_ToSea2",
+			"Expedition_ToSea3",
+			"Expedition_ToSea4",
+			"Expedition_ToSea5",
+			"Expedition_ToSea6",
+			"Expedition_ToSea7"
+		]
+	},
+	{
+		Name: "Expedition_SelectExpedition_Abstract",
+		Memo: "",
+		Parent: "Home_Sortie_Abstract",
+		PatternExpression: [
+			"Expedition_SelectExpedition"
+		],
+		LinkList: [
+			"Expedition_ToSortie",
+			"Expedition_ToExercise"
+		]
+	},
+	{
+		Name: "Expedition_SelectFleet_Abstract",
+		Memo: "",
+		Parent: "Home_Sortie_Abstract",
+		PatternExpression: [
+			"Expedition_SelectFleet"
+		],
+		LinkList: [
+			"Expedition_SelectFleet_Back"
+		]
+	},
+	{
+		Name: "Factory_Abstract",
+		Memo: "",
+		Parent: "Home_Sub_Abstract",
+		PatternExpression: [
+			"Factory"
+		],
+		LinkList: [
+			"Organize_FromMenu",
+			"Supply_FromMenu",
+			"Refit_FromMenu",
+			"Docking_FromMenu"
+		]
+	},
+	{
+		Name: "Factory_Construction_Abstract",
+		Memo: "",
+		Parent: "Home_Sub_Abstract",
+		PatternExpression: [
+			"Factory_Construction"
+		],
+		LinkList: [
+			"Factory_Construction_Back"
+		]
+	},
+	{
+		Name: "Factory_Construction_Instant",
+		Memo: "",
+		PatternExpression: [
+			"Factory_Construction_Instant"
+		],
+		LinkList: [
+			"Factory_Construction_Instant_Back"
+		]
+	},
+	{
+		Name: "Factory_Construction_LargeShip",
+		Memo: "",
+		Parent: "Factory_Construction_Abstract",
+		PatternExpression: [
+			"Factory_Construction_LargeShip"
+		],
+		LinkList: [
+			"Factory_Construction_LargeShipToRegular"
+		]
+	},
+	{
+		Name: "Factory_Construction_Regular",
+		Memo: "",
+		Parent: "Factory_Construction_Abstract",
+		PatternExpression: [
+			"Factory_Construction_Regular"
+		],
+		LinkList: [
+			"Factory_Construction_RegularToWarning"
+		]
+	},
+	{
+		Name: "Factory_Construction_Warning",
+		Memo: "",
+		PatternExpression: [
+			"Factory_Construction_Warning"
+		],
+		LinkList: [
+			"Factory_Construction_Warning_Back",
+			"Factory_Construction_WarningToLargeShip"
+		]
+	},
+	{
+		Name: "Factory_Development",
+		Memo: "",
+		Parent: "Factory_Abstract",
+		PatternExpression: [
+			"Factory_Development"
+		],
+		LinkList: [
+			"Factory_Development_Back"
+		]
+	},
+	{
+		Name: "Factory_ScrapShip_ShipSelector",
+		Memo: "",
+		Parent: "Factory_Abstract",
+		PatternExpression: [
+			"Factory_ScrapShip_ShipSelector"
+		],
+		LinkList: [
+			"Factory_ScrapShip_ShipSelector_Back"
+		]
+	},
+	{
+		Name: "Factory_SelectDockPurpose",
+		Memo: "",
+		Parent: "Factory_Abstract",
+		PatternExpression: [
+			"Factory_SelectDockPurpose"
+		],
+		LinkList: [
+			"Factory_SelectDockPurposeToScrapShip",
+			"Factory_SelectDockPurposeToDevelopment"
+		]
+	},
+	{
+		Name: "GameStart",
+		Memo: "不能使用背景图片判断，因为按钮才是最后出现的",
+		PatternExpression: [
+			"GameStart_Button_Normal",
+			"GameStart_Button_Highlighted",
+			"|"
+		],
+		LinkList: [
+			"GameStart_ToRoom"
+		]
+	},
+	{
+		Name: "Get",
+		Memo: "获得新舰船或新装备",
+		PatternExpression: [
+			"Get"
+		]
+	},
+	{
+		Name: "Home_CombinedFleetDisband",
+		Memo: "",
+		PatternExpression: [
+			"Home_CombinedFleetDisband"
+		],
+		LinkList: [
+			"Home_CombinedFleetDisband_Back"
+		]
+	},
+	{
+		Name: "Home_ExpeditionReturned_Bonus",
+		Memo: "等右下方出现图标后才能点击",
+		PatternExpression: [
+			"Home_ExpeditionReturned_Bonus",
+			"Home_ExpeditionReturned_ContinueMark",
+			"&"
+		],
+		LinkList: [
+			"Home_ExpeditionBonusToRoom"
+		]
+	},
+	{
+		Name: "Home_ExpeditionReturned_Flag",
+		Memo: "需要等左侧UI动画完全结束后才能继续操作",
+		PatternExpression: [
+			"Home_ExpeditionReturned_Flag_1",
+			"Home_ExpeditionReturned_Flag_2",
+			"|",
+			"Home_ExpeditionReturned_Flag_3",
+			"|",
+			"Home_SortieButton_Normal",
+			"&"
+		],
+		LinkList: [
+			"Home_ExpeditionFlagToRank"
+		]
+	},
+	{
+		Name: "Home_ExpeditionReturned_Rank",
+		Memo: "等右下方出现图标后才能点击",
+		PatternExpression: [
+			"Home_ExpeditionReturned_Rank",
+			"Home_ExpeditionReturned_ContinueMark",
+			"&"
+		],
+		LinkList: [
+			"Home_ExpeditionRankToBonus"
+		]
+	},
+	{
+		Name: "Home_FriendFleet",
+		Memo: "",
+		PatternExpression: [
+			"Home_FriendFleet"
+		],
+		LinkList: [
+			"Home_FriendFleet_Back"
+		]
+	},
+	{
+		Name: "Home_GetReward",
+		Memo: "",
+		PatternExpression: [
+			"Quest_Dark_Title",
+			"!",
+			"GetReward",
+			"&"
+		],
+		LinkList: [
+			"Home_GetReward_Back"
+		]
+	},
+	{
+		Name: "Home_Room",
+		Memo: "母港，提督室。可以直接到达各个功能",
+		PatternExpression: [
+			"Home_ExpeditionReturned_Flag_1",
+			"Home_ExpeditionReturned_Flag_2",
+			"|",
+			"Home_ExpeditionReturned_Flag_3",
+			"|",
+			"!",
+			"Home_SortieButton_Normal",
+			"Home_OrganizeButton_Normal",
+			"|",
+			"Home_SupplyButton_Normal",
+			"|",
+			"Home_DockingButton_Normal",
+			"|",
+			"&"
+		],
+		LinkList: [
+			"Home_RoomToSortie",
+			"Home_RoomToOrganize",
+			"Home_RoomToSupply",
+			"Home_RoomToDocking",
+			"Home_RoomToFactory",
+			"Home_RoomToRefit",
+			"Home_RoomToFriendFleet",
+			"Quest_FromHome"
+		]
+	},
+	{
+		Name: "Home_Sortie",
+		Memo: "",
+		Parent: "Home_Sub_Abstract",
+		PatternExpression: [
+			"Home_Sortie"
+		],
+		LinkList: [
+			"Home_Sortie_ToSortie",
+			"Home_Sortie_ToExercise",
+			"Home_Sortie_ToExpedition"
+		]
+	},
+	{
+		Name: "Home_Sortie_Abstract",
+		Memo: "显示左侧菜单，但又不是其中任意一个功能的时候。判断方式比较低效",
+		Parent: "Home_Sub_Abstract",
+		PatternExpression: [
+			"Organize",
+			"Supply",
+			"|",
+			"Refit",
+			"|",
+			"Docking",
+			"|",
+			"Factory",
+			"|",
+			"!"
+		],
+		LinkList: [
+			"Organize_FromMenu",
+			"Supply_FromMenu",
+			"Refit_FromMenu",
+			"Docking_FromMenu",
+			"Factory_FromMenu"
+		]
+	},
+	{
+		Name: "Home_Sub_Abstract",
+		Memo: "所有左侧有各个功能按钮的页面",
+		PatternExpression: [
+			"Home_Sub"
+		],
+		LinkList: [
+			"Home_FromLeftTop",
+			"Home_FromMenu",
+			"Quest_FromHome"
+		]
+	},
+	{
+		Name: "Maintenance",
+		Memo: "",
+		PatternExpression: [
+			"Maintenance"
+		]
+	},
+	{
+		Name: "NetworkError",
+		Memo: "",
+		PatternExpression: [
+			"NetworkError"
+		]
+	},
+	{
+		Name: "Organize_Abstract",
+		Memo: "",
+		Parent: "Home_Sub_Abstract",
+		PatternExpression: [
+			"Organize"
+		],
+		LinkList: [
+			"Supply_FromMenu",
+			"Refit_FromMenu",
+			"Docking_FromMenu",
+			"Factory_FromMenu"
+		]
+	},
+	{
+		Name: "Organize_CombinedFleet_Allowed_Abstract",
+		Memo: "为防止Organize_CombinedFleet_CarrierTaskForce_Allowed在出击过程中误判而增加",
+		PatternExpression: [
+			"Organize_CombinedFleet_Allowed"
+		],
+		LinkList: [
+			"Organize_CombinedFleet_Allowed_Back"
+		]
+	},
+	{
+		Name: "Organize_CombinedFleet_CarrierTaskForce_Allowed",
+		Memo: "",
+		Parent: "Organize_CombinedFleet_Allowed_Abstract",
+		PatternExpression: [
+			"Organize_CombinedFleet_CarrierTaskForce_Allowed"
+		]
+	},
+	{
+		Name: "Organize_CombinedFleet_CarrierTaskForce_NotAllowed",
+		Memo: "",
+		Parent: "Organize_CombinedFleet_NotAllowed_Abstract",
+		PatternExpression: [
+			"Organize_CombinedFleet_CarrierTaskForce_NotAllowed"
+		]
+	},
+	{
+		Name: "Organize_CombinedFleet_NotAllowed_Abstract",
+		Memo: "",
+		PatternExpression: [
+			"Organize_CombinedFleet_NotAllowed"
+		],
+		LinkList: [
+			"Organize_CombinedFleet_NotAllowed_Back"
+		]
+	},
+	{
+		Name: "Organize_CombinedFleet_SelectType",
+		Memo: "",
+		PatternExpression: [
+			"Organize_CombinedFleet_SelectType"
+		],
+		LinkList: [
+			"Organize_CombinedFleet_SelectType_Back"
+		]
+	},
+	{
+		Name: "Organize_CombinedFleet_SurfaceTaskForce_Allowed",
+		Memo: "",
+		Parent: "Organize_CombinedFleet_Allowed_Abstract",
+		PatternExpression: [
+			"Organize_CombinedFleet_SurfaceTaskForce_Allowed"
+		]
+	},
+	{
+		Name: "Organize_CombinedFleet_SurfaceTaskForce_NotAllowed",
+		Memo: "",
+		Parent: "Organize_CombinedFleet_NotAllowed_Abstract",
+		PatternExpression: [
+			"Organize_CombinedFleet_SurfaceTaskForce_NotAllowed"
+		]
+	},
+	{
+		Name: "Organize_CombinedFleet_TransportEscortFleet_Allowed",
+		Memo: "",
+		Parent: "Organize_CombinedFleet_Allowed_Abstract",
+		PatternExpression: [
+			"Organize_CombinedFleet_TransportEscortFleet_Allowed"
+		]
+	},
+	{
+		Name: "Organize_CombinedFleet_TransportEscortFleet_NotAllowed",
+		Memo: "",
+		Parent: "Organize_CombinedFleet_NotAllowed_Abstract",
+		PatternExpression: [
+			"Organize_CombinedFleet_TransportEscortFleet_NotAllowed"
+		]
+	},
+	{
+		Name: "Organize_Confirm",
+		Memo: "",
+		Parent: "Organize_Abstract",
+		PatternExpression: [
+			"Organize_Confirm"
+		],
+		LinkList: [
+			"Organize_Confirm_Back"
+		]
+	},
+	{
+		Name: "Organize_Fleet1_Abstract",
+		Memo: "",
+		Parent: "Organize_SelectFleet_Abstract",
+		PatternExpression: [
+			"Organize_Fleet1_Seleted"
+		]
+	},
+	{
+		Name: "Organize_Fleet1_Expand",
+		Memo: "",
+		Parent: "Organize_Fleet1_Abstract",
+		PatternExpression: [
+			"Organize_Expand"
+		],
+		LinkList: [
+			"Organize_Fleet1_ExpandToFleet2Expand",
+			"Organize_Fleet1_ExpandToFleet3Expand",
+			"Organize_Fleet1_ExpandToFleet4Expand",
+			"Organize_Fleet1_ExpandToRecord",
+			"Organize_Fleet1_ExpandToSelectShip"
+		]
+	},
+	{
+		Name: "Organize_Fleet1_Record",
+		Memo: "",
+		Parent: "Organize_Fleet1_Abstract",
+		PatternExpression: [
+			"Organize_Record"
+		],
+		LinkList: [
+			"Organize_Fleet1_RecordToExpand",
+			"Organize_Fleet1_RecordToFleet2Record",
+			"Organize_Fleet1_RecordToFleet3Record",
+			"Organize_Fleet1_RecordToFleet4Record",
+			"Organize_Fleet1_RecordToSelectShip"
+		]
+	},
+	{
+		Name: "Organize_Fleet1_SelectShip",
+		Memo: "",
+		Parent: "Organize_Fleet1_Abstract",
+		PatternExpression: [
+			"Organize_Record",
+			"!",
+			"Organize_Expand",
+			"!",
+			"&"
+		],
+		LinkList: [
+			"Organize_Fleet1_SelectShipToExpand",
+			"Organize_Fleet1_SelectShipToFleet2SelectShip",
+			"Organize_Fleet1_SelectShipToFleet3SelectShip",
+			"Organize_Fleet1_SelectShipToFleet4SelectShip",
+			"Organize_Fleet1_SelectShipToRecord"
+		]
+	},
+	{
+		Name: "Organize_Fleet2_Abstract",
+		Memo: "",
+		Parent: "Organize_SelectFleet_Abstract",
+		PatternExpression: [
+			"Organize_Fleet2_Seleted"
+		]
+	},
+	{
+		Name: "Organize_Fleet2_Expand",
+		Memo: "",
+		Parent: "Organize_Fleet2_Abstract",
+		PatternExpression: [
+			"Organize_Expand"
+		],
+		LinkList: [
+			"Organize_Fleet2_ExpandToFleet1Expand",
+			"Organize_Fleet2_ExpandToFleet3Expand",
+			"Organize_Fleet2_ExpandToFleet4Expand",
+			"Organize_Fleet2_ExpandToRecord",
+			"Organize_Fleet2_ExpandToSelectShip"
+		]
+	},
+	{
+		Name: "Organize_Fleet2_Record",
+		Memo: "",
+		Parent: "Organize_Fleet2_Abstract",
+		PatternExpression: [
+			"Organize_Record"
+		],
+		LinkList: [
+			"Organize_Fleet2_RecordToExpand",
+			"Organize_Fleet2_RecordToFleet1Record",
+			"Organize_Fleet2_RecordToFleet3Record",
+			"Organize_Fleet2_RecordToFleet4Record",
+			"Organize_Fleet2_RecordToSelectShip"
+		]
+	},
+	{
+		Name: "Organize_Fleet2_SelectShip",
+		Memo: "",
+		Parent: "Organize_Fleet2_Abstract",
+		PatternExpression: [
+			"Organize_Record",
+			"!",
+			"Organize_Expand",
+			"!",
+			"&"
+		],
+		LinkList: [
+			"Organize_Fleet2_SelectShipToExpand",
+			"Organize_Fleet2_SelectShipToFleet1SelectShip",
+			"Organize_Fleet2_SelectShipToFleet3SelectShip",
+			"Organize_Fleet2_SelectShipToFleet4SelectShip",
+			"Organize_Fleet2_SelectShipToRecord"
+		]
+	},
+	{
+		Name: "Organize_Fleet3_Abstract",
+		Memo: "",
+		Parent: "Organize_SelectFleet_Abstract",
+		PatternExpression: [
+			"Organize_Fleet3_Seleted"
+		]
+	},
+	{
+		Name: "Organize_Fleet3_Expand",
+		Memo: "",
+		Parent: "Organize_Fleet3_Abstract",
+		PatternExpression: [
+			"Organize_Expand"
+		],
+		LinkList: [
+			"Organize_Fleet3_ExpandToFleet1Expand",
+			"Organize_Fleet3_ExpandToFleet2Expand",
+			"Organize_Fleet3_ExpandToFleet4Expand",
+			"Organize_Fleet3_ExpandToRecord",
+			"Organize_Fleet3_ExpandToSelectShip"
+		]
+	},
+	{
+		Name: "Organize_Fleet3_Record",
+		Memo: "",
+		Parent: "Organize_Fleet3_Abstract",
+		PatternExpression: [
+			"Organize_Record"
+		],
+		LinkList: [
+			"Organize_Fleet3_RecordToExpand",
+			"Organize_Fleet3_RecordToFleet1Record",
+			"Organize_Fleet3_RecordToFleet2Record",
+			"Organize_Fleet3_RecordToFleet4Record",
+			"Organize_Fleet3_RecordToSelectShip"
+		]
+	},
+	{
+		Name: "Organize_Fleet3_SelectShip",
+		Memo: "",
+		Parent: "Organize_Fleet3_Abstract",
+		PatternExpression: [
+			"Organize_Record",
+			"!",
+			"Organize_Expand",
+			"!",
+			"&"
+		],
+		LinkList: [
+			"Organize_Fleet3_SelectShipToExpand",
+			"Organize_Fleet3_SelectShipToFleet1SelectShip",
+			"Organize_Fleet3_SelectShipToFleet2SelectShip",
+			"Organize_Fleet3_SelectShipToFleet4SelectShip",
+			"Organize_Fleet3_SelectShipToRecord"
+		]
+	},
+	{
+		Name: "Organize_Fleet4_Abstract",
+		Memo: "因为第4舰队图标会被烟雾影响，只能用排除法判断",
+		Parent: "Organize_SelectFleet_Abstract",
+		PatternExpression: [
+			"Organize_Fleet1_Seleted",
+			"!",
+			"Organize_Fleet2_Seleted",
+			"!",
+			"Organize_Fleet3_Seleted",
+			"!",
+			"&",
+			"&"
+		]
+	},
+	{
+		Name: "Organize_Fleet4_Expand",
+		Memo: "",
+		Parent: "Organize_Fleet4_Abstract",
+		PatternExpression: [
+			"Organize_Expand"
+		],
+		LinkList: [
+			"Organize_Fleet4_ExpandToFleet1Expand",
+			"Organize_Fleet4_ExpandToFleet2Expand",
+			"Organize_Fleet4_ExpandToFleet3Expand",
+			"Organize_Fleet4_ExpandToRecord",
+			"Organize_Fleet4_ExpandToSelectShip"
+		]
+	},
+	{
+		Name: "Organize_Fleet4_Record",
+		Memo: "",
+		Parent: "Organize_Fleet4_Abstract",
+		PatternExpression: [
+			"Organize_Record"
+		],
+		LinkList: [
+			"Organize_Fleet4_RecordToExpand",
+			"Organize_Fleet4_RecordToFleet1Record",
+			"Organize_Fleet4_RecordToFleet2Record",
+			"Organize_Fleet4_RecordToFleet3Record",
+			"Organize_Fleet4_RecordToSelectShip"
+		]
+	},
+	{
+		Name: "Organize_Fleet4_SelectShip",
+		Memo: "",
+		Parent: "Organize_Fleet4_Abstract",
+		PatternExpression: [
+			"Organize_Record",
+			"!",
+			"Organize_Expand",
+			"!",
+			"&"
+		],
+		LinkList: [
+			"Organize_Fleet4_SelectShipToExpand",
+			"Organize_Fleet4_SelectShipToFleet1SelectShip",
+			"Organize_Fleet4_SelectShipToFleet2SelectShip",
+			"Organize_Fleet4_SelectShipToFleet3SelectShip",
+			"Organize_Fleet4_SelectShipToRecord"
+		]
+	},
+	{
+		Name: "Organize_SelectFleet_Abstract",
+		Memo: "",
+		Parent: "Organize_Abstract",
+		PatternExpression: [
+			"Organize_SelectFleet"
+		]
+	},
+	{
+		Name: "Organize_ShipSelector",
+		Memo: "",
+		Parent: "Organize_Abstract",
+		PatternExpression: [
+			"Organize_ShipSelector"
+		],
+		LinkList: [
+			"Organize_ShipSelector_Back"
+		]
+	},
+	{
+		Name: "Quest_GetReward",
+		Memo: "",
+		Parent: "Quest_GetReward_Abstract",
+		PatternExpression: [
+			"GetReward"
+		],
+		LinkList: [
+			"Quest_GetReward_Back"
+		]
+	},
+	{
+		Name: "Quest_GetReward_Abstract",
+		Memo: "",
+		PatternExpression: [
+			"Quest_Dark_Title",
+			"Quest_Dark_Steady_A",
+			"Quest_Dark_Steady_B",
+			"|",
+			"&"
+		]
+	},
+	{
+		Name: "Quest_Normal_Abstract",
+		Memo: "",
+		PatternExpression: [
+			"Quest_Normal_Title",
+			"Quest_Normal_Steady",
+			"&"
+		]
+	},
+	{
+		Name: "Quest_Ooyodo",
+		Memo: "显示大淀。因为大淀可能换衣服，所以这里不直接判断，但由于大淀有渐入渐出动画，所以会有潜在的过早判断成功的问题。由于渐入动画是从下到上的，所以只用偏上方来判断更合适，加上下半部分的话由于短路效果可能会过早判断成功。",
+		Parent: "Quest_Normal_Abstract",
+		PatternExpression: [
+			"Quest_Ooyodo_NotShowing_Top_1",
+			"Quest_Ooyodo_NotShowing_Top_2",
+			"|",
+			"!"
+		],
+		LinkList: [
+			"Quest_Ooyodo_Confirm"
+		]
+	},
+	{
+		Name: "Quest_SelectReward_2Items",
+		Memo: "",
+		Parent: "Quest_SelectReward_Abstract",
+		PatternExpression: [
+			"Quest_SelectReward_2Items"
+		]
+	},
+	{
+		Name: "Quest_SelectReward_3Items",
+		Memo: "",
+		Parent: "Quest_SelectReward_Abstract",
+		PatternExpression: [
+			"Quest_SelectReward_3Items"
+		]
+	},
+	{
+		Name: "Quest_SelectReward_5Ships",
+		Memo: "",
+		Parent: "Quest_SelectReward_Abstract",
+		PatternExpression: [
+			"Quest_SelectReward_5Ships"
+		]
+	},
+	{
+		Name: "Quest_SelectReward_Abstract",
+		Memo: "",
+		PatternExpression: [
+			"Quest_Tint_Title"
+		]
+	},
+	{
+		Name: "Quest_SelectReward_Confirm",
+		Memo: "",
+		Parent: "Quest_SelectReward_Abstract",
+		PatternExpression: [
+			"Quest_SelectReward_Confirm"
+		],
+		LinkList: [
+			"Quest_SelectReward_Confirm_Back"
+		]
+	},
+	{
+		Name: "Quest_TypeFilter_Abstract",
+		Memo: "区分开显示大淀的情况",
+		Parent: "Quest_Normal_Abstract",
+		PatternExpression: [
+			"Quest_Ooyodo_NotShowing_Bottom",
+			"Quest_Ooyodo_NotShowing_Top_1",
+			"Quest_Ooyodo_NotShowing_Top_2",
+			"|",
+			"&"
+		],
+		LinkList: [
+			"Home_FromLeftTop",
+			"Quest_TypeFilter_Back"
+		]
+	},
+	{
+		Name: "Quest_TypeFilter_All",
+		Memo: "",
+		Parent: "Quest_TypeFilter_Abstract",
+		PatternExpression: [
+			"Quest_TypeFilter_All"
+		],
+		LinkList: [
+			"Quest_TypeFilter_ToCurrent",
+			"Quest_TypeFilter_ToDaily",
+			"Quest_TypeFilter_ToWeekly",
+			"Quest_TypeFilter_ToMonthly",
+			"Quest_TypeFilter_ToOnce",
+			"Quest_TypeFilter_ToOthers"
+		]
+	},
+	{
+		Name: "Quest_TypeFilter_Current",
+		Memo: "",
+		Parent: "Quest_TypeFilter_Abstract",
+		PatternExpression: [
+			"Quest_TypeFilter_Current"
+		],
+		LinkList: [
+			"Quest_TypeFilter_ToAll",
+			"Quest_TypeFilter_ToDaily",
+			"Quest_TypeFilter_ToWeekly",
+			"Quest_TypeFilter_ToMonthly",
+			"Quest_TypeFilter_ToOnce",
+			"Quest_TypeFilter_ToOthers"
+		]
+	},
+	{
+		Name: "Quest_TypeFilter_Daily",
+		Memo: "",
+		Parent: "Quest_TypeFilter_Abstract",
+		PatternExpression: [
+			"Quest_TypeFilter_Daily"
+		],
+		LinkList: [
+			"Quest_TypeFilter_ToAll",
+			"Quest_TypeFilter_ToCurrent",
+			"Quest_TypeFilter_ToWeekly",
+			"Quest_TypeFilter_ToMonthly",
+			"Quest_TypeFilter_ToOnce",
+			"Quest_TypeFilter_ToOthers"
+		]
+	},
+	{
+		Name: "Quest_TypeFilter_Monthly",
+		Memo: "",
+		Parent: "Quest_TypeFilter_Abstract",
+		PatternExpression: [
+			"Quest_TypeFilter_Monthly"
+		],
+		LinkList: [
+			"Quest_TypeFilter_ToAll",
+			"Quest_TypeFilter_ToCurrent",
+			"Quest_TypeFilter_ToDaily",
+			"Quest_TypeFilter_ToWeekly",
+			"Quest_TypeFilter_ToOnce",
+			"Quest_TypeFilter_ToOthers"
+		]
+	},
+	{
+		Name: "Quest_TypeFilter_Once",
+		Memo: "",
+		Parent: "Quest_TypeFilter_Abstract",
+		PatternExpression: [
+			"Quest_TypeFilter_Once"
+		],
+		LinkList: [
+			"Quest_TypeFilter_ToAll",
+			"Quest_TypeFilter_ToCurrent",
+			"Quest_TypeFilter_ToDaily",
+			"Quest_TypeFilter_ToWeekly",
+			"Quest_TypeFilter_ToMonthly",
+			"Quest_TypeFilter_ToOthers"
+		]
+	},
+	{
+		Name: "Quest_TypeFilter_Others",
+		Memo: "",
+		Parent: "Quest_TypeFilter_Abstract",
+		PatternExpression: [
+			"Quest_TypeFilter_Others"
+		],
+		LinkList: [
+			"Quest_TypeFilter_ToAll",
+			"Quest_TypeFilter_ToCurrent",
+			"Quest_TypeFilter_ToDaily",
+			"Quest_TypeFilter_ToWeekly",
+			"Quest_TypeFilter_ToMonthly",
+			"Quest_TypeFilter_ToOnce"
+		]
+	},
+	{
+		Name: "Quest_TypeFilter_Weekly",
+		Memo: "",
+		Parent: "Quest_TypeFilter_Abstract",
+		PatternExpression: [
+			"Quest_TypeFilter_Weekly"
+		],
+		LinkList: [
+			"Quest_TypeFilter_ToAll",
+			"Quest_TypeFilter_ToCurrent",
+			"Quest_TypeFilter_ToDaily",
+			"Quest_TypeFilter_ToMonthly",
+			"Quest_TypeFilter_ToOnce",
+			"Quest_TypeFilter_ToOthers"
+		]
+	},
+	{
+		Name: "Refit_Abstract",
+		Memo: "",
+		Parent: "Home_Sub_Abstract",
+		PatternExpression: [
+			"Refit"
+		],
+		LinkList: [
+			"Organize_FromMenu",
+			"Supply_FromMenu",
+			"Docking_FromMenu",
+			"Factory_FromMenu"
+		]
+	},
+	{
+		Name: "Refit_Confirm",
+		Memo: "",
+		Parent: "Refit_Abstract",
+		PatternExpression: [
+			"Refit_Confirm"
+		],
+		LinkList: [
+			"Refit_Confirm_Back"
+		]
+	},
+	{
+		Name: "Refit_Confirm_Confirm",
+		Memo: "从其他船上拆装备的确认画面",
+		PatternExpression: [
+			"Refit_Confirm_Confirm"
+		],
+		LinkList: [
+			"Refit_Confirm_Confirm_Back"
+		]
+	},
+	{
+		Name: "Refit_EquipmentSelector",
+		Memo: "",
+		Parent: "Refit_Abstract",
+		PatternExpression: [
+			"Refit_EquipmentSelector"
+		],
+		LinkList: [
+			"Refit_EquipmentSelector_Back"
+		]
+	},
+	{
+		Name: "Refit_Fleet1",
+		Memo: "",
+		Parent: "Refit_SelectShip_Abstract",
+		PatternExpression: [
+			"Refit_Fleet2_Selected",
+			"!",
+			"Refit_Fleet3_Selected",
+			"!",
+			"Refit_Fleet4_Selected",
+			"!",
+			"Refit_FleetOther_Selected",
+			"!",
+			"&",
+			"&",
+			"&"
+		],
+		LinkList: [
+			"Refit_ToFleet2",
+			"Refit_ToFleet3",
+			"Refit_ToFleet4",
+			"Refit_ToFleetOther"
+		]
+	},
+	{
+		Name: "Refit_Fleet2",
+		Memo: "",
+		Parent: "Refit_SelectShip_Abstract",
+		PatternExpression: [
+			"Refit_Fleet2_Selected"
+		],
+		LinkList: [
+			"Refit_ToFleet1",
+			"Refit_ToFleet3",
+			"Refit_ToFleet4",
+			"Refit_ToFleetOther"
+		]
+	},
+	{
+		Name: "Refit_Fleet3",
+		Memo: "",
+		Parent: "Refit_SelectShip_Abstract",
+		PatternExpression: [
+			"Refit_Fleet3_Selected"
+		],
+		LinkList: [
+			"Refit_ToFleet1",
+			"Refit_ToFleet2",
+			"Refit_ToFleet4",
+			"Refit_ToFleetOther"
+		]
+	},
+	{
+		Name: "Refit_Fleet4",
+		Memo: "",
+		Parent: "Refit_SelectShip_Abstract",
+		PatternExpression: [
+			"Refit_Fleet4_Selected"
+		],
+		LinkList: [
+			"Refit_ToFleet1",
+			"Refit_ToFleet2",
+			"Refit_ToFleet3",
+			"Refit_ToFleetOther"
+		]
+	},
+	{
+		Name: "Refit_FleetOther",
+		Memo: "",
+		Parent: "Refit_SelectShip_Abstract",
+		PatternExpression: [
+			"Refit_FleetOther_Selected"
+		],
+		LinkList: [
+			"Refit_ToFleet1",
+			"Refit_ToFleet2",
+			"Refit_ToFleet3",
+			"Refit_ToFleet4"
+		]
+	},
+	{
+		Name: "Refit_SelectShip_Abstract",
+		Memo: "显示“舰船选择”的画面",
+		Parent: "Refit_Abstract",
+		PatternExpression: [
+			"Refit_SelectShip"
+		]
+	},
+	{
+		Name: "Sortie_Advance",
+		Memo: "",
+		PatternExpression: [
+			"Sortie_Advance"
+		]
+	},
+	{
+		Name: "Sortie_AreaClear_BonusSelection2",
+		Memo: "",
+		PatternExpression: [
+			"Sortie_AreaClear_BonusSelection2"
+		]
+	},
+	{
+		Name: "Sortie_Battle_Day",
+		Memo: "设置这个页面是为了减少出击时的计算量",
+		PatternExpression: [
+			"Sortie_Battle_Day"
+		]
+	},
+	{
+		Name: "Sortie_Battle_End",
+		Memo: "设置这个页面是为了减少出击时的计算量",
+		PatternExpression: [
+			"Sortie_Battle_End",
+			"Sortie_EndPoint_2",
+			"!",
+			"&"
+		]
+	},
+	{
+		Name: "Sortie_Battle_Night",
+		Memo: "设置这个页面是为了减少出击时的计算量",
+		PatternExpression: [
+			"Sortie_Battle_Night"
+		]
+	},
+	{
+		Name: "Sortie_Battle_Start",
+		Memo: "设置这个页面是为了减少出击时的计算量",
+		PatternExpression: [
+			"Sortie_Battle_Start"
+		]
+	},
+	{
+		Name: "Sortie_Battle_Wait",
+		Memo: "设置这个页面是为了减少出击时的计算量",
+		PatternExpression: [
+			"Sortie_Battle_Wait"
+		]
+	},
+	{
+		Name: "Sortie_Boss",
+		Memo: "",
+		PatternExpression: [
+			"Sortie_Boss"
+		]
+	},
+	{
+		Name: "Sortie_Compass",
+		Memo: "",
+		Parent: "Sortie_Compass_Abstract",
+		PatternExpression: [
+			"Sortie_Compass"
+		]
+	},
+	{
+		Name: "Sortie_Compass_Abstract",
+		Memo: "设置这个页面是为了减少出击时的计算量",
+		PatternExpression: [
+			"Sortie_Compass_Dialog"
+		]
+	},
+	{
+		Name: "Sortie_Detail",
+		Memo: "",
+		Parent: "Home_Sub_Abstract",
+		PatternExpression: [
+			"Sortie_Detail"
+		],
+		LinkList: [
+			"Sortie_Detail_Back"
+		]
+	},
+	{
+		Name: "Sortie_EndPoint",
+		Memo: "出击结束",
+		PatternExpression: [
+			"Sortie_EndPoint_1",
+			"Sortie_EndPoint_2",
+			"|"
+		],
+		LinkList: [
+			"Sortie_ToHome"
+		]
+	},
+	{
+		Name: "Sortie_EscortRetreat",
+		Memo: "",
+		PatternExpression: [
+			"Sortie_EscortRetreat"
+		]
+	},
+	{
+		Name: "Sortie_EventMapClear",
+		Memo: "",
+		PatternExpression: [
+			"Sortie_EventMapClear"
+		]
+	},
+	{
+		Name: "Sortie_EventPhaseClear",
+		Memo: "",
+		PatternExpression: [
+			"Sortie_EventPhaseClear"
+		]
+	},
+	{
+		Name: "Sortie_FlagShipHeavilyDamaged_DamageControl",
+		Memo: "",
+		PatternExpression: [
+			"Sortie_FlagShipHeavilyDamaged_DamageControl"
+		]
+	},
+	{
+		Name: "Sortie_FlagShipHeavilyDamaged_Return",
+		Memo: "",
+		PatternExpression: [
+			"Sortie_FlagShipHeavilyDamaged_Return"
+		],
+		LinkList: [
+			"Sortie_ToHome"
+		]
+	},
+	{
+		Name: "Sortie_Fleet1",
+		Memo: "",
+		Parent: "Home_Sub_Abstract",
+		PatternExpression: [
+			"Sortie_Fleet1_Selected"
+		],
+		LinkList: [
+			"Sortie_ToFleet2",
+			"Sortie_ToFleet3",
+			"Sortie_ToFleet4"
+		]
+	},
+	{
+		Name: "Sortie_Fleet2",
+		Memo: "",
+		Parent: "Home_Sub_Abstract",
+		PatternExpression: [
+			"Sortie_Fleet2_Selected"
+		],
+		LinkList: [
+			"Sortie_ToFleet1",
+			"Sortie_ToFleet3",
+			"Sortie_ToFleet4"
+		]
+	},
+	{
+		Name: "Sortie_Fleet3",
+		Memo: "",
+		Parent: "Home_Sub_Abstract",
+		PatternExpression: [
+			"Sortie_Fleet3_Selected"
+		],
+		LinkList: [
+			"Sortie_ToFleet1",
+			"Sortie_ToFleet2",
+			"Sortie_ToFleet4"
+		]
+	},
+	{
+		Name: "Sortie_Fleet4",
+		Memo: "",
+		Parent: "Home_Sub_Abstract",
+		PatternExpression: [
+			"Sortie_Fleet4_Selected"
+		],
+		LinkList: [
+			"Sortie_ToFleet1",
+			"Sortie_ToFleet2",
+			"Sortie_ToFleet3"
+		]
+	},
+	{
+		Name: "Sortie_Formation_Abstract",
+		Memo: "bilingual fix 2026-12-26: match text-free formation dot patterns instead of JP dialog text",
+		Parent: "Sortie_Map_Abstract",
+		PatternExpression: [
+			"Sortie_Formation_Six_NoAlert",
+			"Sortie_Formation_Six_Alert",
+			"|",
+			"Sortie_Formation_Seven_Alert",
+			"|",
+			"Sortie_Formation_Combined",
+			"|"
+		]
+	},
+	{
+		Name: "Sortie_Formation_Combined",
+		Memo: "",
+		Parent: "Sortie_Formation_Abstract",
+		PatternExpression: [
+			"Sortie_Formation_Combined",
+			"Sortie_Formation_Combined_Diamond",
+			"&",
+			"Sortie_Formation_Combined_Battle",
+			"&"
+		]
+	},
+	{
+		Name: "Sortie_Formation_Combined_NoDiamond",
+		Memo: "",
+		Parent: "Sortie_Formation_Abstract",
+		PatternExpression: [
+			"Sortie_Formation_Combined",
+			"Sortie_Formation_Combined_Diamond",
+			"!",
+			"Sortie_Formation_Combined_Battle",
+			"&",
+			"&"
+		]
+	},
+	{
+		Name: "Sortie_Formation_Combined_NoDiamond_NoBattle",
+		Memo: "",
+		Parent: "Sortie_Formation_Abstract",
+		PatternExpression: [
+			"Sortie_Formation_Combined",
+			"Sortie_Formation_Combined_Diamond",
+			"!",
+			"Sortie_Formation_Combined_Battle",
+			"!",
+			"&",
+			"&"
+		]
+	},
+	{
+		Name: "Sortie_Formation_Seven",
+		Memo: "7船出击的时候所有阵型都存在，所以只有这一种页面",
+		Parent: "Sortie_Formation_Abstract",
+		PatternExpression: [
+			"Sortie_Formation_Seven_Alert"
+		]
+	},
+	{
+		Name: "Sortie_Formation_Six_Alert_Abstract",
+		Memo: "",
+		Parent: "Sortie_Formation_Abstract",
+		PatternExpression: [
+			"Sortie_Formation_Six_Alert"
+		]
+	},
+	{
+		Name: "Sortie_Formation_Six_Alert_Diamond",
+		Memo: "",
+		Parent: "Sortie_Formation_Six_Alert_Abstract",
+		PatternExpression: [
+			"Sortie_Formation_Six_Diamond"
+		]
+	},
+	{
+		Name: "Sortie_Formation_Six_Alert_NoDiamond",
+		Memo: "",
+		Parent: "Sortie_Formation_Six_Alert_Abstract",
+		PatternExpression: [
+			"Sortie_Formation_Six_Diamond",
+			"!"
+		]
+	},
+	{
+		Name: "Sortie_Formation_Six_NoAlert_Abstract",
+		Memo: "",
+		Parent: "Sortie_Formation_Abstract",
+		PatternExpression: [
+			"Sortie_Formation_Six_NoAlert"
+		]
+	},
+	{
+		Name: "Sortie_Formation_Six_NoAlert_Diamond",
+		Memo: "",
+		Parent: "Sortie_Formation_Six_NoAlert_Abstract",
+		PatternExpression: [
+			"Sortie_Formation_Six_Diamond"
+		]
+	},
+	{
+		Name: "Sortie_Formation_Six_NoAlert_NoDiamond",
+		Memo: "",
+		Parent: "Sortie_Formation_Six_NoAlert_Abstract",
+		PatternExpression: [
+			"Sortie_Formation_Six_Diamond",
+			"!"
+		]
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_AircraftSelector",
+		Memo: "",
+		Parent: "Home_Sub_Abstract",
+		PatternExpression: [
+			"Sortie_LandBasedAirCorps_AircraftSelector"
+		],
+		LinkList: [
+			"Sortie_LandBasedAirCorps_AircraftSelector_Back"
+		]
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Confirm",
+		Memo: "",
+		Parent: "Home_Sub_Abstract",
+		PatternExpression: [
+			"Sortie_LandBasedAirCorps_Confirm"
+		],
+		LinkList: [
+			"Sortie_LandBasedAirCorps_Confirm_Back"
+		]
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Equipment_Abstract",
+		Memo: "",
+		Parent: "Home_Sub_Abstract",
+		PatternExpression: [
+			"Sortie_LandBasedAirCorps_Equipment"
+		],
+		LinkList: [
+			"Sortie_LandBasedAirCorps_Equipment_Back"
+		]
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Equipment_Corps1",
+		Memo: "",
+		Parent: "Sortie_LandBasedAirCorps_Equipment_Abstract",
+		PatternExpression: [
+			"Sortie_LandBasedAirCorps_Corps1_Selected"
+		],
+		LinkList: [
+			"Sortie_LandBasedAirCorps_Equipment_ToCorps2",
+			"Sortie_LandBasedAirCorps_Equipment_ToCorps3"
+		]
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Equipment_Corps2",
+		Memo: "",
+		Parent: "Sortie_LandBasedAirCorps_Equipment_Abstract",
+		PatternExpression: [
+			"Sortie_LandBasedAirCorps_Corps2_Selected"
+		],
+		LinkList: [
+			"Sortie_LandBasedAirCorps_Equipment_ToCorps1",
+			"Sortie_LandBasedAirCorps_Equipment_ToCorps3"
+		]
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Equipment_Corps3",
+		Memo: "",
+		Parent: "Sortie_LandBasedAirCorps_Equipment_Abstract",
+		PatternExpression: [
+			"Sortie_LandBasedAirCorps_Corps3_Selected"
+		],
+		LinkList: [
+			"Sortie_LandBasedAirCorps_Equipment_ToCorps1",
+			"Sortie_LandBasedAirCorps_Equipment_ToCorps2"
+		]
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Resupply",
+		Memo: "",
+		Parent: "Home_Sub_Abstract",
+		PatternExpression: [
+			"Sortie_LandBasedAirCorps_Resupply"
+		],
+		LinkList: [
+			"Sortie_LandBasedAirCorps_Resupply_Back"
+		]
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Send_Left_Abstract",
+		Memo: "",
+		Parent: "Sortie_Map_Abstract",
+		PatternExpression: [
+			"Sortie_LandBasedAirCorps_Send_Left"
+		]
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Send_Left_Corps1_Abstract",
+		Memo: "",
+		Parent: "Sortie_LandBasedAirCorps_Send_Left_Abstract",
+		PatternExpression: [
+			"Sortie_LandBasedAirCorps_Send_Left_Corps1"
+		]
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Send_Left_Corps1_Point1",
+		Memo: "",
+		Parent: "Sortie_LandBasedAirCorps_Send_Left_Corps1_Abstract",
+		PatternExpression: [
+			"Sortie_LandBasedAirCorps_Send_Left_Cancel",
+			"!",
+			"Sortie_LandBasedAirCorps_Send_Left_Ready",
+			"!",
+			"&"
+		]
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Send_Left_Corps1_Point2",
+		Memo: "",
+		Parent: "Sortie_LandBasedAirCorps_Send_Left_Corps1_Abstract",
+		PatternExpression: [
+			"Sortie_LandBasedAirCorps_Send_Left_Cancel",
+			"Sortie_LandBasedAirCorps_Send_Left_Ready",
+			"!",
+			"&"
+		]
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Send_Left_Corps1_Ready",
+		Memo: "",
+		Parent: "Sortie_LandBasedAirCorps_Send_Left_Corps1_Abstract",
+		PatternExpression: [
+			"Sortie_LandBasedAirCorps_Send_Left_Ready"
+		]
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Send_Left_Corps2_Abstract",
+		Memo: "",
+		Parent: "Sortie_LandBasedAirCorps_Send_Left_Abstract",
+		PatternExpression: [
+			"Sortie_LandBasedAirCorps_Send_Left_Corps2"
+		]
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Send_Left_Corps2_Point1",
+		Memo: "",
+		Parent: "Sortie_LandBasedAirCorps_Send_Left_Corps2_Abstract",
+		PatternExpression: [
+			"Sortie_LandBasedAirCorps_Send_Left_Cancel",
+			"!",
+			"Sortie_LandBasedAirCorps_Send_Left_Ready",
+			"!",
+			"&"
+		]
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Send_Left_Corps2_Point2",
+		Memo: "",
+		Parent: "Sortie_LandBasedAirCorps_Send_Left_Corps2_Abstract",
+		PatternExpression: [
+			"Sortie_LandBasedAirCorps_Send_Left_Cancel",
+			"Sortie_LandBasedAirCorps_Send_Left_Ready",
+			"!",
+			"&"
+		]
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Send_Left_Corps2_Ready",
+		Memo: "",
+		Parent: "Sortie_LandBasedAirCorps_Send_Left_Corps2_Abstract",
+		PatternExpression: [
+			"Sortie_LandBasedAirCorps_Send_Left_Ready"
+		]
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Send_Left_Corps3_Abstract",
+		Memo: "",
+		Parent: "Sortie_LandBasedAirCorps_Send_Left_Abstract",
+		PatternExpression: [
+			"Sortie_LandBasedAirCorps_Send_Left_Corps3"
+		]
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Send_Left_Corps3_Point1",
+		Memo: "",
+		Parent: "Sortie_LandBasedAirCorps_Send_Left_Corps3_Abstract",
+		PatternExpression: [
+			"Sortie_LandBasedAirCorps_Send_Left_Cancel",
+			"!",
+			"Sortie_LandBasedAirCorps_Send_Left_Ready",
+			"!",
+			"&"
+		]
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Send_Left_Corps3_Point2",
+		Memo: "",
+		Parent: "Sortie_LandBasedAirCorps_Send_Left_Corps3_Abstract",
+		PatternExpression: [
+			"Sortie_LandBasedAirCorps_Send_Left_Cancel",
+			"Sortie_LandBasedAirCorps_Send_Left_Ready",
+			"!",
+			"&"
+		]
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Send_Left_Corps3_Ready",
+		Memo: "",
+		Parent: "Sortie_LandBasedAirCorps_Send_Left_Corps3_Abstract",
+		PatternExpression: [
+			"Sortie_LandBasedAirCorps_Send_Left_Ready"
+		]
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Send_Right_Abstract",
+		Memo: "",
+		Parent: "Sortie_Map_Abstract",
+		PatternExpression: [
+			"Sortie_LandBasedAirCorps_Send_Right"
+		]
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Send_Right_Corps1_Abstract",
+		Memo: "",
+		Parent: "Sortie_LandBasedAirCorps_Send_Right_Abstract",
+		PatternExpression: [
+			"Sortie_LandBasedAirCorps_Send_Right_Corps1"
+		]
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Send_Right_Corps1_Point1",
+		Memo: "",
+		Parent: "Sortie_LandBasedAirCorps_Send_Right_Corps1_Abstract",
+		PatternExpression: [
+			"Sortie_LandBasedAirCorps_Send_Right_Cancel",
+			"!",
+			"Sortie_LandBasedAirCorps_Send_Right_Ready",
+			"!",
+			"&"
+		]
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Send_Right_Corps1_Point2",
+		Memo: "",
+		Parent: "Sortie_LandBasedAirCorps_Send_Right_Corps1_Abstract",
+		PatternExpression: [
+			"Sortie_LandBasedAirCorps_Send_Right_Cancel",
+			"Sortie_LandBasedAirCorps_Send_Right_Ready",
+			"!",
+			"&"
+		]
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Send_Right_Corps1_Ready",
+		Memo: "",
+		Parent: "Sortie_LandBasedAirCorps_Send_Right_Corps1_Abstract",
+		PatternExpression: [
+			"Sortie_LandBasedAirCorps_Send_Right_Ready"
+		]
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Send_Right_Corps2_Abstract",
+		Memo: "",
+		Parent: "Sortie_LandBasedAirCorps_Send_Right_Abstract",
+		PatternExpression: [
+			"Sortie_LandBasedAirCorps_Send_Right_Corps2"
+		]
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Send_Right_Corps2_Point1",
+		Memo: "",
+		Parent: "Sortie_LandBasedAirCorps_Send_Right_Corps2_Abstract",
+		PatternExpression: [
+			"Sortie_LandBasedAirCorps_Send_Right_Cancel",
+			"!",
+			"Sortie_LandBasedAirCorps_Send_Right_Ready",
+			"!",
+			"&"
+		]
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Send_Right_Corps2_Point2",
+		Memo: "",
+		Parent: "Sortie_LandBasedAirCorps_Send_Right_Corps2_Abstract",
+		PatternExpression: [
+			"Sortie_LandBasedAirCorps_Send_Right_Cancel",
+			"Sortie_LandBasedAirCorps_Send_Right_Ready",
+			"!",
+			"&"
+		]
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Send_Right_Corps2_Ready",
+		Memo: "",
+		Parent: "Sortie_LandBasedAirCorps_Send_Right_Corps2_Abstract",
+		PatternExpression: [
+			"Sortie_LandBasedAirCorps_Send_Right_Ready"
+		]
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Send_Right_Corps3_Abstract",
+		Memo: "",
+		Parent: "Sortie_LandBasedAirCorps_Send_Right_Abstract",
+		PatternExpression: [
+			"Sortie_LandBasedAirCorps_Send_Right_Corps3"
+		]
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Send_Right_Corps3_Point1",
+		Memo: "",
+		Parent: "Sortie_LandBasedAirCorps_Send_Right_Corps3_Abstract",
+		PatternExpression: [
+			"Sortie_LandBasedAirCorps_Send_Right_Cancel",
+			"!",
+			"Sortie_LandBasedAirCorps_Send_Right_Ready",
+			"!",
+			"&"
+		]
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Send_Right_Corps3_Point2",
+		Memo: "",
+		Parent: "Sortie_LandBasedAirCorps_Send_Right_Corps3_Abstract",
+		PatternExpression: [
+			"Sortie_LandBasedAirCorps_Send_Right_Cancel",
+			"Sortie_LandBasedAirCorps_Send_Right_Ready",
+			"!",
+			"&"
+		]
+	},
+	{
+		Name: "Sortie_LandBasedAirCorps_Send_Right_Corps3_Ready",
+		Memo: "",
+		Parent: "Sortie_LandBasedAirCorps_Send_Right_Corps3_Abstract",
+		PatternExpression: [
+			"Sortie_LandBasedAirCorps_Send_Right_Ready"
+		]
+	},
+	{
+		Name: "Sortie_Map_Abstract",
+		Memo: "",
+		PatternExpression: [
+			"Sortie_LeftBottomCompass"
+		]
+	},
+	{
+		Name: "Sortie_Map16_Clear",
+		Memo: "1-6血条打通时",
+		PatternExpression: [
+			"Sortie_Map16_Clear"
+		]
+	},
+	{
+		Name: "Sortie_Midnight",
+		Memo: "",
+		PatternExpression: [
+			"Sortie_Midnight",
+			"Sortie_EscortRetreat",
+			"!",
+			"&"
+		]
+	},
+	{
+		Name: "Sortie_Report_Abstract",
+		Memo: "",
+		PatternExpression: [
+			"Sortie_Report_Caption"
+		]
+	},
+	{
+		Name: "Sortie_Report_Experience",
+		Memo: "",
+		Parent: "Sortie_Report_Experience_Abstract",
+		PatternExpression: [
+			"Sortie_Report_ContinueMark"
+		]
+	},
+	{
+		Name: "Sortie_Report_Experience_Abstract",
+		Memo: "",
+		Parent: "Sortie_Report_Abstract",
+		PatternExpression: [
+			"Sortie_Report_Content_Six",
+			"Sortie_Report_Content_Seven",
+			"|"
+		]
+	},
+	{
+		Name: "Sortie_Report_Rank",
+		Memo: "",
+		Parent: "Sortie_Report_Rank_Abstract",
+		PatternExpression: [
+			"Sortie_Report_ContinueMark"
+		],
+		LinkList: [
+			"Sortie_RankToExperience"
+		]
+	},
+	{
+		Name: "Sortie_Report_Rank_Abstract",
+		Memo: "",
+		Parent: "Sortie_Report_Abstract",
+		PatternExpression: [
+			"Sortie_Report_Rank_SS",
+			"Sortie_Report_Rank_S",
+			"|",
+			"Sortie_Report_Rank_A",
+			"|",
+			"Sortie_Report_Rank_B",
+			"|",
+			"Sortie_Report_Rank_C",
+			"|",
+			"Sortie_Report_Rank_D",
+			"|",
+			"Sortie_Report_Rank_E",
+			"|"
+		]
+	},
+	{
+		Name: "Sortie_Sea1_Page1",
+		Memo: "",
+		Parent: "Sortie_SelectMap_Abstract",
+		PatternExpression: [
+			"Sortie_Sea1_Area1_Normal",
+			"Sortie_Sea1_Area1_Highlighted",
+			"|"
+		],
+		LinkList: [
+			"Sortie_Sea1Page1ToSea1Page2",
+			"Sortie_ToSea2Page1",
+			"Sortie_ToSea3Page1",
+			"Sortie_ToSea4Page1",
+			"Sortie_ToSea5Page1",
+			"Sortie_ToSea6Page1",
+			"Sortie_ToSea7Page1",
+			"Sortie_ToSeaEventPage1"
+		]
+	},
+	{
+		Name: "Sortie_Sea1_Page2",
+		Memo: "",
+		Parent: "Sortie_SelectMap_Abstract",
+		PatternExpression: [
+			"Sortie_Sea1_Area5_Normal",
+			"Sortie_Sea1_Area5_Highlighted",
+			"|"
+		],
+		LinkList: [
+			"Sortie_Sea1Page2ToSea1Page1",
+			"Sortie_ToSea2Page1",
+			"Sortie_ToSea3Page1",
+			"Sortie_ToSea4Page1",
+			"Sortie_ToSea5Page1",
+			"Sortie_ToSea6Page1",
+			"Sortie_ToSea7Page1",
+			"Sortie_ToSeaEventPage1"
+		]
+	},
+	{
+		Name: "Sortie_Sea2_Page1",
+		Memo: "",
+		Parent: "Sortie_SelectMap_Abstract",
+		PatternExpression: [
+			"Sortie_Sea2_Area1_Normal",
+			"Sortie_Sea2_Area1_Highlighted",
+			"|",
+			"Sortie_Sea2_Area1_Disabled",
+			"|"
+		],
+		LinkList: [
+			"Sortie_Sea2Page1ToSea2Page2",
+			"Sortie_ToSea1Page1",
+			"Sortie_ToSea3Page1",
+			"Sortie_ToSea4Page1",
+			"Sortie_ToSea5Page1",
+			"Sortie_ToSea6Page1",
+			"Sortie_ToSea7Page1",
+			"Sortie_ToSeaEventPage1"
+		]
+	},
+	{
+		Name: "Sortie_Sea2_Page2",
+		Memo: "",
+		Parent: "Sortie_SelectMap_Abstract",
+		PatternExpression: [
+			"Sortie_Sea2_Area5_Normal",
+			"Sortie_Sea2_Area5_Highlighted",
+			"|"
+		],
+		LinkList: [
+			"Sortie_Sea2Page2ToSea2Page1",
+			"Sortie_ToSea1Page1",
+			"Sortie_ToSea3Page1",
+			"Sortie_ToSea4Page1",
+			"Sortie_ToSea5Page1",
+			"Sortie_ToSea6Page1",
+			"Sortie_ToSea7Page1",
+			"Sortie_ToSeaEventPage1"
+		]
+	},
+	{
+		Name: "Sortie_Sea3_Page1",
+		Memo: "",
+		Parent: "Sortie_SelectMap_Abstract",
+		PatternExpression: [
+			"Sortie_Sea3_Area1_Normal",
+			"Sortie_Sea3_Area1_Highlighted",
+			"|",
+			"Sortie_Sea3_Area1_Disabled",
+			"|"
+		],
+		LinkList: [
+			"Sortie_Sea3Page1ToSea3Page2",
+			"Sortie_ToSea1Page1",
+			"Sortie_ToSea2Page1",
+			"Sortie_ToSea4Page1",
+			"Sortie_ToSea5Page1",
+			"Sortie_ToSea6Page1",
+			"Sortie_ToSea7Page1",
+			"Sortie_ToSeaEventPage1"
+		]
+	},
+	{
+		Name: "Sortie_Sea3_Page2",
+		Memo: "",
+		Parent: "Sortie_SelectMap_Abstract",
+		PatternExpression: [
+			"Sortie_Sea3_Area5_Normal",
+			"Sortie_Sea3_Area5_Highlighted",
+			"|"
+		],
+		LinkList: [
+			"Sortie_Sea3Page2ToSea3Page1",
+			"Sortie_ToSea1Page1",
+			"Sortie_ToSea2Page1",
+			"Sortie_ToSea4Page1",
+			"Sortie_ToSea5Page1",
+			"Sortie_ToSea6Page1",
+			"Sortie_ToSea7Page1",
+			"Sortie_ToSeaEventPage1"
+		]
+	},
+	{
+		Name: "Sortie_Sea4_Page1",
+		Memo: "",
+		Parent: "Sortie_SelectMap_Abstract",
+		PatternExpression: [
+			"Sortie_Sea4_Area1_Normal",
+			"Sortie_Sea4_Area1_Highlighted",
+			"|",
+			"Sortie_Sea4_Area1_Disabled",
+			"|"
+		],
+		LinkList: [
+			"Sortie_Sea4Page1ToSea4Page2",
+			"Sortie_ToSea1Page1",
+			"Sortie_ToSea2Page1",
+			"Sortie_ToSea3Page1",
+			"Sortie_ToSea5Page1",
+			"Sortie_ToSea6Page1",
+			"Sortie_ToSea7Page1",
+			"Sortie_ToSeaEventPage1"
+		]
+	},
+	{
+		Name: "Sortie_Sea4_Page2",
+		Memo: "",
+		Parent: "Sortie_SelectMap_Abstract",
+		PatternExpression: [
+			"Sortie_Sea4_Area5_Normal",
+			"Sortie_Sea4_Area5_Highlighted",
+			"|"
+		],
+		LinkList: [
+			"Sortie_Sea4Page2ToSea4Page1",
+			"Sortie_ToSea1Page1",
+			"Sortie_ToSea2Page1",
+			"Sortie_ToSea3Page1",
+			"Sortie_ToSea5Page1",
+			"Sortie_ToSea6Page1",
+			"Sortie_ToSea7Page1",
+			"Sortie_ToSeaEventPage1"
+		]
+	},
+	{
+		Name: "Sortie_Sea5_Page1",
+		Memo: "",
+		Parent: "Sortie_SelectMap_Abstract",
+		PatternExpression: [
+			"Sortie_Sea5_Area1_Normal",
+			"Sortie_Sea5_Area1_Highlighted",
+			"|",
+			"Sortie_Sea5_Area1_Disabled",
+			"|"
+		],
+		LinkList: [
+			"Sortie_Sea5Page1ToSea5Page2",
+			"Sortie_ToSea1Page1",
+			"Sortie_ToSea2Page1",
+			"Sortie_ToSea3Page1",
+			"Sortie_ToSea4Page1",
+			"Sortie_ToSea6Page1",
+			"Sortie_ToSea7Page1",
+			"Sortie_ToSeaEventPage1"
+		]
+	},
+	{
+		Name: "Sortie_Sea5_Page2",
+		Memo: "",
+		Parent: "Sortie_SelectMap_Abstract",
+		PatternExpression: [
+			"Sortie_Sea5_Area5_Normal",
+			"Sortie_Sea5_Area5_Highlighted",
+			"|"
+		],
+		LinkList: [
+			"Sortie_Sea5Page2ToSea5Page1",
+			"Sortie_ToSea1Page1",
+			"Sortie_ToSea2Page1",
+			"Sortie_ToSea3Page1",
+			"Sortie_ToSea4Page1",
+			"Sortie_ToSea6Page1",
+			"Sortie_ToSea7Page1",
+			"Sortie_ToSeaEventPage1"
+		]
+	},
+	{
+		Name: "Sortie_Sea6_Page1",
+		Memo: "",
+		Parent: "Sortie_SelectMap_Abstract",
+		PatternExpression: [
+			"Sortie_Sea6_Area1_Normal",
+			"Sortie_Sea6_Area1_Highlighted",
+			"|",
+			"Sortie_Sea6_Area1_Disabled",
+			"|"
+		],
+		LinkList: [
+			"Sortie_Sea6Page1ToSea6Page2",
+			"Sortie_ToSea1Page1",
+			"Sortie_ToSea2Page1",
+			"Sortie_ToSea3Page1",
+			"Sortie_ToSea4Page1",
+			"Sortie_ToSea5Page1",
+			"Sortie_ToSea7Page1",
+			"Sortie_ToSeaEventPage1"
+		]
+	},
+	{
+		Name: "Sortie_Sea6_Page2",
+		Memo: "",
+		Parent: "Sortie_SelectMap_Abstract",
+		PatternExpression: [
+			"Sortie_Sea6_Area5_Normal",
+			"Sortie_Sea6_Area5_Highlighted",
+			"|"
+		],
+		LinkList: [
+			"Sortie_Sea6Page2ToSea6Page1",
+			"Sortie_ToSea1Page1",
+			"Sortie_ToSea2Page1",
+			"Sortie_ToSea3Page1",
+			"Sortie_ToSea4Page1",
+			"Sortie_ToSea5Page1",
+			"Sortie_ToSea7Page1",
+			"Sortie_ToSeaEventPage1"
+		]
+	},
+	{
+		Name: "Sortie_Sea7_Page1",
+		Memo: "",
+		Parent: "Sortie_SelectMap_Abstract",
+		PatternExpression: [
+			"Sortie_Sea7_Area1_Normal",
+			"Sortie_Sea7_Area1_Highlighted",
+			"|",
+			"Sortie_Sea7_Area1_Disabled",
+			"|"
+		],
+		LinkList: [
+			"Sortie_Sea7Page1ToSea7Page2",
+			"Sortie_ToSea1Page1",
+			"Sortie_ToSea2Page1",
+			"Sortie_ToSea3Page1",
+			"Sortie_ToSea4Page1",
+			"Sortie_ToSea5Page1",
+			"Sortie_ToSea6Page1",
+			"Sortie_ToSeaEventPage1"
+		]
+	},
+	{
+		Name: "Sortie_Sea7_Page2",
+		Memo: "",
+		Parent: "Sortie_SelectMap_Abstract",
+		PatternExpression: [
+			"Sortie_Sea7_Area5_Normal",
+			"Sortie_Sea7_Area5_Highlighted",
+			"|"
+		],
+		LinkList: [
+			"Sortie_Sea7Page2ToSea7Page1",
+			"Sortie_ToSea1Page1",
+			"Sortie_ToSea2Page1",
+			"Sortie_ToSea3Page1",
+			"Sortie_ToSea4Page1",
+			"Sortie_ToSea5Page1",
+			"Sortie_ToSea6Page1",
+			"Sortie_ToSeaEventPage1"
+		]
+	},
+	{
+		Name: "Sortie_SeaEvent_AreaDetail_Abstract",
+		Memo: "",
+		PatternExpression: [
+			"Sortie_SeaEvent_AreaDetail"
+		]
+	},
+	{
+		Name: "Sortie_SeaEvent_ConfirmPlan",
+		Memo: "",
+		PatternExpression: [
+			"Sortie_SeaEvent_ConfirmPlan"
+		],
+		LinkList: [
+			"Sortie_SeaEventConfirmPlan_Back"
+		]
+	},
+	{
+		Name: "Sortie_SeaEvent_E1Reminder",
+		Memo: "活动介绍小黑板，在出击E1时会出现。2023年夏季活动时首次在后段活动也出现。",
+		PatternExpression: [
+			"Sortie_SeaEvent_E1Reminder"
+		],
+		LinkList: [
+			"Sortie_SeaEventE1ReminderToSeaEventInstruction"
+		]
+	},
+	{
+		Name: "Sortie_SeaEvent_Instruction",
+		Memo: "",
+		Parent: "Sortie_SeaEvent_AreaDetail_Abstract",
+		PatternExpression: [
+			"Sortie_SeaEvent_SelectPlan",
+			"!"
+		],
+		LinkList: [
+			"Sortie_SeaEventInstructionToDetail",
+			"Sortie_SeaEventInstructionToSeaEventSelectPlan"
+		]
+	},
+	{
+		Name: "Sortie_SeaEvent_Page1",
+		Memo: "",
+		Parent: "Sortie_SelectMap_Abstract",
+		PatternExpression: [
+			"Sortie_SeaEvent_Page1_A",
+			"Sortie_SeaEvent_Page1_B",
+			"|",
+			"Sortie_SeaEvent_Page1_C",
+			"|",
+			"Sortie_SeaEvent_Page1_D",
+			"|"
+		],
+		LinkList: [
+			"Sortie_SeaEventPage1ToSeaEventPage2",
+			"Sortie_ToSea1Page1",
+			"Sortie_ToSea2Page1",
+			"Sortie_ToSea3Page1",
+			"Sortie_ToSea4Page1",
+			"Sortie_ToSea5Page1",
+			"Sortie_ToSea6Page1",
+			"Sortie_ToSea7Page1"
+		]
+	},
+	{
+		Name: "Sortie_SeaEvent_Page2",
+		Memo: "",
+		Parent: "Sortie_SelectMap_Abstract",
+		PatternExpression: [
+			"Sortie_SeaEvent_Page2_A",
+			"Sortie_SeaEvent_Page2_B",
+			"|",
+			"Sortie_SeaEvent_Page2_C",
+			"|",
+			"Sortie_SeaEvent_Page2_D",
+			"|"
+		],
+		LinkList: [
+			"Sortie_SeaEventPage2ToSeaEventPage1",
+			"Sortie_SeaEventPage2ToSeaEventPage3",
+			"Sortie_ToSea1Page1",
+			"Sortie_ToSea2Page1",
+			"Sortie_ToSea3Page1",
+			"Sortie_ToSea4Page1",
+			"Sortie_ToSea5Page1",
+			"Sortie_ToSea6Page1",
+			"Sortie_ToSea7Page1"
+		]
+	},
+	{
+		Name: "Sortie_SeaEvent_Page3",
+		Memo: "",
+		Parent: "Sortie_SelectMap_Abstract",
+		PatternExpression: [
+			"Sortie_SeaEvent_Page3_A",
+			"Sortie_SeaEvent_Page3_B",
+			"|",
+			"Sortie_SeaEvent_Page3_C",
+			"|",
+			"Sortie_SeaEvent_Page3_D",
+			"|"
+		],
+		LinkList: [
+			"Sortie_SeaEventPage3ToSeaEventPage2",
+			"Sortie_SeaEventPage3ToSeaEventPage4",
+			"Sortie_ToSea1Page1",
+			"Sortie_ToSea2Page1",
+			"Sortie_ToSea3Page1",
+			"Sortie_ToSea4Page1",
+			"Sortie_ToSea5Page1",
+			"Sortie_ToSea6Page1",
+			"Sortie_ToSea7Page1"
+		]
+	},
+	{
+		Name: "Sortie_SeaEvent_Page4",
+		Memo: "",
+		Parent: "Sortie_SelectMap_Abstract",
+		PatternExpression: [
+			"Sortie_SeaEvent_Page4_A",
+			"Sortie_SeaEvent_Page4_B",
+			"|",
+			"Sortie_SeaEvent_Page4_C",
+			"|",
+			"Sortie_SeaEvent_Page4_D",
+			"|"
+		],
+		LinkList: [
+			"Sortie_SeaEventPage4ToSeaEventPage3",
+			"Sortie_SeaEventPage4ToSeaEventPage5",
+			"Sortie_ToSea1Page1",
+			"Sortie_ToSea2Page1",
+			"Sortie_ToSea3Page1",
+			"Sortie_ToSea4Page1",
+			"Sortie_ToSea5Page1",
+			"Sortie_ToSea6Page1",
+			"Sortie_ToSea7Page1"
+		]
+	},
+	{
+		Name: "Sortie_SeaEvent_Page5",
+		Memo: "",
+		Parent: "Sortie_SelectMap_Abstract",
+		PatternExpression: [
+			"Sortie_SeaEvent_Page5_A",
+			"Sortie_SeaEvent_Page5_B",
+			"|",
+			"Sortie_SeaEvent_Page5_C",
+			"|",
+			"Sortie_SeaEvent_Page5_D",
+			"|"
+		],
+		LinkList: [
+			"Sortie_SeaEventPage5ToSeaEventPage4",
+			"Sortie_ToSea1Page1",
+			"Sortie_ToSea2Page1",
+			"Sortie_ToSea3Page1",
+			"Sortie_ToSea4Page1",
+			"Sortie_ToSea5Page1",
+			"Sortie_ToSea6Page1",
+			"Sortie_ToSea7Page1"
+		]
+	},
+	{
+		Name: "Sortie_SeaEvent_SelectPlan",
+		Memo: "",
+		Parent: "Sortie_SeaEvent_AreaDetail_Abstract",
+		PatternExpression: [
+			"Sortie_SeaEvent_SelectPlan"
+		],
+		LinkList: [
+			"Sortie_SeaEventSelectPlan_Back"
+		]
+	},
+	{
+		Name: "Sortie_SelectFleet_Abstract",
+		Memo: "",
+		Parent: "Home_Sortie_Abstract",
+		PatternExpression: [
+			"Sortie_SelectFleet"
+		],
+		LinkList: [
+			"Sortie_SelectFleet_Back"
+		]
+	},
+	{
+		Name: "Sortie_SelectMap_Abstract",
+		Memo: "",
+		Parent: "Home_Sortie_Abstract",
+		PatternExpression: [
+			"Sortie_SelectMap"
+		],
+		LinkList: [
+			"Sortie_ToExercise",
+			"Sortie_ToExpedition"
+		]
+	},
+	{
+		Name: "Sortie_UnlockMap",
+		Memo: "",
+		PatternExpression: [
+			"Sortie_UnlockMap"
+		],
+		LinkList: [
+			"Sortie_ToHome"
+		]
+	},
+	{
+		Name: "Supply_Abstract",
+		Memo: "",
+		Parent: "Home_Sub_Abstract",
+		PatternExpression: [
+			"Supply"
+		],
+		LinkList: [
+			"Organize_FromMenu",
+			"Refit_FromMenu",
+			"Docking_FromMenu",
+			"Factory_FromMenu"
+		]
+	},
+	{
+		Name: "Supply_Fleet1",
+		Memo: "",
+		Parent: "Supply_Abstract",
+		PatternExpression: [
+			"Supply_Fleet2_Seleted",
+			"!",
+			"Supply_Fleet3_Seleted",
+			"!",
+			"Supply_Fleet4_Seleted",
+			"!",
+			"Supply_FleetOther_Seleted",
+			"!",
+			"&",
+			"&",
+			"&"
+		],
+		LinkList: [
+			"Supply_ToFleet2",
+			"Supply_ToFleet3",
+			"Supply_ToFleet4",
+			"Supply_ToFleetOther"
+		]
+	},
+	{
+		Name: "Supply_Fleet2",
+		Memo: "",
+		Parent: "Supply_Abstract",
+		PatternExpression: [
+			"Supply_Fleet2_Seleted"
+		],
+		LinkList: [
+			"Supply_ToFleet1",
+			"Supply_ToFleet3",
+			"Supply_ToFleet4",
+			"Supply_ToFleetOther"
+		]
+	},
+	{
+		Name: "Supply_Fleet3",
+		Memo: "",
+		Parent: "Supply_Abstract",
+		PatternExpression: [
+			"Supply_Fleet3_Seleted"
+		],
+		LinkList: [
+			"Supply_ToFleet1",
+			"Supply_ToFleet2",
+			"Supply_ToFleet4",
+			"Supply_ToFleetOther"
+		]
+	},
+	{
+		Name: "Supply_Fleet4",
+		Memo: "",
+		Parent: "Supply_Abstract",
+		PatternExpression: [
+			"Supply_Fleet4_Seleted"
+		],
+		LinkList: [
+			"Supply_ToFleet1",
+			"Supply_ToFleet2",
+			"Supply_ToFleet3",
+			"Supply_ToFleetOther"
+		]
+	},
+	{
+		Name: "Supply_FleetOther",
+		Memo: "",
+		Parent: "Supply_Abstract",
+		PatternExpression: [
+			"Supply_FleetOther_Seleted"
+		],
+		LinkList: [
+			"Supply_ToFleet1",
+			"Supply_ToFleet2",
+			"Supply_ToFleet3",
+			"Supply_ToFleet4"
+		]
+	}
+]

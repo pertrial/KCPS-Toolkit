@@ -8,7 +8,7 @@
 
 ## 使用方法
 
-> **注意**：`patch/data/patterns.json` 与 `patch/data/images/` **必须配套覆盖**（只换图片不换参数无法正常识别）。覆盖完成后请**完全关闭并重启 KCPS** 生效。
+> **注意**：`patch/data/patterns.json`、`patch/data/SimplePages.json` 与 `patch/data/images/` **必须配套覆盖**（只换图片不换参数/页面规则无法正常识别）。覆盖完成后请**完全关闭并重启 KCPS** 生效。
 
 ### 方式一：一键脚本（自动备份）
 
@@ -25,8 +25,8 @@ python vision-patch/scripts/verify_patch.py
 
 ### 方式二：手动覆盖
 
-1. 备份你原 KCPS 目录下的 `data\patterns.json` 和 `data\images\`；
-2. 将 `vision-patch/patch/data/patterns.json` 覆盖到 KCPS 的 `data\patterns.json`；
+1. 备份你原 KCPS 目录下的 `data\patterns.json`、`data\SimplePages.json` 和 `data\images\`；
+2. 将 `vision-patch/patch/data/patterns.json` 与 `vision-patch/patch/data/SimplePages.json` 覆盖到 KCPS 的 `data\` 目录；
 3. 将 `vision-patch/patch/data/images/` 内的图片覆盖到 KCPS 的 `data\images\`（**不要清空原文件夹**，保留其余未改动原图）；
 4. 重启 KCPS。
 

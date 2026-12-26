@@ -81,6 +81,7 @@ def main() -> int:
     patch_dir = repo_root / "patch"
     manifest_path = patch_dir / "manifest.json"
     patterns_path = patch_dir / "data" / "patterns.json"
+    simple_pages_path = patch_dir / "data" / "SimplePages.json"
     images_dir = patch_dir / "data" / "images"
 
     errors: list[str] = []
@@ -148,6 +149,36 @@ def main() -> int:
                 print(f"[PASS] patterns.json valid ({len(rules)} rules, {fmt_note}, SHA-256 verified)")
         except Exception as exc:
             errors.append(f"Failed to parse patch/data/patterns.json: {exc}")
+
+    # 2b. Validate patch/data/SimplePages.json (if declared in manifest)
+    sp_meta = manifest.get("simple_pages")
+    if sp_meta:
+        if not simple_pages_path.is_file():
+            errors.append("Missing patch/data/SimplePages.json")
+        else:
+            actual_sp_bytes = simple_pages_path.stat().st_size
+            actual_sp_sha = sha256_file(simple_pages_path)
+            if actual_sp_bytes != sp_meta.get("bytes"):
+                errors.append(
+                    f"SimplePages.json byte size mismatch: expected {sp_meta.get('bytes')}, got {actual_sp_bytes}"
+                )
+            if actual_sp_sha != str(sp_meta.get("sha256", "")).lower():
+                errors.append(
+                    f"SimplePages.json SHA-256 mismatch: expected {sp_meta.get('sha256')}, got {actual_sp_sha}"
+                )
+            try:
+                pages, sp_strict = parse_kcps_patterns_json(simple_pages_path)
+                if not isinstance(pages, list):
+                    errors.append("SimplePages.json root must be a JSON array")
+                elif len(pages) != sp_meta.get("total_pages"):
+                    errors.append(
+                        f"SimplePages.json page count mismatch: expected {sp_meta.get('total_pages')}, got {len(pages)}"
+                    )
+                else:
+                    fmt_note = "strict JSON" if sp_strict else "KCPS native unquoted-key JSON"
+                    print(f"[PASS] SimplePages.json valid ({len(pages)} pages, {fmt_note}, SHA-256 verified)")
+            except Exception as exc:
+                errors.append(f"Failed to parse patch/data/SimplePages.json: {exc}")
 
     # 3. Validate patch/data/images/* against manifest.json
     if not images_dir.is_dir():

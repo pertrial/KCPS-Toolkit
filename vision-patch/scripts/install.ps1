@@ -42,6 +42,7 @@ $repoRoot = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path
 $patchDir = Join-Path $repoRoot 'patch'
 $manifestPath = Join-Path $patchDir 'manifest.json'
 $patchPatternsPath = Join-Path $patchDir 'data' 'patterns.json'
+$patchSimplePagesPath = Join-Path $patchDir 'data' 'SimplePages.json'
 $patchImagesDir = Join-Path $patchDir 'data' 'images'
 
 if (-not (Test-Path -LiteralPath $manifestPath -PathType Leaf)) {
@@ -55,6 +56,7 @@ if (-not (Test-Path -LiteralPath $patchImagesDir -PathType Container)) {
 }
 
 $manifest = Get-Content -LiteralPath $manifestPath -Raw -Encoding UTF8 | ConvertFrom-Json
+$hasSimplePagesPatch = ($null -ne $manifest.PSObject.Properties['simple_pages']) -and (Test-Path -LiteralPath $patchSimplePagesPath -PathType Leaf)
 
 # 2. Prompt or validate KcpsRoot
 if ([string]::IsNullOrWhiteSpace($KcpsRoot)) {
@@ -71,10 +73,14 @@ if (-not (Test-Path -LiteralPath $KcpsRoot -PathType Container)) {
 $resolvedKcpsRoot = (Resolve-Path -LiteralPath $KcpsRoot).Path
 $targetDataDir = Join-Path $resolvedKcpsRoot 'data'
 $targetPatternsPath = Join-Path $targetDataDir 'patterns.json'
+$targetSimplePagesPath = Join-Path $targetDataDir 'SimplePages.json'
 $targetImagesDir = Join-Path $targetDataDir 'images'
 
 if (-not (Test-Path -LiteralPath $targetPatternsPath -PathType Leaf)) {
     throw "目标目录缺少 data\patterns.json，请确认路径为原版 KCPS 根目录: $resolvedKcpsRoot"
+}
+if ($hasSimplePagesPatch -and -not (Test-Path -LiteralPath $targetSimplePagesPath -PathType Leaf)) {
+    throw "目标目录缺少 data\SimplePages.json，请确认路径为原版 KCPS 根目录: $resolvedKcpsRoot"
 }
 if (-not (Test-Path -LiteralPath $targetImagesDir -PathType Container)) {
     throw "目标目录缺少 data\images\，请确认路径为原版 KCPS 根目录: $resolvedKcpsRoot"
@@ -94,6 +100,14 @@ if (-not $SkipVerify) {
     $expectedPatHash = ([string]$manifest.patterns.sha256).ToLowerInvariant()
     if ($actualPatHash -ne $expectedPatHash) {
         throw "patterns.json SHA-256 校验失败: 期望 $expectedPatHash, 实际 $actualPatHash"
+    }
+
+    if ($hasSimplePagesPatch) {
+        $actualSpHash = Get-FileSha256Lower -Path $patchSimplePagesPath
+        $expectedSpHash = ([string]$manifest.simple_pages.sha256).ToLowerInvariant()
+        if ($actualSpHash -ne $expectedSpHash) {
+            throw "SimplePages.json SHA-256 校验失败: 期望 $expectedSpHash, 实际 $actualSpHash"
+        }
     }
 
     $verifiedCount = 0
@@ -138,12 +152,13 @@ $backupDirName = "backup_bilingual_patch_$timestamp"
 $backupDirPath = Join-Path $resolvedKcpsRoot $backupDirName
 $backupImagesDir = Join-Path $backupDirPath 'images'
 
-Write-Host "[2/4] 变更计划: 覆盖 patterns.json (1 个), 覆盖已有图片 ($($overwrittenImages.Count) 张), 新增图片 ($($addedImages.Count) 张)"
+$spSummary = if ($hasSimplePagesPatch) { ', 覆盖 SimplePages.json (1 个)' } else { '' }
+Write-Host "[2/4] 变更计划: 覆盖 patterns.json (1 个)$spSummary, 覆盖已有图片 ($($overwrittenImages.Count) 张), 新增图片 ($($addedImages.Count) 张)"
 
 if ($DryRun) {
     Write-Host "[3/4] [DryRun] 将创建备份目录: $backupDirPath"
-    Write-Host "      [DryRun] 将备份 data\patterns.json 与 $($overwrittenImages.Count) 张原版图片，并写入 restore_meta.json"
-    Write-Host "[4/4] [DryRun] 将写入补丁 data\patterns.json 与 $($imageEntries.Count) 张模板图片"
+    Write-Host "      [DryRun] 将备份 data\patterns.json$(if ($hasSimplePagesPatch) { '、data\SimplePages.json' }) 与 $($overwrittenImages.Count) 张原版图片，并写入 restore_meta.json"
+    Write-Host "[4/4] [DryRun] 将写入补丁 data\patterns.json$(if ($hasSimplePagesPatch) { '、data\SimplePages.json' }) 与 $($imageEntries.Count) 张模板图片"
     Write-Host ""
     Write-Host "DryRun 预演完成：未修改任何目标文件。" -ForegroundColor Green
     exit 0
@@ -153,6 +168,9 @@ if ($DryRun) {
 Write-Host "[3/4] 正在自动备份原版文件至: $backupDirPath"
 New-Item -ItemType Directory -Path $backupImagesDir -Force | Out-Null
 Copy-Item -LiteralPath $targetPatternsPath -Destination (Join-Path $backupDirPath 'patterns.json') -Force
+if ($hasSimplePagesPatch) {
+    Copy-Item -LiteralPath $targetSimplePagesPath -Destination (Join-Path $backupDirPath 'SimplePages.json') -Force
+}
 
 foreach ($fileName in $overwrittenImages) {
     $origImgPath = Join-Path $targetImagesDir $fileName
@@ -161,30 +179,34 @@ foreach ($fileName in $overwrittenImages) {
 }
 
 $restoreMeta = [ordered]@{
-    schema_version     = 1
-    patch_name         = [string]$manifest.patch_name
-    patch_version      = [string]$manifest.version
-    installed_at       = (Get-Date).ToString('o')
-    backup_dir_name    = $backupDirName
-    patterns_backed_up = $true
-    overwritten_images = @($overwrittenImages)
-    added_images       = @($addedImages)
+    schema_version         = 1
+    patch_name             = [string]$manifest.patch_name
+    patch_version          = [string]$manifest.version
+    installed_at           = (Get-Date).ToString('o')
+    backup_dir_name        = $backupDirName
+    patterns_backed_up     = $true
+    simple_pages_backed_up = [bool]$hasSimplePagesPatch
+    overwritten_images     = @($overwrittenImages)
+    added_images           = @($addedImages)
 }
 $restoreMetaPath = Join-Path $backupDirPath 'restore_meta.json'
 $restoreMetaJson = ($restoreMeta | ConvertTo-Json -Depth 4) + "`n"
 [System.IO.File]::WriteAllText($restoreMetaPath, $restoreMetaJson, [System.Text.UTF8Encoding]::new($false))
-Write-Host "      备份完成: patterns.json + $($overwrittenImages.Count) 张原版图片 + restore_meta.json" -ForegroundColor Green
+Write-Host "      备份完成: patterns.json$(if ($hasSimplePagesPatch) { ' + SimplePages.json' }) + $($overwrittenImages.Count) 张原版图片 + restore_meta.json" -ForegroundColor Green
 
 # 6. Apply patch files
 Write-Host "[4/4] 正在写入双语视觉补丁文件..."
 Copy-Item -LiteralPath $patchPatternsPath -Destination $targetPatternsPath -Force
+if ($hasSimplePagesPatch) {
+    Copy-Item -LiteralPath $patchSimplePagesPath -Destination $targetSimplePagesPath -Force
+}
 foreach ($entry in $imageEntries) {
     $fileName = [string]$entry.file
     Copy-Item -LiteralPath (Join-Path $patchImagesDir $fileName) -Destination (Join-Path $targetImagesDir $fileName) -Force
 }
 
 Write-Host ""
-Write-Host "安装完成！已写入 patterns.json 及 $($imageEntries.Count) 张补丁模板图片。" -ForegroundColor Green
+Write-Host "安装完成！已写入 patterns.json$(if ($hasSimplePagesPatch) { '、SimplePages.json' }) 及 $($imageEntries.Count) 张补丁模板图片。" -ForegroundColor Green
 Write-Host "备份位置: $backupDirPath" -ForegroundColor Cyan
 Write-Host ""
 Write-Host "========================================================================" -ForegroundColor Yellow

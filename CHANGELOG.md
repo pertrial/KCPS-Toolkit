@@ -4,6 +4,21 @@
 
 ---
 
+## [v2.0.2 / v1.2.2-planB-v11-formation-fix] - 2026-12-26
+
+### 阵型选择界面双语彻底根治与灰度穿透修复（`vision-patch`）
+- **根因修复**：`Sortie_Formation_Abstract` 原先依赖 `Sortie_Formation.png`（仍包含日文「陣形を選択してください。」白字像素且阈值 `120.0`），汉化界面显示「请选择阵型。」时平方差达 `618.13 >> 120.0`，导致卡在阵型选择界面。
+- **页面规则（新增随补丁下发 `data/SimplePages.json`，共 211 页）**：
+  - 将 `Sortie_Formation_Abstract` 的 `PatternExpression` 改为 4 个无文字纯绿点阵型模板的逻辑或：`Sortie_Formation_Six_NoAlert | Sortie_Formation_Six_Alert | Sortie_Formation_Seven_Alert | Sortie_Formation_Combined`，彻底脱离中日文对话文字依赖。
+- **规则调优（3 条，显式切换 `Gray: false` 防纯色/白闪转场穿透）**：
+  - `Sortie_Formation_Six_Alert`（`Gray: false`, `1.2 → 3.6`）
+  - `Sortie_Formation_Seven_Alert`（`Gray: false`, `0.18 → 2.0`）
+  - `Sortie_Formation_Combined`（`Gray: false`, `6.0 → 18.0`）
+- **安装/回滚/校验脚本升级**：`install.ps1`、`restore.ps1`、`verify_patch.py` 支持 `SimplePages.json` 的 SHA-256 校验、自动备份与还原（兼容旧备份目录）。
+- **验证**：汉化官服 1-3 实机重启确认正常识别并选阵；70 帧纯灰阶/纯色/海图/战斗负样本压测 0 误判。
+
+---
+
 ## [v2.0.1 / v1.2.1-planB-v11-hotfix] - 2026-12-12
 
 ### 官服 7-4 陆航与全库 506 规则灰度误判清零（`vision-patch` 热修复）
@@ -106,5 +121,6 @@
 
 ## 汇总统计（相较原版基线）
 
-- `patch/data/patterns.json`：506 条总规则中变更 **229 条**。
-- `patch/data/images/`：共变更 **170 张 PNG**（总计 2,422,916 字节 / 约 2.31 MB）。
+- `patch/data/patterns.json`：506 条总规则中变更 **232 条**。
+- `patch/data/SimplePages.json`：211 条页面中变更 **1 条**（`Sortie_Formation_Abstract`）。
+- `patch/data/images/`：共变更 **170 张 PNG**（总计 2,420,991 字节 / 约 2.31 MB）。

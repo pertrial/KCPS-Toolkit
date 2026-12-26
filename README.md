@@ -15,7 +15,7 @@
 ### 模块一：中日文双语图像识别补丁（[`vision-patch/`](vision-patch/)）
 
 ```powershell
-# 安装（覆盖前自动备份原 data\patterns.json 与 data\images\）
+# 安装（覆盖前自动备份原 data\patterns.json、data\SimplePages.json 与 data\images\）
 pwsh -ExecutionPolicy Bypass -File vision-patch/scripts/install.ps1 -KcpsRoot "你的KCPS目录"
 
 # 还原
@@ -67,7 +67,7 @@ KCPS-Toolkit/
 ├── data/
 │   └── slot_exclusions.json         # 云端静态规则快照（jsDelivr CDN 加速）
 ├── vision-patch/                    # 模块一：中日文双语图像识别补丁（Plan B）
-│   ├── patch/                       #   patterns.json、images/、manifest.json
+│   ├── patch/                       #   patterns.json、SimplePages.json、images/、manifest.json
 │   └── scripts/                     #   install.ps1、restore.ps1、verify_patch.py
 ├── hot-reload/                      # 模块二：KCPS-HotReload 热重载守护套件
 └── game-constants-sync/             # 模块三：GameConstants.sqlite3 自动同步工具与 Go 单文件源码

@@ -2213,7 +2213,8 @@
 		Name: "Sortie_Formation_Combined",
 		Memo: "",
 		Path: "Sortie_Formation_Combined.png",
-		DifferenceThreshold: 6.0
+		Gray: false,
+		DifferenceThreshold: 18.0
 	},
 	{
 		Name: "Sortie_Formation_Combined_Battle",
@@ -2233,15 +2234,15 @@
 		Name: "Sortie_Formation_Seven_Alert",
 		Memo: "",
 		Path: "Sortie_Formation_Seven_Alert.png",
-		Gray: true,
-		DifferenceThreshold: 0.18
+		Gray: false,
+		DifferenceThreshold: 2.0
 	},
 	{
 		Name: "Sortie_Formation_Six_Alert",
 		Memo: "",
 		Path: "Sortie_Formation_Six_Alert.png",
-		Gray: true,
-		DifferenceThreshold: 1.2
+		Gray: false,
+		DifferenceThreshold: 3.6
 	},
 	{
 		Name: "Sortie_Formation_Six_Diamond",

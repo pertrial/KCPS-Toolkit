@@ -48,6 +48,7 @@ if (-not (Test-Path -LiteralPath $KcpsRoot -PathType Container)) {
 $resolvedKcpsRoot = (Resolve-Path -LiteralPath $KcpsRoot).Path
 $targetDataDir = Join-Path $resolvedKcpsRoot 'data'
 $targetPatternsPath = Join-Path $targetDataDir 'patterns.json'
+$targetSimplePagesPath = Join-Path $targetDataDir 'SimplePages.json'
 $targetImagesDir = Join-Path $targetDataDir 'images'
 
 if (-not (Test-Path -LiteralPath $targetDataDir -PathType Container) -or
@@ -78,6 +79,8 @@ if ([string]::IsNullOrWhiteSpace($BackupDir)) {
 }
 
 $backupPatternsPath = Join-Path $resolvedBackupDir 'patterns.json'
+$backupSimplePagesPath = Join-Path $resolvedBackupDir 'SimplePages.json'
+$hasBackupSimplePages = Test-Path -LiteralPath $backupSimplePagesPath -PathType Leaf
 $backupImagesDir = Join-Path $resolvedBackupDir 'images'
 $restoreMetaPath = Join-Path $resolvedBackupDir 'restore_meta.json'
 
@@ -123,7 +126,8 @@ foreach ($fileName in $overwrittenImages) {
     }
 }
 
-Write-Host "回滚计划: 还原 patterns.json (1 个), 还原原版图片 ($($overwrittenImages.Count) 张), 清理补丁新增图片 ($($addedImages.Count) 张)"
+$spRestoreNote = if ($hasBackupSimplePages) { ', 还原 SimplePages.json (1 个)' } else { '' }
+Write-Host "回滚计划: 还原 patterns.json (1 个)$spRestoreNote, 还原原版图片 ($($overwrittenImages.Count) 张), 清理补丁新增图片 ($($addedImages.Count) 张)"
 
 if ($DryRun) {
     Write-Host ""
@@ -133,6 +137,9 @@ if ($DryRun) {
 
 # 4. Execute restore
 Copy-Item -LiteralPath $backupPatternsPath -Destination $targetPatternsPath -Force
+if ($hasBackupSimplePages) {
+    Copy-Item -LiteralPath $backupSimplePagesPath -Destination $targetSimplePagesPath -Force
+}
 
 foreach ($fileName in $overwrittenImages) {
     $bakImgPath = Join-Path $backupImagesDir $fileName
@@ -150,7 +157,7 @@ foreach ($fileName in $addedImages) {
 }
 
 Write-Host ""
-Write-Host "回滚完成！已还原 patterns.json 与 $($overwrittenImages.Count) 张原版图片，并清理 $removedCount 张补丁新增图片。" -ForegroundColor Green
+Write-Host "回滚完成！已还原 patterns.json$(if ($hasBackupSimplePages) { '、SimplePages.json' }) 与 $($overwrittenImages.Count) 张原版图片，并清理 $removedCount 张补丁新增图片。" -ForegroundColor Green
 Write-Host "备份目录已保留（未自动删除）: $resolvedBackupDir" -ForegroundColor Cyan
 Write-Host ""
 Write-Host "【提示】请完全关闭并重新启动 KCPS，使原版模板重新加载生效。" -ForegroundColor Yellow
